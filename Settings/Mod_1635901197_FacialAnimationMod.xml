@@ -81,6 +81,8 @@
 			<li>CreepJoiner-Dirtmole</li>
 			<li>Human-Quartzian_Xeno</li>
 			<li>CreepJoiner-Quartzian_Xeno</li>
+			<li>Human-GS_Goliann</li>
+			<li>CreepJoiner-GS_Goliann</li>
 		</IgnoreEnableAnimationForRaceXenoTypeListAA>
 	</ModSettings>
 </SettingsBlock>

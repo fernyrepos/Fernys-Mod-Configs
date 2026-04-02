@@ -102,6 +102,35 @@
 				<li>Ferny_Market</li>
 				<li>Ferny_Museum</li>
 				<li>Ferny_Aquarium</li>
+				<li>PowerLogicDesCat</li>
+				<li>DesignationCategory_Oriental</li>
+				<li>Ferny_Management</li>
+				<li>Ferny_DecoPlants</li>
+				<li>Ferny_Summon</li>
+				<li>Ferny_SpaceVacuum</li>
+				<li>MapEdit</li>
+				<li>Ferny_InformationStorage</li>
+				<li>Ferny_SpacePlatform</li>
+				<li>Ferny_AstrofuelNetwork</li>
+				<li>Ferny_SpaceCombat</li>
+				<li>Ferny_SpaceFurniture</li>
+				<li>Ferny_VehicleStorage</li>
+				<li>Ferny_SpaceProduction</li>
+				<li>Ferny_SpacePower</li>
+				<li>Ferny_Control</li>
+				<li>Ferny_Education</li>
+				<li>Ferny_Memorial</li>
+				<li>Ferny_Meditation</li>
+				<li>Ferny_Biohazards</li>
+				<li>Ferny_Sleeving</li>
+				<li>Ferny_SteamConstructs</li>
+				<li>Ferny_Filth</li>
+				<li>Ferny_Terraforming</li>
+				<li>VR_Artifice</li>
+				<li>Ferny_Concealed</li>
+				<li>Ferny_Explosives</li>
+				<li>Ferny_CombatEquipment</li>
+				<li>Ferny_AnimalImplants</li>
 			</keys>
 			<values>
 				<li />
@@ -111,28 +140,18 @@
 				<li />
 				<li />
 				<li />
-				<li>
-					<sortBy>Value</sortBy>
-				</li>
-				<li />
-				<li>
-					<sortBy>RecreationPower</sortBy>
-				</li>
-				<li />
-				<li />
-				<li>
-					<sortBy>Comfort</sortBy>
-				</li>
 				<li />
 				<li />
 				<li />
 				<li />
-				<li>
-					<sortBy>TotalStorageCapacity</sortBy>
-				</li>
-				<li>
-					<sortBy>MaxPowerOutput</sortBy>
-				</li>
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
 				<li />
 				<li />
 				<li>
@@ -143,39 +162,35 @@
 				<li />
 				<li />
 				<li />
-				<li>
-					<sortBy>WorkToBuild</sortBy>
-				</li>
 				<li />
 				<li />
 				<li />
-				<li>
-					<sortBy>Value</sortBy>
-				</li>
+				<li />
+				<li />
 				<li />
 				<li />
 				<li>
 					<sortBy>MoveSpeed</sortBy>
 				</li>
-				<li>
-					<sortBy>Value</sortBy>
-				</li>
 				<li />
-				<li>
-					<sortBy>Value</sortBy>
-				</li>
+				<li />
+				<li />
 				<li />
 				<li />
 				<li />
 				<li>
-					<sortBy>Value</sortBy>
 					<ascending>False</ascending>
 				</li>
 				<li />
 				<li />
-				<li>
-					<sortBy>Value</sortBy>
-				</li>
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
 				<li>
 					<sortBy>Health</sortBy>
 				</li>
@@ -185,12 +200,6 @@
 				<li />
 				<li />
 				<li />
-				<li>
-					<sortBy>Health</sortBy>
-				</li>
-				<li>
-					<sortBy>Value</sortBy>
-				</li>
 				<li />
 				<li>
 					<sortBy>Value</sortBy>
@@ -198,17 +207,6 @@
 				<li />
 				<li />
 				<li />
-				<li>
-					<sortBy>CoverEffectiveness</sortBy>
-				</li>
-				<li>
-					<sortBy>Value</sortBy>
-				</li>
-				<li />
-				<li />
-				<li>
-					<sortBy>Comfort</sortBy>
-				</li>
 				<li />
 				<li />
 				<li />
@@ -219,9 +217,7 @@
 				<li />
 				<li />
 				<li />
-				<li>
-					<sortBy>Value</sortBy>
-				</li>
+				<li />
 				<li>
 					<sortBy>Beauty</sortBy>
 				</li>
@@ -237,6 +233,35 @@
 				<li>
 					<sortBy>Value</sortBy>
 				</li>
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
 				<li />
 				<li />
 				<li />
@@ -290,6 +315,74 @@
 				<li>Ferny_Production</li>
 				<li>Hygiene</li>
 				<li>Ferny_GeneralStorage</li>
+				<li>Ferny_Mechanoids</li>
+				<li>Ferny_Foundations</li>
+				<li>Floors</li>
+				<li>Ferny_Medical</li>
+				<li>Ferny_Biotech</li>
+				<li>Ferny_AnimalTravel</li>
+				<li>DesignationCategory_Oriental</li>
+				<li>Ferny_Weapons</li>
+				<li>Blueprints</li>
+				<li>Ferny_ColonyLocations</li>
+				<li>MapEdit</li>
+				<li>MultiFloors</li>
+				<li>Ferny_Supports</li>
+				<li>Ferny_InformationStorage</li>
+				<li>Ferny_GearStorage</li>
+				<li>Ferny_FoodStorage</li>
+				<li>Ferny_DecoPlants</li>
+				<li>Ferny_SpacePlatform</li>
+				<li>Misc</li>
+				<li>Ferny_AstrofuelNetwork</li>
+				<li>Ferny_SpaceVacuum</li>
+				<li>Ferny_SpaceCombat</li>
+				<li>Ferny_SpaceFurniture</li>
+				<li>Ferny_VehicleStorage</li>
+				<li>Ferny_SpaceProduction</li>
+				<li>Ferny_SpacePower</li>
+				<li>Ship</li>
+				<li>Odyssey</li>
+				<li>Ferny_Management</li>
+				<li>Ferny_Control</li>
+				<li>Ferny_Education</li>
+				<li>Ferny_Childhood</li>
+				<li>Ferny_Memorial</li>
+				<li>Ferny_Meditation</li>
+				<li>Ferny_Market</li>
+				<li>Ferny_Museum</li>
+				<li>Ferny_Aquarium</li>
+				<li>Ferny_GroundTransport</li>
+				<li>Ferny_AerialTransport</li>
+				<li>Ferny_MilitaryTransport</li>
+				<li>Ferny_NavalTransport</li>
+				<li>Ferny_TransportInfrastructure</li>
+				<li>Ferny_Enhancement</li>
+				<li>Ferny_Deathrest</li>
+				<li>Ferny_Biohazards</li>
+				<li>Biotech</li>
+				<li>Ferny_Sleeving</li>
+				<li>Ferny_SteamConstructs</li>
+				<li>Ferny_Heating</li>
+				<li>Ferny_Cooling</li>
+				<li>Ferny_AirManagement</li>
+				<li>Ferny_Firefoam</li>
+				<li>Ferny_Filth</li>
+				<li>Ferny_Pollution</li>
+				<li>Ferny_Terraforming</li>
+				<li>Temperature</li>
+				<li>VR_Artifice</li>
+				<li>Ferny_PowerStorage</li>
+				<li>Ferny_Concealed</li>
+				<li>Ferny_Explosives</li>
+				<li>Ferny_Barricades</li>
+				<li>Ferny_Traps</li>
+				<li>Ferny_CombatInfrastructure</li>
+				<li>Ferny_CombatEquipment</li>
+				<li>Ferny_AmmunitionNetwork</li>
+				<li>Ferny_Tables</li>
+				<li>Ferny_AnimalImplants</li>
+				<li>Ferny_Farming</li>
 			</keys>
 			<values>
 				<li>False</li>
@@ -328,7 +421,1063 @@
 				<li>False</li>
 				<li>False</li>
 				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
 			</values>
 		</groupByTechLevelPerCategory>
+		<parentOverrides>
+			<keys>
+				<li>Ferny_Animals</li>
+			</keys>
+			<values>
+				<li>
+					<parentDefName>Ferny_Animals</parentDefName>
+					<replaceDefaultChildren>True</replaceDefaultChildren>
+					<childCategoryIds>
+						<li>Ferny_AnimalBedding</li>
+						<li>Ferny_AnimalTravel</li>
+						<li>Ferny_Ranching</li>
+						<li>Ferny_AnimalImplants</li>
+						<li>GR_GeneticsTab</li>
+						<li>VFEI2_Insectoids</li>
+					</childCategoryIds>
+				</li>
+			</values>
+		</parentOverrides>
+		<categoryOverrides>
+			<keys>
+				<li>Ferny_GeneralStorage</li>
+				<li>Ferny_Production</li>
+				<li>Ferny_Walls</li>
+				<li>Ferny_Doors</li>
+				<li>Ferny_ResourcesStorage</li>
+				<li>Ferny_InformationStorage</li>
+				<li>Ferny_FoodStorage</li>
+				<li>Ferny_Seating</li>
+				<li>Ferny_SpacePlatform</li>
+				<li>Ferny_Education</li>
+				<li>Ferny_Memorial</li>
+				<li>Ferny_AerialTransport</li>
+				<li>Ferny_GroundTransport</li>
+				<li>Ferny_Heating</li>
+				<li>Ferny_Cooling</li>
+				<li>Ferny_AirManagement</li>
+				<li>Ferny_PowerGeneration</li>
+				<li>Ferny_PowerStorage</li>
+				<li>Ferny_PowerManagement</li>
+				<li>Ferny_Traps</li>
+				<li>Ferny_Tables</li>
+				<li>Ferny_Lighting</li>
+				<li>Ferny_Bedroom</li>
+				<li>Ferny_Ranching</li>
+				<li>Ferny_ProcessingProduction</li>
+				<li>Ferny_Kitchen</li>
+				<li>Ferny_Farming</li>
+			</keys>
+			<values>
+				<li>
+					<categoryId>Ferny_GeneralStorage</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>ShelfSmall</li>
+						<li>Shelf</li>
+						<li>sbz_OpenShelf</li>
+						<li>sbz_SmallDisplayShelf</li>
+						<li>sbz_DisplayShelf</li>
+						<li>sbz_NarrowTallDisplayShelf</li>
+						<li>sbz_TallDisplayShelf</li>
+						<li>sbz_TwoTierDisplayShelf</li>
+						<li>sbz_NarrowDisplayCabinet</li>
+						<li>sbz_DisplayCabinet</li>
+						<li>sbz_HangerShelf</li>
+						<li>sbz_WideHangerShelf</li>
+						<li>sbz_MidCrate</li>
+						<li>ReelStorageNewWoodCrate</li>
+						<li>DankPyon_Crate1x1c</li>
+						<li>DankPyon_Crate1x2c</li>
+						<li>DankPyon_Crate2x2c</li>
+						<li>ReelStorageNewLargeWoodCrate</li>
+						<li>sbz_TallCrate</li>
+						<li>DankPyon_RusticBarrelStack</li>
+						<li>ReelStorageNewBarrel</li>
+						<li>ABooks_BookPlinth</li>
+						<li>DankPyon_BundledSack1x1c</li>
+						<li>DankPyon_BundledSack2x2c</li>
+						<li>ASF_CoveredClayPot</li>
+						<li>sbz_DisplayTable</li>
+						<li>ASF_Granary</li>
+						<li>sbz_HalfPallet</li>
+						<li>DankPyon_IceCellar</li>
+						<li>DankPyon_RusticBarrelBigClosedDown</li>
+						<li>DankPyon_MetalStrongbox</li>
+						<li>sbz_MiniPallet</li>
+						<li>sbz_Pallet</li>
+						<li>PassThroughWindow</li>
+						<li>VFEM2_AilmentsShelf</li>
+						<li>sbz_RoundPedestal</li>
+						<li>DankPyon_RoyalChest</li>
+						<li>DankPyon_RusticChest</li>
+						<li>DankPyon_SackClosed</li>
+						<li>ASF_StorageTent</li>
+						<li>sbz_TextileRack</li>
+						<li>ASF_WovenBasket</li>
+						<li>ASF_WovenBasketDouble</li>
+						<li>ASF_WovenBasketTriple</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_Production</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>CraftingSpot</li>
+						<li>DankPyon_Workbench</li>
+						<li>VFE_ComponentFabricationBench</li>
+						<li>FabricationBench</li>
+						<li>DankPyon_Anvil</li>
+						<li>FueledSmithy</li>
+						<li>ElectricSmithy</li>
+						<li>VFE_TableSmithyLarge</li>
+						<li>HandTailoringBench</li>
+						<li>ElectricTailoringBench</li>
+						<li>VFE_TableTailorLarge</li>
+						<li>Ferny_VanityTable</li>
+						<li>Ferny_CostumingTable</li>
+						<li>TableSculpting</li>
+						<li>TableMachining</li>
+						<li>DrugLab</li>
+						<li>DankPyon_AlchemyBench</li>
+						<li>AM_AncientDismantlingWorkbench</li>
+						<li>Cinder_AncientWorkstation</li>
+						<li>AC_ArtisanWorkshop</li>
+						<li>DankPyon_Book_ScribeTable</li>
+						<li>DankPyon_Cauldron</li>
+						<li>PoweredCultivationBench</li>
+						<li>RBPEaselPainting</li>
+						<li>VFE_TableDrugLabElectric</li>
+						<li>AG_ForsakenForge</li>
+						<li>USH_GlittertechFabricator</li>
+						<li>DV_GolemancySpot</li>
+						<li>RBM_MilkingMachine</li>
+						<li>dvd_FrayCrafter</li>
+						<li>AC_Infuser</li>
+						<li>DankPyon_JewelryBench</li>
+						<li>VFE_TableMachiningLarge</li>
+						<li>VFEM2_LeatherBoilpot</li>
+						<li>MedicinalsLab</li>
+						<li>AC_OilPressWorkshop</li>
+						<li>BMT_TablePaleontology</li>
+						<li>DankPyon_DiggingSpot</li>
+						<li>DankPyon_MiningSpot</li>
+						<li>DankPyon_WaterSpot</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_Walls</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>Wall</li>
+						<li>RB_GlassWall</li>
+						<li>DankPyon_LogWall</li>
+						<li>RB_RusticWall</li>
+						<li>VFEArch_FineWall</li>
+						<li>RB_OrnateWall</li>
+						<li>RB_ClerestoryWall</li>
+						<li>RB_ReinforcedClerestoryWall</li>
+						<li>DankPyon_TudorWall</li>
+						<li>VFEM2_TimberedWall</li>
+						<li>VFEM2_ClothWall</li>
+						<li>DankPyon_CastleWall</li>
+						<li>DankPyon_CastleWallEmbrasures</li>
+						<li>RB_BarriersWall</li>
+						<li>VFEM2_Palisade</li>
+						<li>RB_ReinforcedGlassWall</li>
+						<li>SW_NormalGlitterGlassWall</li>
+						<li>SW_RoundedGlitterGlassWall</li>
+						<li>VFEM_Wall_Sterile</li>
+						<li>VFE_Wallpaper</li>
+						<li>RB_CellWall</li>
+						<li>VFEArch_ArmoredWall</li>
+						<li>RB_OverwallArmor</li>
+						<li>oracle_TireWall</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_Doors</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>Door</li>
+						<li>Autodoor</li>
+						<li>VFEArch_SingleDoor</li>
+						<li>DoorSaloon</li>
+						<li>DankPyon_LogGate</li>
+						<li>DankPyon_SlabDoor</li>
+						<li>RB_DoubleDoor</li>
+						<li>DankPyon_RusticDoor1x2c</li>
+						<li>DankPyon_Gate1x2c</li>
+						<li>OrnateDoor</li>
+						<li>VFEM2_2x1CastleDoor</li>
+						<li>VFEM2_2x1CastleGate</li>
+						<li>AM_GrandGate</li>
+						<li>RB_CellDoor</li>
+						<li>VFEArch_ArmoredDoor</li>
+						<li>SD_GlassDoorIrisEnhancedDouble</li>
+						<li>SD_LaserDoorDefault</li>
+						<li>PFS_AutodoorB</li>
+						<li>PFS_AutodoorC</li>
+						<li>PFS_HoloGlassAutodoor</li>
+						<li>PFS_SteelDoor</li>
+						<li>T_SealedDoor</li>
+						<li>SecurityDoor</li>
+						<li>ShipSecurityDoor</li>
+						<li>SD_GlassDoorDefault</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_ResourcesStorage</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>ASF_LargeLogPile</li>
+						<li>ASF_SmallLogPile</li>
+						<li>DankPyon_Timber1x1c</li>
+						<li>DankPyon_Timber1x2c</li>
+						<li>DankPyon_Timber2x2c</li>
+						<li>DankPyon_Bricks1x1c</li>
+						<li>DankPyon_Bricks1x2c</li>
+						<li>DankPyon_Bricks2x2c</li>
+						<li>DankPyon_IronIngots1x1c</li>
+						<li>DankPyon_IronIngots1x2c</li>
+						<li>DankPyon_IronIngots2x2c</li>
+						<li>DankPyon_Bale1x2c</li>
+						<li>DankPyon_HayBale2x2c</li>
+						<li>DankPyon_HayPile1x2c</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_InformationStorage</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>BookcaseSmall</li>
+						<li>Bookcase</li>
+						<li>WB_Storykeeper</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_FoodStorage</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>sbz_Fridge</li>
+						<li>sbz_LargeFridge</li>
+						<li>sbz_SingleChestFridge</li>
+						<li>sbz_DoubleChestFridge</li>
+						<li>sbz_SingleWallFridge</li>
+						<li>sbz_DoubleWallFridge</li>
+						<li>sbz_CorpseFridge</li>
+						<li>ReelStorageWineRack</li>
+						<li>ReelStorageMeatHook</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_Seating</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>DiningChair</li>
+						<li>Seat_ModernChair</li>
+						<li>Seat_AdvChair</li>
+						<li>DankPyon_LogChair</li>
+						<li>Seat_Bench</li>
+						<li>Stool</li>
+						<li>Museums_Bench_Small</li>
+						<li>DankPyon_LogBench1x2c</li>
+						<li>VFEE_GrandChair</li>
+						<li>DankPyon_RusticNobleChair</li>
+						<li>Armchair</li>
+						<li>Seat_Cushion</li>
+						<li>VFET_SittingSpot</li>
+						<li>ERN_RoundStool</li>
+						<li>ERN_BeanbagChair</li>
+						<li>ERN_RoundCouch</li>
+						<li>RRHefeiChair</li>
+						<li>RRShanghaiSofa</li>
+						<li>RRShanghaiSofaLong</li>
+						<li>RRNanjingSofa</li>
+						<li>Simple_Pink_Stool</li>
+						<li>Couch</li>
+						<li>VFES_ModernArmchair</li>
+						<li>VFES_ModernCouch</li>
+						<li>VFE_ModularCouch</li>
+						<li>PFS_Armchair</li>
+						<li>PFS_ArmchairB</li>
+						<li>PFS_Couch</li>
+						<li>PFS_DiningChair</li>
+						<li>PFS_Stool</li>
+						<li>PFS_StoolB</li>
+						<li>Seat_RoyalArmchair</li>
+						<li>DankPyon_RoyalArmchair</li>
+						<li>Seat_RoyalChair</li>
+						<li>VFEE_RoyalStool</li>
+						<li>DankPyon_RoyalThrone</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_SpacePlatform</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>VGE_GravjumperEngine</li>
+						<li>VGE_GravhulkEngine</li>
+						<li>GravEngine</li>
+						<li>Substructure</li>
+						<li>VGE_GravshipSubscaffold</li>
+						<li>TransparentFoundation_Substructure</li>
+						<li>GravshipHull</li>
+						<li>RB_SmoothGravshipHull</li>
+						<li>RB_GravshipWindowHull</li>
+						<li>RB_GravshipPanoramaHull</li>
+						<li>VacBarrier</li>
+						<li>VGE_VacBarrierDouble</li>
+						<li>VGE_VacBarrierTriple</li>
+						<li>VGE_VacBarrierQuintuple</li>
+						<li>GravFieldExtender</li>
+						<li>PilotConsole</li>
+						<li>SmallThruster</li>
+						<li>LargeThruster</li>
+						<li>VGE_GiantThruster</li>
+						<li>SignalJammer</li>
+						<li>GravAnchor</li>
+						<li>VGE_GravFieldAmplifier</li>
+						<li>VGE_EngineeringConsole</li>
+						<li>VGE_GravtechConsole</li>
+						<li>VGE_PilotCockpit</li>
+						<li>VGE_PilotBridge</li>
+						<li>VGE_CopilotConsole</li>
+						<li>VGE_CommsTerminal</li>
+						<li>VGE_SmallHeatsink</li>
+						<li>VGE_LargeHeatsink</li>
+						<li>VGE_GravheatAbsorber</li>
+						<li>VMF_GravshipWheelSmall</li>
+						<li>UV_VoidGravFieldExtender</li>
+						<li>UV_VoidThruster</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_Education</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>PE_TribalBell</li>
+						<li>PE_SchoolBell</li>
+						<li>PE_ElectricSchoolBell</li>
+						<li>PE_StoneSchoolDesk</li>
+						<li>SchoolDesk</li>
+						<li>PE_TouchscreenSchoolDesk</li>
+						<li>PE_LessonStone</li>
+						<li>Blackboard</li>
+						<li>PE_LargeBlackboard</li>
+						<li>PE_Whiteboard</li>
+						<li>PE_LargeWhiteboard</li>
+						<li>PE_HoloEducatorScreen</li>
+						<li>PE_LargeHoloEducatorScreen</li>
+						<li>PE_Projector</li>
+						<li>Joy_PunchingBag</li>
+						<li>VFEM2_ArcheryTarget</li>
+						<li>VFEM2_TrainingDummy</li>
+						<li>PE_StrikingBoard</li>
+						<li>PE_Cadaver</li>
+						<li>PE_ShootingTarget</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_Memorial</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>Grave</li>
+						<li>Wanzi_BigGrave</li>
+						<li>MassGrave</li>
+						<li>Sarcophagus</li>
+						<li>Wanzi_BigSarcophagus</li>
+						<li>DA_GrandSarcophagus</li>
+						<li>BigDA_GrandSarcophagus</li>
+						<li>Animal_Sarcophagus</li>
+						<li>VFE_AnimalSarcophagus</li>
+						<li>Animal_Sarcophagus_Large</li>
+						<li>DA_Coffin</li>
+						<li>BigDA_Coffin</li>
+						<li>SteleLarge</li>
+						<li>SteleGrand</li>
+						<li>VFEE_SteleSmall</li>
+						<li>Dryad_VikingShrine</li>
+						<li>Dryad_GauranlenShrine_Small</li>
+						<li>Dryad_GauranlenShrine_Large</li>
+						<li>DA_BurialUrn</li>
+						<li>DA_WallTomb</li>
+						<li>CryptoCoffin</li>
+						<li>Memorial</li>
+						<li>PreservationSarcophagus</li>
+						<li>PreservationSarcophagusMini</li>
+						<li>GraveColumnMod</li>
+						<li>MemorialStele</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_AerialTransport</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>PodLauncher</li>
+						<li>TransportPod</li>
+						<li>VVE_Smuggler_Blueprint</li>
+						<li>VVE_Mosquito_Blueprint</li>
+						<li>VVE_Cherokee_Blueprint</li>
+						<li>VVE_Frog_Blueprint</li>
+						<li>VVE_Toad_Blueprint</li>
+						<li>VVE_Goliath_Blueprint</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_GroundTransport</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>VVE_Dirtbike_Blueprint</li>
+						<li>VVE_Charley_Blueprint</li>
+						<li>VVE_Prowler_Blueprint</li>
+						<li>VVE_BangBus_Blueprint</li>
+						<li>SandPatrol_Blueprint</li>
+						<li>VVE_Mule_Blueprint</li>
+						<li>VVE_Traveller_Blueprint</li>
+						<li>VVE_Roadrunner_Blueprint</li>
+						<li>VVE_Snatcher_Blueprint</li>
+						<li>VVE_Wagon_Blueprint</li>
+						<li>VVE_Wisent_Blueprint</li>
+						<li>VVE_BigRig_Blueprint</li>
+						<li>VVE_Hermano_Blueprint</li>
+						<li>VVE_Lightning_Blueprint</li>
+						<li>VVE_Nomad_Blueprint</li>
+						<li>VVE_Springbok_Blueprint</li>
+						<li>HT_Blueprint</li>
+						<li>RVwithPD_Blueprint</li>
+						<li>Dreadnought_Blueprint</li>
+						<li>LandCarrier_Blueprint</li>
+						<li>MudHead_Blueprint</li>
+						<li>SCWintermuteBlueprint</li>
+						<li>UV_Blueprint</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_Heating</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>Campfire</li>
+						<li>VFET_LargeFire</li>
+						<li>Heater</li>
+						<li>ChemBoiler</li>
+						<li>Stone_DarklightCampfire</li>
+						<li>Stone_Campfire</li>
+						<li>VFEM2_Hearth</li>
+						<li>VFEM2_HearthDarklight</li>
+						<li>RB_OverwallFireplace</li>
+						<li>DankPyon_WoodBurningStove</li>
+						<li>DankPyon_Pyre</li>
+						<li>VFEC_HeatStones</li>
+						<li>VTE_IndustrialHeater</li>
+						<li>VTE_WallHeater</li>
+						<li>DV_PyrinthHeater</li>
+						<li>GDCWC_BUILDABLE_x2Oven</li>
+						<li>GDCWC_BUILDABLE_x3Oven</li>
+						<li>FireSpawner</li>
+						<li>Wall_HeatDevice</li>
+						<li>PFS_Heater</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_Cooling</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>PassiveCooler</li>
+						<li>VFEC_LargePassiveCooler</li>
+						<li>VTE_StandingCooler</li>
+						<li>Cooler</li>
+						<li>VTE_IndustrialCooler</li>
+						<li>CeilingFan</li>
+						<li>DankPyon_IceChest</li>
+						<li>GeoCool_GeothermalCooler</li>
+						<li>GeoCool_GeothermalFreezer</li>
+						<li>IceColumnMod</li>
+						<li>Wall_CoolDevice</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_AirManagement</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>VTE_AirDuct</li>
+						<li>VTE_UndergroundAirDuct</li>
+						<li>VTE_VentValve</li>
+						<li>Vent</li>
+						<li>VTE_ACCompressor</li>
+						<li>VTE_LargeACCompressor</li>
+						<li>VTE_ACControlUnit</li>
+						<li>VTE_ACUnit</li>
+						<li>VFES_AirPurifier</li>
+						<li>RB_ACUnitFloor</li>
+						<li>TemperatureGauge</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_PowerGeneration</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>VFE_PortableWoodFiredGenerator</li>
+						<li>WoodFiredGenerator</li>
+						<li>VFE_IndustrialWoodFiredGenerator</li>
+						<li>CA_WoodFiredTurbine</li>
+						<li>VFE_PortableChemfuelPoweredGenerator</li>
+						<li>AM_SmallGenerator</li>
+						<li>ChemfuelPoweredGenerator</li>
+						<li>VFE_IndustrialChemfuelPoweredGenerator</li>
+						<li>CA_ChemfuelTurbine</li>
+						<li>VHGE_HelixienGenerator</li>
+						<li>VHGE_IndustrialHelixienGenerator</li>
+						<li>CA_GasTurbine</li>
+						<li>SolarGenerator</li>
+						<li>VFE_AdvancedSolarGenerator</li>
+						<li>Windmill</li>
+						<li>WindTurbine</li>
+						<li>VFE_AdvancedWindTurbine</li>
+						<li>WatermillGenerator</li>
+						<li>VFE_AdvancedWatermillGenerator</li>
+						<li>GeothermalGenerator</li>
+						<li>VPE_AdvancedGeothermalGenerator</li>
+						<li>VFE_TidalGenerator</li>
+						<li>VPE_NuclearGenerator</li>
+						<li>AA_HexagelCoreReactor</li>
+						<li>BioferriteGenerator</li>
+						<li>BioReactor</li>
+						<li>HPGMHumanPowerGenerator</li>
+						<li>HamsterWheelGenerator</li>
+						<li>BioReactorBig</li>
+						<li>USH_SolarFlareBank</li>
+						<li>ToxifierGenerator</li>
+						<li>HempolineGenerator</li>
+						<li>HempSolarGenerator</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_PowerStorage</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>VFE_SmallBattery</li>
+						<li>Battery</li>
+						<li>VFE_LargeBattery</li>
+						<li>VFERE_SmallAdvancedBattery</li>
+						<li>VFE_AdvancedBattery</li>
+						<li>VFE_LargeAdvancedBattery</li>
+						<li>AA_BlueGelBattery</li>
+						<li>AA_HexaGelBattery</li>
+						<li>HempBattery</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_PowerManagement</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>PowerConduit</li>
+						<li>HiddenConduit</li>
+						<li>WaterproofConduit</li>
+						<li>PowerSwitch</li>
+						<li>TimerSwitch</li>
+						<li>TemperatureSwitch</li>
+						<li>Building_RTCircuitBreaker</li>
+						<li>Building_RTMakeshiftFuse</li>
+						<li>RF_PowerPole</li>
+						<li>RF_WallConnector</li>
+						<li>HempPowerConduit</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_Traps</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>TrapSpike</li>
+						<li>VFET_AnimalTrap</li>
+						<li>AM_TrapBlunt</li>
+						<li>RBSFE_LeafTrap</li>
+						<li>TrapIED_HighExplosive</li>
+						<li>TrapIED_Incendiary</li>
+						<li>TrapIED_EMP</li>
+						<li>TrapIED_Smoke</li>
+						<li>TrapIED_Firefoam</li>
+						<li>TrapIED_AntigrainWarhead</li>
+						<li>TrapIED_ToxGas</li>
+						<li>TrapIED_Deadlife</li>
+						<li>HunterDroneTrap</li>
+						<li>WaspDroneTrap</li>
+						<li>VFED_TrapIED_Shrapnel</li>
+						<li>VFED_TrapIED_ArmorPiercing</li>
+						<li>VFED_TrapIED_Cluster</li>
+						<li>VFES_BearTrap</li>
+						<li>VEFS_TrapLandmine</li>
+						<li>VEFS_TrapShockmine</li>
+						<li>Drone_HunterToxic_Trap</li>
+						<li>Drone_HunterAntigrainWarhead_Trap</li>
+						<li>Drone_HunterIncendiary_Trap</li>
+						<li>Drone_HunterEMP_Trap</li>
+						<li>Drone_HunterSmoke_Trap</li>
+						<li>USH_TrapIED_ADP</li>
+						<li>CinderTrapIED_Erosion</li>
+						<li>Electric_fence</li>
+						<li>Electric_fence_door</li>
+						<li>Plasma_fence</li>
+						<li>Plasma_fence_door</li>
+						<li>electricPanel</li>
+						<li>DetColumnMod</li>
+						<li>FlameColumnMod</li>
+						<li>EMPColumnMod</li>
+						<li>DeadColumnMod</li>
+						<li>ArrowSlitTrap</li>
+						<li>ArrowSlitTrap_Poison</li>
+						<li>ArrowSlitTrap_Fire</li>
+						<li>ArrowSlitTrap_Spear</li>
+						<li>ArrowSlitTrap_Knife</li>
+						<li>ArrowSlitTrap_Boulder</li>
+						<li>PressurePlate</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_Tables</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>Table_1x1c</li>
+						<li>TableCircular</li>
+						<li>Table_Counter</li>
+						<li>Table1x2c</li>
+						<li>DankPyon_RusticTable1x3c</li>
+						<li>Table2x2c</li>
+						<li>Table2x4c</li>
+						<li>Table3x3c</li>
+						<li>Table_interactive_1x1c</li>
+						<li>Table_interactive_1x2c</li>
+						<li>Table_interactive_2x2c</li>
+						<li>Table_interactive_3x3c</li>
+						<li>Table_interactive_2x4c</li>
+						<li>DankPyon_LogTable1x2c</li>
+						<li>DankPyon_LogTable1x3c</li>
+						<li>DankPyon_LogTable1x4c</li>
+						<li>DankPyon_LogTable2x4c</li>
+						<li>VFE_CoffeeTable</li>
+						<li>Table_Royal1x1c</li>
+						<li>Table_Royal1x2c</li>
+						<li>Table_Royal2x2c</li>
+						<li>Table_Royal2x4c</li>
+						<li>Table_Royal3x3c</li>
+						<li>VFEE_GrandTable</li>
+						<li>DankPyon_RoyalTable2x2c</li>
+						<li>DankPyon_RoyalTable2x4c</li>
+						<li>AM_Neolithic_StoneTable_1x2c</li>
+						<li>AM_Neolithic_StoneTable_2x2c</li>
+						<li>AM_Neolithic_StoneTable_2x4c</li>
+						<li>AM_Neolithic_StoneTable_3x3c</li>
+						<li>AM_Neolithic_WoodenTable_1x2c</li>
+						<li>AM_Neolithic_WoodenTable_2x2c</li>
+						<li>AM_Neolithic_WoodenTable_2x4c</li>
+						<li>AM_Neolithic_WoodenTable_3x3c</li>
+						<li>DankPyon_RusticRoundTable2x2c</li>
+						<li>DankPyon_RusticCounter1x3c</li>
+						<li>ERN_RoundTableSmall</li>
+						<li>ERN_RoundTableLarge</li>
+						<li>RRSuzhouDesk</li>
+						<li>RRAnqingDesk</li>
+						<li>RRHangzhouStand</li>
+						<li>RRNingboStand</li>
+						<li>RRXihuStand</li>
+						<li>RRPingxiangDiningTable</li>
+						<li>RRPingxiangDiningTableTwo</li>
+						<li>RRNanchangDiningTable</li>
+						<li>RRLijiangEndtable</li>
+						<li>PFS_TableMini</li>
+						<li>PFS_TableMiniB</li>
+						<li>PFS_TableB</li>
+						<li>PFS_TableC</li>
+						<li>PFS_HexaTable</li>
+						<li>PFS_ZFrameTable</li>
+						<li>PFS_Table3x2a</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_Lighting</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>TorchLamp</li>
+						<li>DankPyon_Candle</li>
+						<li>DankPyon_Candles</li>
+						<li>DA_Candles</li>
+						<li>DA_DarkCandles</li>
+						<li>DA_BloodCandles</li>
+						<li>DankPyon_Candelabra</li>
+						<li>DankPyon_CandleStand</li>
+						<li>Brazier</li>
+						<li>DankPyon_WallLamp</li>
+						<li>StandingLamp</li>
+						<li>VD_TableLamp</li>
+						<li>WH_GreenLamp</li>
+						<li>VFE_DeskLamp</li>
+						<li>WallLamp</li>
+						<li>SunLamp</li>
+						<li>VFE_FloorLamp</li>
+						<li>RB_FloorLamp</li>
+						<li>Light_Streetlamp</li>
+						<li>VFEPD_AP_LamplightA_Functional</li>
+						<li>FloodLight</li>
+						<li>VFEE_Candelabra</li>
+						<li>Chemlamp</li>
+						<li>ChemlampPost</li>
+						<li>VFE_RoyalLamp</li>
+						<li>Spacer_OutdoorLamp</li>
+						<li>DA_SepulchralBrazier</li>
+						<li>DA_GrandCandelabra</li>
+						<li>DA_SepulchralStatue</li>
+						<li>BMT_DisplayLight</li>
+						<li>PFK_FairyLights</li>
+						<li>ErokLanternWhiteS</li>
+						<li>ErokLanternWhiteSE</li>
+						<li>ErokLanternWhite</li>
+						<li>ErokLanternWhiteE</li>
+						<li>ErokLanternMixedR</li>
+						<li>ucp_holodancerbase</li>
+						<li>MorrowRim_DunmerPaperLanternElectric_A</li>
+						<li>SkyLightA</li>
+						<li>SkyLightD</li>
+						<li>SkyLightB</li>
+						<li>SkyLightC</li>
+						<li>ERN_RoundLamp</li>
+						<li>RRDandongLamp</li>
+						<li>RRJinzhouLamp</li>
+						<li>DV_PyrinthLamp</li>
+						<li>DV_PyrinthBrazier</li>
+						<li>LightColumnMod</li>
+						<li>DarkColumnMod</li>
+						<li>SunColumnMod</li>
+						<li>Wall_SunDevice</li>
+						<li>GrowLamp</li>
+						<li>MSI_TubeGrowLights</li>
+						<li>PFS_CubeLight</li>
+						<li>PFS_TriLight</li>
+						<li>PFS_FloorlineLight</li>
+						<li>LavalampO</li>
+						<li>LavalampR</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_Bedroom</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>SleepingSpot</li>
+						<li>DankPyon_BedLog</li>
+						<li>DankPyon_BedWicker</li>
+						<li>SlabBed</li>
+						<li>DankPyon_StrawBed</li>
+						<li>Bedroll</li>
+						<li>VFEM2_FurBed</li>
+						<li>Bed</li>
+						<li>DankPyon_Bed_Rustic_Red</li>
+						<li>Bed_Ergonomic</li>
+						<li>Bed_AdvBed</li>
+						<li>RoyalBed</li>
+						<li>DankPyon_RoyalTudorBed</li>
+						<li>Bed_Kingsize</li>
+						<li>VFEC_Tent</li>
+						<li>EndTable</li>
+						<li>DankPyon_RusticTallEndTable</li>
+						<li>DankPyon_RusticCloset</li>
+						<li>DankPyon_RusticCloset1x2c</li>
+						<li>Dresser</li>
+						<li>Table_Wardrobe</li>
+						<li>Table_IlluminatedEndTable</li>
+						<li>Table_IlluminatedDresser</li>
+						<li>VFES_Table_IlluminatedWardrobe</li>
+						<li>DankPyon_RoyalEndTable</li>
+						<li>DankPyon_RoyalDresser</li>
+						<li>DankPyon_RoyalCloset</li>
+						<li>VFEE_RoyalMirror</li>
+						<li>Bed_StoneSlab</li>
+						<li>AM_StoneBedroll</li>
+						<li>AM_AncientDoubleBed</li>
+						<li>ZCL_AlarmClock</li>
+						<li>ZCL_ElectronicAlarmClock</li>
+						<li>WhiteNoiseMachine</li>
+						<li>WhiteNoiseDevice</li>
+						<li>ERN_RoundBed</li>
+						<li>ERN_RoundDoubleBed</li>
+						<li>ERN_RoundDresser</li>
+						<li>ERN_RoundEndtable</li>
+						<li>RRKunmingSingleBed</li>
+						<li>RRTaiyuanDoubleBed</li>
+						<li>RRChangzhiSingleBed</li>
+						<li>RRYunchengDoubleBed</li>
+						<li>RRLincangDresser</li>
+						<li>RRDalianWardrobe</li>
+						<li>SingleHammock</li>
+						<li>DoubleHammock</li>
+						<li>SingleCushionBed</li>
+						<li>DoubleCushionBed</li>
+						<li>VFEC_Mosi_DoubleTent</li>
+						<li>PFS_Bed</li>
+						<li>PFS_DoubleBed</li>
+						<li>PFS_EndTable</li>
+						<li>PFS_DresserA</li>
+						<li>PFS_DresserB</li>
+						<li>Table_RoyalDresser</li>
+						<li>VFE_RoyalWardrobe</li>
+						<li>Triple_Ergonomic</li>
+						<li>Quadra_Ergonomic</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_Ranching</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>PenMarker</li>
+						<li>ReelStorageAnimalFeeder</li>
+						<li>Fence</li>
+						<li>VFEArch_PicketFence</li>
+						<li>VFEArch_BrickFence</li>
+						<li>VFEArch_ChainlinkFence</li>
+						<li>VFEArch_InvisibleFence</li>
+						<li>VFEArch_LowFence</li>
+						<li>FenceGate</li>
+						<li>AutoFenceGate</li>
+						<li>VFEArch_AnimalGate</li>
+						<li>AnimalFlap</li>
+						<li>AutoAnimalFlap</li>
+						<li>EggBox</li>
+						<li>BasicIncubator</li>
+						<li>AdvancedIncubator</li>
+						<li>MF_Building_AdvanceEggHatcher</li>
+						<li>AquafaunaRegulator</li>
+						<li>FishBay</li>
+						<li>Basic_EggIncubator</li>
+						<li>Normal_EggIncubator</li>
+						<li>AnimalHarvestingSpot</li>
+						<li>AnimalMilkingSpot</li>
+						<li>AnimalShearingSpot</li>
+						<li>AnimalSlaughteringSpot</li>
+						<li>AnimalTrainingSpot</li>
+						<li>HighVoltageFisher</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_ProcessingProduction</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>DankPyon_Trestle</li>
+						<li>DankPyon_SawTable</li>
+						<li>DankPyon_Furnace</li>
+						<li>DankPyon_Kiln</li>
+						<li>DankPyon_Smelter</li>
+						<li>DankPyon_BlastFurnace</li>
+						<li>VFE_FueledSmelter</li>
+						<li>ElectricSmelter</li>
+						<li>DankPyon_StonecuttingSpot</li>
+						<li>TableStonecutter</li>
+						<li>VFE_TableStonecutterElectric</li>
+						<li>BiofuelRefinery</li>
+						<li>VFEC_WoodFiredCrematorium</li>
+						<li>ElectricCrematorium</li>
+						<li>DankPyon_CharcoalPile</li>
+						<li>DankPyon_RawhideRack</li>
+						<li>DankPyon_TanningRack</li>
+						<li>DankPyon_TanningDrum</li>
+						<li>DankPyon_Press_Paper</li>
+						<li>DankPyon_SilkBed</li>
+						<li>DankPyon_WindMill</li>
+						<li>DankPyon_WaterMill</li>
+						<li>DankPyon_IceBlock_Maker</li>
+						<li>DankPyon_SpinningWheel</li>
+						<li>DankPyon_ClothSpinner</li>
+						<li>DankPyon_CleaningBench</li>
+						<li>DankPyon_MendingBench</li>
+						<li>VFEC_ConcretePress</li>
+						<li>VFEC_TyrianFarm</li>
+						<li>BreadMoAM_OreDressingMachine</li>
+						<li>USH_MolecularDisassembler</li>
+						<li>USH_NeutroamineExtractor</li>
+						<li>Extrematorium</li>
+						<li>PlasmaSmelter</li>
+						<li>AdvancedBiofuelRefinery</li>
+						<li>LingItemCuter</li>
+						<li>EquipmentReinforcer</li>
+						<li>SmokeleafAutoTrimmer</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_Kitchen</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>ButcherSpot</li>
+						<li>DankPyon_ButchersBlock</li>
+						<li>TableButcher</li>
+						<li>VFE_TableButcherElectric</li>
+						<li>DankPyon_StoneOven</li>
+						<li>DankPyon_StoneOvenLarge</li>
+						<li>DankPyon_Smoker</li>
+						<li>FueledStove</li>
+						<li>ElectricStove</li>
+						<li>VFE_TableStoveLarge</li>
+						<li>VCE_ElectricHauteSection</li>
+						<li>NutrientPasteDispenser</li>
+						<li>VCE_ElectricPot</li>
+						<li>VCE_Grill</li>
+						<li>VCE_DeepFrier</li>
+						<li>VCE_SushiPrepTable</li>
+						<li>DankPyon_DryingRack_Small</li>
+						<li>DankPyon_DryingRack_Big</li>
+						<li>DankPyon_Presser</li>
+						<li>DankPyon_Grill</li>
+						<li>DankPyon_Millstone</li>
+						<li>VCE_StewPot</li>
+						<li>TSF_PitHearth</li>
+						<li>SV_BoilingPot</li>
+						<li>VCE_BakeryOven_Fueled</li>
+						<li>VCE_BakeryOven_Electric</li>
+						<li>VCE_CondimentPrepTable</li>
+						<li>VCE_CanningMachine</li>
+						<li>AC_BottlingStation</li>
+						<li>AC_DairyProcessingStation</li>
+						<li>AC_VinegarCask</li>
+						<li>AC_ArtisanalGrinder</li>
+						<li>VCE_SoyFermenter</li>
+						<li>VCE_VegMilkExtractor</li>
+						<li>VBE_SodaFountain</li>
+						<li>VBE_Bar</li>
+						<li>VBE_EspressoMachineBuilding</li>
+						<li>DankPyon_StewPot</li>
+						<li>DankPyon_SlopPot</li>
+						<li>DankPyon_SlopPot_Fondue</li>
+						<li>DankPyon_SlopPot_Stew</li>
+						<li>Brewery</li>
+						<li>TSF_SakeBarrel</li>
+						<li>BarrelProcessor</li>
+						<li>VBE_WhiskeyCask</li>
+						<li>AM_GrogDispenser</li>
+						<li>VBE_AmbrandyDistillery</li>
+						<li>VBE_TequilaBarrel</li>
+						<li>VBE_VodkaDrum</li>
+						<li>DV_BloodwineBarrel</li>
+						<li>VBE_GinStill</li>
+						<li>Lambda_CactusRumStill</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_Farming</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>DankPyon_PlowedSoil</li>
+						<li>Lambda_TilledSand</li>
+						<li>DankPyon_GardeningBox</li>
+						<li>HydroponicsBasin</li>
+						<li>VFEM2_Apiary</li>
+						<li>DankPyon_Post</li>
+						<li>DankPyon_Apiary</li>
+						<li>VFE_Ecosystem</li>
+						<li>VFE_Scarecrow</li>
+						<li>VFE_Sprinkler</li>
+						<li>SeedPackingBench</li>
+						<li>SeedPackingCraftingSpot</li>
+						<li>MSI_StonePlanter</li>
+						<li>SpaceBucket</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+			</values>
+		</categoryOverrides>
+		<skippedParentCategoryIds />
 	</ModSettings>
 </SettingsBlock>

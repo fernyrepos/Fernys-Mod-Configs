@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="GuldenBiome.EldenRim_GuldenForest_ModSettings">
+		<EldenRim_GuldenForest_LockAurelian>True</EldenRim_GuldenForest_LockAurelian>
+		<addToScore>0.100000001</addToScore>
+	</ModSettings>
+</SettingsBlock>

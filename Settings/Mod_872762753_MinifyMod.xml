@@ -36,6 +36,7 @@
 			<li>AM_Entrance_Bunker</li>
 			<li>AncientHatch</li>
 			<li>VQEA_AncientVaultDoor</li>
+			<li>VQEA_AncientVaultWall</li>
 			<li>VQEA_ArchiteCapsuleContainment_Empty</li>
 			<li>VQEA_ArchiteCapsuleContainment</li>
 			<li>VVE_ArtilleryWreck</li>
@@ -64,6 +65,7 @@
 			<li>VVE_ClassicCarWreck</li>
 			<li>Reverse_Engineered_ClimateAdjuster</li>
 			<li>ClimateAdjuster</li>
+			<li>VQEA_PneumaticTubes_Terminus_Closed</li>
 			<li>VQED_ClosedRotstinkVent</li>
 			<li>DV_Golem_ComponentBase</li>
 			<li>WarpedObelisk_Duplicator</li>
@@ -92,6 +94,7 @@
 			<li>DragonNest</li>
 			<li>VDE_DryadNest</li>
 			<li>EggSac</li>
+			<li>VQEA_PneumaticTubes_Terminus</li>
 			<li>USH_EncryptedCrate</li>
 			<li>EndlessPit2x2c</li>
 			<li>EndlessPit3x2c</li>
@@ -133,6 +136,7 @@
 			<li>DankPyon_HornetNest</li>
 			<li>PE_HoloEducatorScreen</li>
 			<li>PE_LargeHoloEducatorScreen</li>
+			<li>VPE_IceCrystal</li>
 			<li>Shuttle</li>
 			<li>VQED_InactiveDeadlifeVent</li>
 			<li>VQED_IndustrialBurnoutGenerator</li>
@@ -178,6 +182,12 @@
 			<li>UV_HeartPitGate</li>
 			<li>VEE_InertPitGate</li>
 			<li>PitGateExit</li>
+			<li>VQEA_PneumaticTubeLaunchPort</li>
+			<li>VQEA_PneumaticTubes</li>
+			<li>VQEA_PneumaticTubes_Long</li>
+			<li>VQEA_PneumaticTubes_Corner</li>
+			<li>VQEA_PneumaticTubes_Triple</li>
+			<li>VQEA_PneumaticTubes_Wall</li>
 			<li>GR_RandomBooster</li>
 			<li>GR_RandomExcavator</li>
 			<li>AG_RandomGeneTool</li>
@@ -222,6 +232,7 @@
 			<li>ShipChunk_yellow_small</li>
 			<li>VEE_SmokeVent</li>
 			<li>MA_SporemoleBurrow</li>
+			<li>YS_StabilizerTotemJin</li>
 			<li>Gomi_SimpleStair</li>
 			<li>VPER_Runecircle_Standard</li>
 			<li>DV_Golem_SteelBase</li>
@@ -237,7 +248,6 @@
 			<li>VEE_ToxicVent</li>
 			<li>DankPyon_Trench</li>
 			<li>VFES_Trench</li>
-			<li>TrenchWalls</li>
 			<li>DA_TrollBurrow</li>
 			<li>DA_FreshTrollBurrow</li>
 			<li>VVE_TruckWreck</li>
@@ -246,6 +256,7 @@
 			<li>TwistedArchotechSupport_Vertical</li>
 			<li>WarpedObelisk_Mutator</li>
 			<li>AM_Entrance_UndergroundGarage</li>
+			<li>VQEA_PneumaticTubes_Underground</li>
 			<li>VQEA_VaultExitRamp</li>
 			<li>VQEA_VaultRamp</li>
 			<li>WarpedObelisk_Abductor</li>

@@ -39,6 +39,8 @@
 				<li>Plant_GuldenConifer</li>
 				<li>Plant_GuldenShrub</li>
 				<li>Plant_SmallGuldenTree</li>
+				<li>Plant_ColdPine</li>
+				<li>Plant_SnowPine</li>
 			</keys>
 			<values>
 				<li>
@@ -214,6 +216,16 @@
 					<selectedTexturePath>BetterTrees/AltDjeeshkaGuldenTree</selectedTexturePath>
 					<minScale>1.67253518</minScale>
 					<maxScale>3.03679585</maxScale>
+				</li>
+				<li>
+					<selectedTexturePath>vanilla</selectedTexturePath>
+					<minScale>2.23556328</minScale>
+					<maxScale>4.87746477</maxScale>
+				</li>
+				<li>
+					<selectedTexturePath>vanilla</selectedTexturePath>
+					<minScale>1.97570419</minScale>
+					<maxScale>5.09401417</maxScale>
 				</li>
 			</values>
 		</treeSettings>

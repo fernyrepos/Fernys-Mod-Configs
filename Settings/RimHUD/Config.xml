@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Config Version="1.17.5">
+  <InspectPane>
+    <Height>265</Height>
+    <TabWidth>86</TabWidth>
+  </InspectPane>
+  <Text>
+    <LabelWidth>97</LabelWidth>
+    <ValueWidth>51</ValueWidth>
+  </Text>
+  <TutorialComplete />
+</Config>
