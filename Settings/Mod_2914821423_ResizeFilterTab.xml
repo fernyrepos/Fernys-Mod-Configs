@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="ResizeFilterTab.Settings">
+		<StorageHeight>700</StorageHeight>
+		<StorageWidth>430</StorageWidth>
+	</ModSettings>
+</SettingsBlock>

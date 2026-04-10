@@ -3,8 +3,6 @@
 	<ModSettings Class="FacialAnimation.FacialAnimationModSettings">
 		<IgnoreEnableAnimationForRaceXenoTypeListAA>
 			<li>CreepJoiner-Hussar</li>
-			<li>CreepJoiner-Yttakin</li>
-			<li>CreepJoiner-VREA_AndroidAwakened</li>
 			<li>CreepJoiner-VREA_AndroidBasic</li>
 			<li>CreepJoiner-VRE_Insector</li>
 			<li>CreepJoiner-Pigskin</li>
@@ -19,21 +17,17 @@
 			<li>CreepJoiner-AG_Hiveling</li>
 			<li>CreepJoiner-VREH_Uhlan</li>
 			<li>CreepJoiner-RBM_Minotaur</li>
-			<li>CreepJoiner-RBSF_Faun</li>
 			<li>CreepJoiner-DV_Venator</li>
 			<li>CreepJoiner-VRE_Boarskin</li>
 			<li>CreepJoiner-VRE_Lycan</li>
 			<li>CreepJoiner-VRE_Fungoid</li>
-			<li>CreepJoiner-DV_Bogleg</li>
 			<li>Human-Hussar</li>
 			<li>Human-Pigskin</li>
-			<li>Human-DV_Bogleg</li>
 			<li>Human-VRE_Fungoid</li>
 			<li>Human-VRE_Lycan</li>
 			<li>Human-VRE_Boarskin</li>
 			<li>Human-DV_Venator</li>
 			<li>Human-RBM_Minotaur</li>
-			<li>Human-RBSF_Faun</li>
 			<li>Human-VREH_Uhlan</li>
 			<li>Human-AG_Mycormorph</li>
 			<li>Human-AG_Malachai</li>
@@ -44,8 +38,6 @@
 			<li>Human-AG_Hiveling</li>
 			<li>Human-AG_Nereid</li>
 			<li>Human-AG_Forsaken</li>
-			<li>Human-Yttakin</li>
-			<li>Human-VREA_AndroidAwakened</li>
 			<li>Human-VREA_AndroidBasic</li>
 			<li>Human-VRE_Insector</li>
 			<li>Human-HiverPrince</li>
@@ -77,8 +69,6 @@
 			<li>CreepJoiner-Bonobo</li>
 			<li>CreepJoiner-Orangutan</li>
 			<li>CreepJoiner-RimworldMonkey</li>
-			<li>Human-Dirtmole</li>
-			<li>CreepJoiner-Dirtmole</li>
 			<li>Human-Quartzian_Xeno</li>
 			<li>CreepJoiner-Quartzian_Xeno</li>
 			<li>Human-GS_Goliann</li>

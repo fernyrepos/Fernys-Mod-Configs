@@ -2,7 +2,7 @@
 <Config Version="1.17.5">
   <InspectPane>
     <Height>265</Height>
-    <TabWidth>86</TabWidth>
+    <TabWidth>100</TabWidth>
   </InspectPane>
   <Text>
     <LabelWidth>97</LabelWidth>

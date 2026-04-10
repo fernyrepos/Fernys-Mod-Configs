@@ -4,5 +4,6 @@
 		<centerMainMenuPanel>False</centerMainMenuPanel>
 		<windowOpacity>1</windowOpacity>
 		<enableOutline>True</enableOutline>
+		<enableColonistBarBackground>False</enableColonistBarBackground>
 	</ModSettings>
 </SettingsBlock>
