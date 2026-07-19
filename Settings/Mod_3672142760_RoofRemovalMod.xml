@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="MUR_RoofRemovalByCollapse.RoofRemovalSettings">
+		<depthSearchRange>25</depthSearchRange>
+		<collapsedRocksHP>5000</collapsedRocksHP>
+		<chanceNothing>80</chanceNothing>
+		<chanceChunk>20</chanceChunk>
+		<chanceSteel>0</chanceSteel>
+		<chanceSilver>0</chanceSilver>
+		<chanceGold>0</chanceGold>
+		<chancePlasteel>0</chancePlasteel>
+		<chanceComponent>0</chanceComponent>
+		<chanceJade>0</chanceJade>
+		<chanceUranium>0</chanceUranium>
+		<dropAmountChunk>1</dropAmountChunk>
+		<dropAmountSteel>0</dropAmountSteel>
+		<dropAmountSilver>0</dropAmountSilver>
+		<dropAmountGold>0</dropAmountGold>
+		<dropAmountPlasteel>0</dropAmountPlasteel>
+		<dropAmountComponent>0</dropAmountComponent>
+		<dropAmountJade>0</dropAmountJade>
+		<dropAmountUranium>0</dropAmountUranium>
+	</ModSettings>
+</SettingsBlock>

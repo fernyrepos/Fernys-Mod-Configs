@@ -3,6 +3,7 @@
 	<ModSettings Class="NiceInventoryTab.Settings">
 		<TabWidth>701</TabWidth>
 		<EnableAutoWear>False</EnableAutoWear>
+		<AlternativeLayout>False</AlternativeLayout>
 		<QualityColors>
 			<li>RGBA(0.541, 0.282, 0.125, 1.000)</li>
 			<li>RGBA(0.667, 0.467, 0.231, 1.000)</li>
@@ -30,5 +31,6 @@
 			<li>False</li>
 			<li>False</li>
 		</QualityOnlyOnHover>
+		<RefreshDelay>90</RefreshDelay>
 	</ModSettings>
 </SettingsBlock>

@@ -1,0 +1,184 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="EOTR.EchoesOfTheRim_Settings">
+		<structureDataSaved>
+			<keys>
+				<li>BanditCamp</li>
+				<li>AncientComplex</li>
+				<li>AncientComplex_Mechanitor</li>
+				<li>AncientStockpile</li>
+				<li>AbandonedSettlement</li>
+				<li>OpportunitySite_AncientInfestedSettlement</li>
+				<li>OpportunitySite_AncientWarehouse</li>
+				<li>OpportunitySite_AncientChemfuelRefinery</li>
+				<li>OpportunitySite_AncientGarrison</li>
+				<li>OpportunitySite_AncientLaunchSite</li>
+				<li>Opportunity_OrbitalWreck</li>
+				<li>Opportunity_MechanoidPlatform</li>
+				<li>Opportunity_AbandonedPlatform</li>
+				<li>AG_AbandonedBiotechLab</li>
+				<li>ABooks_RuinedLibrary</li>
+				<li>GR_AbandonedLab</li>
+				<li>VQE_AncientSilo</li>
+				<li>AM_MALL_S_Site</li>
+				<li>AM_MALL_L_Site</li>
+				<li>AM_ReserveSite</li>
+				<li>AM_StreetSite</li>
+				<li>ACM_AncientRandomComplex</li>
+				<li>DankPyon_Small_Ruin</li>
+				<li>DankPyon_Medium_Ruin</li>
+				<li>DankPyon_Big_Snake_Ruin</li>
+				<li>Cultists_1Tier</li>
+				<li>Cultists_2Tier</li>
+				<li>Cultists_3Tier</li>
+			</keys>
+			<values>
+				<li>
+					<labelCap>Bandit camp</labelCap>
+					<weight>10</weight>
+					<source>Core</source>
+				</li>
+				<li>
+					<labelCap>Ancient complex</labelCap>
+					<weight>10</weight>
+					<source>Ideology</source>
+				</li>
+				<li>
+					<labelCap>Ancient mechanitor complex</labelCap>
+					<weight>10</weight>
+					<source>Biotech</source>
+				</li>
+				<li>
+					<labelCap>Ancient stockpile</labelCap>
+					<weight>10</weight>
+					<source>Odyssey</source>
+				</li>
+				<li>
+					<labelCap>Abandoned settlement</labelCap>
+					<weight>10</weight>
+					<source>Odyssey</source>
+				</li>
+				<li>
+					<labelCap>Infested settlement</labelCap>
+					<weight>10</weight>
+					<source>Odyssey</source>
+				</li>
+				<li>
+					<labelCap>Ancient warehouse</labelCap>
+					<weight>10</weight>
+					<source>Odyssey</source>
+				</li>
+				<li>
+					<labelCap>Ancient chemfuel refinery</labelCap>
+					<weight>10</weight>
+					<source>Odyssey</source>
+				</li>
+				<li>
+					<labelCap>Ancient garrison</labelCap>
+					<weight>10</weight>
+					<source>Odyssey</source>
+				</li>
+				<li>
+					<labelCap>Ancient launch site</labelCap>
+					<weight>10</weight>
+					<source>Odyssey</source>
+				</li>
+				<li>
+					<labelCap IsNull="True" />
+					<weight>10</weight>
+					<orbital>True</orbital>
+					<source>Odyssey</source>
+				</li>
+				<li>
+					<labelCap IsNull="True" />
+					<weight>10</weight>
+					<orbital>True</orbital>
+					<source>Odyssey</source>
+				</li>
+				<li>
+					<labelCap IsNull="True" />
+					<weight>10</weight>
+					<orbital>True</orbital>
+					<source>Odyssey</source>
+				</li>
+				<li>
+					<labelCap>Abandoned xenogenetics lab</labelCap>
+					<weight>10</weight>
+					<source>Alpha Genes</source>
+				</li>
+				<li>
+					<labelCap>Ruined library</labelCap>
+					<weight>10</weight>
+					<source>Alpha Books</source>
+				</li>
+				<li>
+					<labelCap>Abandoned bestiagenetics lab</labelCap>
+					<weight>10</weight>
+					<source>Vanilla Genetics Expanded</source>
+				</li>
+				<li>
+					<labelCap>Ancient silo</labelCap>
+					<weight>10</weight>
+					<source>Vanilla Quests Expanded - Deadlife</source>
+				</li>
+				<li>
+					<labelCap>Mall</labelCap>
+					<weight>10</weight>
+					<source>Ancient urban ruins</source>
+				</li>
+				<li>
+					<labelCap>Mall</labelCap>
+					<weight>10</weight>
+					<source>Ancient urban ruins</source>
+				</li>
+				<li>
+					<labelCap>Reserve</labelCap>
+					<weight>10</weight>
+					<source>Ancient urban ruins</source>
+				</li>
+				<li>
+					<labelCap>Street</labelCap>
+					<weight>10</weight>
+					<source>Ancient urban ruins</source>
+				</li>
+				<li>
+					<labelCap>Architectural ruins</labelCap>
+					<weight>10</weight>
+					<source>Ancient urban ruins</source>
+				</li>
+				<li>
+					<labelCap>Small ruin</labelCap>
+					<weight>10</weight>
+					<source>Medieval Overhaul</source>
+				</li>
+				<li>
+					<labelCap>Large ruin</labelCap>
+					<weight>10</weight>
+					<source>Medieval Overhaul</source>
+				</li>
+				<li>
+					<labelCap>Snake infested ruin</labelCap>
+					<weight>10</weight>
+					<source>Medieval Overhaul</source>
+				</li>
+				<li>
+					<labelCap>Small cultists hideout</labelCap>
+					<weight>10</weight>
+					<source>Medieval Overhaul</source>
+				</li>
+				<li>
+					<labelCap>Medium cultist hideout</labelCap>
+					<weight>10</weight>
+					<source>Medieval Overhaul</source>
+				</li>
+				<li>
+					<labelCap>Large cultists hideout</labelCap>
+					<weight>10</weight>
+					<source>Medieval Overhaul</source>
+				</li>
+			</values>
+		</structureDataSaved>
+		<despawnTimer>5</despawnTimer>
+		<chanceForInterruptionPerTile>0.00999999978</chanceForInterruptionPerTile>
+	</ModSettings>
+</SettingsBlock>

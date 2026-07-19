@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="ModernNotifications.StyledWarningsSettings">
+		<truncateDockedMessages>False</truncateDockedMessages>
+		<showPerfMeter>True</showPerfMeter>
+		<sizePerf>0.859848499</sizePerf>
+		<hamburgerOpen>False</hamburgerOpen>
+		<deferToDeclutter>False</deferToDeclutter>
+		<opacityMigrated>True</opacityMigrated>
+	</ModSettings>
+</SettingsBlock>

@@ -131,6 +131,11 @@
 				<li>Ferny_Explosives</li>
 				<li>Ferny_CombatEquipment</li>
 				<li>Ferny_AnimalImplants</li>
+				<li>Ferny_PlatformTransport</li>
+				<li>Intelligences</li>
+				<li>Ferny_Hacking</li>
+				<li>VFEFactory_Factories</li>
+				<li>BfG_AstroBiotech</li>
 			</keys>
 			<values>
 				<li />
@@ -233,6 +238,11 @@
 				<li>
 					<sortBy>Value</sortBy>
 				</li>
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
 				<li />
 				<li />
 				<li />
@@ -383,8 +393,12 @@
 				<li>Ferny_Tables</li>
 				<li>Ferny_AnimalImplants</li>
 				<li>Ferny_Farming</li>
+				<li>Ferny_Summon</li>
+				<li>VFEFactory_Factories</li>
 			</keys>
 			<values>
+				<li>False</li>
+				<li>False</li>
 				<li>False</li>
 				<li>False</li>
 				<li>False</li>
@@ -539,6 +553,12 @@
 				<li>Ferny_ProcessingProduction</li>
 				<li>Ferny_Kitchen</li>
 				<li>Ferny_Farming</li>
+				<li>Orders</li>
+				<li>MultiFloors</li>
+				<li>Ferny_Summon</li>
+				<li>Anomaly</li>
+				<li>Ferny_Mechanoids</li>
+				<li>VFEFactory_Factories</li>
 			</keys>
 			<values>
 				<li>
@@ -578,7 +598,6 @@
 						<li>DankPyon_MetalStrongbox</li>
 						<li>sbz_MiniPallet</li>
 						<li>sbz_Pallet</li>
-						<li>PassThroughWindow</li>
 						<li>VFEM2_AilmentsShelf</li>
 						<li>sbz_RoundPedestal</li>
 						<li>DankPyon_RoyalChest</li>
@@ -614,23 +633,19 @@
 						<li>DrugLab</li>
 						<li>DankPyon_AlchemyBench</li>
 						<li>AM_AncientDismantlingWorkbench</li>
-						<li>Cinder_AncientWorkstation</li>
 						<li>AC_ArtisanWorkshop</li>
 						<li>DankPyon_Book_ScribeTable</li>
 						<li>DankPyon_Cauldron</li>
-						<li>PoweredCultivationBench</li>
 						<li>RBPEaselPainting</li>
 						<li>VFE_TableDrugLabElectric</li>
 						<li>AG_ForsakenForge</li>
 						<li>USH_GlittertechFabricator</li>
 						<li>DV_GolemancySpot</li>
 						<li>RBM_MilkingMachine</li>
-						<li>dvd_FrayCrafter</li>
 						<li>AC_Infuser</li>
 						<li>DankPyon_JewelryBench</li>
 						<li>VFE_TableMachiningLarge</li>
 						<li>VFEM2_LeatherBoilpot</li>
-						<li>MedicinalsLab</li>
 						<li>AC_OilPressWorkshop</li>
 						<li>BMT_TablePaleontology</li>
 						<li>DankPyon_DiggingSpot</li>
@@ -691,13 +706,8 @@
 						<li>VFEArch_ArmoredDoor</li>
 						<li>SD_GlassDoorIrisEnhancedDouble</li>
 						<li>SD_LaserDoorDefault</li>
-						<li>PFS_AutodoorB</li>
-						<li>PFS_AutodoorC</li>
-						<li>PFS_HoloGlassAutodoor</li>
-						<li>PFS_SteelDoor</li>
 						<li>T_SealedDoor</li>
 						<li>SecurityDoor</li>
-						<li>ShipSecurityDoor</li>
 						<li>SD_GlassDoorDefault</li>
 					</buildableDefNames>
 					<removedBuildableDefNames />
@@ -766,24 +776,10 @@
 						<li>Armchair</li>
 						<li>Seat_Cushion</li>
 						<li>VFET_SittingSpot</li>
-						<li>ERN_RoundStool</li>
-						<li>ERN_BeanbagChair</li>
-						<li>ERN_RoundCouch</li>
-						<li>RRHefeiChair</li>
-						<li>RRShanghaiSofa</li>
-						<li>RRShanghaiSofaLong</li>
-						<li>RRNanjingSofa</li>
-						<li>Simple_Pink_Stool</li>
 						<li>Couch</li>
 						<li>VFES_ModernArmchair</li>
 						<li>VFES_ModernCouch</li>
 						<li>VFE_ModularCouch</li>
-						<li>PFS_Armchair</li>
-						<li>PFS_ArmchairB</li>
-						<li>PFS_Couch</li>
-						<li>PFS_DiningChair</li>
-						<li>PFS_Stool</li>
-						<li>PFS_StoolB</li>
 						<li>Seat_RoyalArmchair</li>
 						<li>DankPyon_RoyalArmchair</li>
 						<li>Seat_RoyalChair</li>
@@ -828,8 +824,6 @@
 						<li>VGE_LargeHeatsink</li>
 						<li>VGE_GravheatAbsorber</li>
 						<li>VMF_GravshipWheelSmall</li>
-						<li>UV_VoidGravFieldExtender</li>
-						<li>UV_VoidThruster</li>
 					</buildableDefNames>
 					<removedBuildableDefNames />
 				</li>
@@ -886,9 +880,6 @@
 						<li>DA_WallTomb</li>
 						<li>CryptoCoffin</li>
 						<li>Memorial</li>
-						<li>PreservationSarcophagus</li>
-						<li>PreservationSarcophagusMini</li>
-						<li>GraveColumnMod</li>
 						<li>MemorialStele</li>
 					</buildableDefNames>
 					<removedBuildableDefNames />
@@ -934,7 +925,6 @@
 						<li>LandCarrier_Blueprint</li>
 						<li>MudHead_Blueprint</li>
 						<li>SCWintermuteBlueprint</li>
-						<li>UV_Blueprint</li>
 					</buildableDefNames>
 					<removedBuildableDefNames />
 				</li>
@@ -957,11 +947,7 @@
 						<li>VTE_IndustrialHeater</li>
 						<li>VTE_WallHeater</li>
 						<li>DV_PyrinthHeater</li>
-						<li>GDCWC_BUILDABLE_x2Oven</li>
-						<li>GDCWC_BUILDABLE_x3Oven</li>
 						<li>FireSpawner</li>
-						<li>Wall_HeatDevice</li>
-						<li>PFS_Heater</li>
 					</buildableDefNames>
 					<removedBuildableDefNames />
 				</li>
@@ -976,10 +962,6 @@
 						<li>VTE_IndustrialCooler</li>
 						<li>CeilingFan</li>
 						<li>DankPyon_IceChest</li>
-						<li>GeoCool_GeothermalCooler</li>
-						<li>GeoCool_GeothermalFreezer</li>
-						<li>IceColumnMod</li>
-						<li>Wall_CoolDevice</li>
 					</buildableDefNames>
 					<removedBuildableDefNames />
 				</li>
@@ -1036,8 +1018,6 @@
 						<li>BioReactorBig</li>
 						<li>USH_SolarFlareBank</li>
 						<li>ToxifierGenerator</li>
-						<li>HempolineGenerator</li>
-						<li>HempSolarGenerator</li>
 					</buildableDefNames>
 					<removedBuildableDefNames />
 				</li>
@@ -1053,7 +1033,6 @@
 						<li>VFE_LargeAdvancedBattery</li>
 						<li>AA_BlueGelBattery</li>
 						<li>AA_HexaGelBattery</li>
-						<li>HempBattery</li>
 					</buildableDefNames>
 					<removedBuildableDefNames />
 				</li>
@@ -1065,13 +1044,11 @@
 						<li>HiddenConduit</li>
 						<li>WaterproofConduit</li>
 						<li>PowerSwitch</li>
-						<li>TimerSwitch</li>
 						<li>TemperatureSwitch</li>
 						<li>Building_RTCircuitBreaker</li>
 						<li>Building_RTMakeshiftFuse</li>
 						<li>RF_PowerPole</li>
 						<li>RF_WallConnector</li>
-						<li>HempPowerConduit</li>
 					</buildableDefNames>
 					<removedBuildableDefNames />
 				</li>
@@ -1079,10 +1056,13 @@
 					<categoryId>Ferny_Traps</categoryId>
 					<specialClassNames />
 					<buildableDefNames>
-						<li>TrapSpike</li>
-						<li>VFET_AnimalTrap</li>
-						<li>AM_TrapBlunt</li>
 						<li>RBSFE_LeafTrap</li>
+						<li>TrapSpike</li>
+						<li>AM_TrapBlunt</li>
+						<li>VFET_AnimalTrap</li>
+						<li>VFES_BearTrap</li>
+						<li>VEFS_TrapLandmine</li>
+						<li>VEFS_TrapShockmine</li>
 						<li>TrapIED_HighExplosive</li>
 						<li>TrapIED_Incendiary</li>
 						<li>TrapIED_EMP</li>
@@ -1091,37 +1071,17 @@
 						<li>TrapIED_AntigrainWarhead</li>
 						<li>TrapIED_ToxGas</li>
 						<li>TrapIED_Deadlife</li>
-						<li>HunterDroneTrap</li>
-						<li>WaspDroneTrap</li>
 						<li>VFED_TrapIED_Shrapnel</li>
 						<li>VFED_TrapIED_ArmorPiercing</li>
 						<li>VFED_TrapIED_Cluster</li>
-						<li>VFES_BearTrap</li>
-						<li>VEFS_TrapLandmine</li>
-						<li>VEFS_TrapShockmine</li>
+						<li>USH_TrapIED_ADP</li>
+						<li>WaspDroneTrap</li>
+						<li>HunterDroneTrap</li>
 						<li>Drone_HunterToxic_Trap</li>
 						<li>Drone_HunterAntigrainWarhead_Trap</li>
 						<li>Drone_HunterIncendiary_Trap</li>
 						<li>Drone_HunterEMP_Trap</li>
 						<li>Drone_HunterSmoke_Trap</li>
-						<li>USH_TrapIED_ADP</li>
-						<li>CinderTrapIED_Erosion</li>
-						<li>Electric_fence</li>
-						<li>Electric_fence_door</li>
-						<li>Plasma_fence</li>
-						<li>Plasma_fence_door</li>
-						<li>electricPanel</li>
-						<li>DetColumnMod</li>
-						<li>FlameColumnMod</li>
-						<li>EMPColumnMod</li>
-						<li>DeadColumnMod</li>
-						<li>ArrowSlitTrap</li>
-						<li>ArrowSlitTrap_Poison</li>
-						<li>ArrowSlitTrap_Fire</li>
-						<li>ArrowSlitTrap_Spear</li>
-						<li>ArrowSlitTrap_Knife</li>
-						<li>ArrowSlitTrap_Boulder</li>
-						<li>PressurePlate</li>
 					</buildableDefNames>
 					<removedBuildableDefNames />
 				</li>
@@ -1165,24 +1125,6 @@
 						<li>AM_Neolithic_WoodenTable_3x3c</li>
 						<li>DankPyon_RusticRoundTable2x2c</li>
 						<li>DankPyon_RusticCounter1x3c</li>
-						<li>ERN_RoundTableSmall</li>
-						<li>ERN_RoundTableLarge</li>
-						<li>RRSuzhouDesk</li>
-						<li>RRAnqingDesk</li>
-						<li>RRHangzhouStand</li>
-						<li>RRNingboStand</li>
-						<li>RRXihuStand</li>
-						<li>RRPingxiangDiningTable</li>
-						<li>RRPingxiangDiningTableTwo</li>
-						<li>RRNanchangDiningTable</li>
-						<li>RRLijiangEndtable</li>
-						<li>PFS_TableMini</li>
-						<li>PFS_TableMiniB</li>
-						<li>PFS_TableB</li>
-						<li>PFS_TableC</li>
-						<li>PFS_HexaTable</li>
-						<li>PFS_ZFrameTable</li>
-						<li>PFS_Table3x2a</li>
 					</buildableDefNames>
 					<removedBuildableDefNames />
 				</li>
@@ -1227,27 +1169,8 @@
 						<li>ErokLanternWhiteE</li>
 						<li>ErokLanternMixedR</li>
 						<li>ucp_holodancerbase</li>
-						<li>MorrowRim_DunmerPaperLanternElectric_A</li>
-						<li>SkyLightA</li>
-						<li>SkyLightD</li>
-						<li>SkyLightB</li>
-						<li>SkyLightC</li>
-						<li>ERN_RoundLamp</li>
-						<li>RRDandongLamp</li>
-						<li>RRJinzhouLamp</li>
 						<li>DV_PyrinthLamp</li>
 						<li>DV_PyrinthBrazier</li>
-						<li>LightColumnMod</li>
-						<li>DarkColumnMod</li>
-						<li>SunColumnMod</li>
-						<li>Wall_SunDevice</li>
-						<li>GrowLamp</li>
-						<li>MSI_TubeGrowLights</li>
-						<li>PFS_CubeLight</li>
-						<li>PFS_TriLight</li>
-						<li>PFS_FloorlineLight</li>
-						<li>LavalampO</li>
-						<li>LavalampR</li>
 					</buildableDefNames>
 					<removedBuildableDefNames />
 				</li>
@@ -1290,26 +1213,7 @@
 						<li>ZCL_ElectronicAlarmClock</li>
 						<li>WhiteNoiseMachine</li>
 						<li>WhiteNoiseDevice</li>
-						<li>ERN_RoundBed</li>
-						<li>ERN_RoundDoubleBed</li>
-						<li>ERN_RoundDresser</li>
-						<li>ERN_RoundEndtable</li>
-						<li>RRKunmingSingleBed</li>
-						<li>RRTaiyuanDoubleBed</li>
-						<li>RRChangzhiSingleBed</li>
-						<li>RRYunchengDoubleBed</li>
-						<li>RRLincangDresser</li>
-						<li>RRDalianWardrobe</li>
-						<li>SingleHammock</li>
-						<li>DoubleHammock</li>
-						<li>SingleCushionBed</li>
-						<li>DoubleCushionBed</li>
 						<li>VFEC_Mosi_DoubleTent</li>
-						<li>PFS_Bed</li>
-						<li>PFS_DoubleBed</li>
-						<li>PFS_EndTable</li>
-						<li>PFS_DresserA</li>
-						<li>PFS_DresserB</li>
 						<li>Table_RoyalDresser</li>
 						<li>VFE_RoyalWardrobe</li>
 						<li>Triple_Ergonomic</li>
@@ -1335,19 +1239,11 @@
 						<li>AnimalFlap</li>
 						<li>AutoAnimalFlap</li>
 						<li>EggBox</li>
-						<li>BasicIncubator</li>
-						<li>AdvancedIncubator</li>
-						<li>MF_Building_AdvanceEggHatcher</li>
-						<li>AquafaunaRegulator</li>
-						<li>FishBay</li>
-						<li>Basic_EggIncubator</li>
-						<li>Normal_EggIncubator</li>
 						<li>AnimalHarvestingSpot</li>
 						<li>AnimalMilkingSpot</li>
 						<li>AnimalShearingSpot</li>
 						<li>AnimalSlaughteringSpot</li>
 						<li>AnimalTrainingSpot</li>
-						<li>HighVoltageFisher</li>
 					</buildableDefNames>
 					<removedBuildableDefNames />
 				</li>
@@ -1384,15 +1280,8 @@
 						<li>DankPyon_MendingBench</li>
 						<li>VFEC_ConcretePress</li>
 						<li>VFEC_TyrianFarm</li>
-						<li>BreadMoAM_OreDressingMachine</li>
 						<li>USH_MolecularDisassembler</li>
 						<li>USH_NeutroamineExtractor</li>
-						<li>Extrematorium</li>
-						<li>PlasmaSmelter</li>
-						<li>AdvancedBiofuelRefinery</li>
-						<li>LingItemCuter</li>
-						<li>EquipmentReinforcer</li>
-						<li>SmokeleafAutoTrimmer</li>
 					</buildableDefNames>
 					<removedBuildableDefNames />
 				</li>
@@ -1423,7 +1312,6 @@
 						<li>DankPyon_Millstone</li>
 						<li>VCE_StewPot</li>
 						<li>TSF_PitHearth</li>
-						<li>SV_BoilingPot</li>
 						<li>VCE_BakeryOven_Fueled</li>
 						<li>VCE_BakeryOven_Electric</li>
 						<li>VCE_CondimentPrepTable</li>
@@ -1451,7 +1339,6 @@
 						<li>VBE_VodkaDrum</li>
 						<li>DV_BloodwineBarrel</li>
 						<li>VBE_GinStill</li>
-						<li>Lambda_CactusRumStill</li>
 					</buildableDefNames>
 					<removedBuildableDefNames />
 				</li>
@@ -1460,7 +1347,6 @@
 					<specialClassNames />
 					<buildableDefNames>
 						<li>DankPyon_PlowedSoil</li>
-						<li>Lambda_TilledSand</li>
 						<li>DankPyon_GardeningBox</li>
 						<li>HydroponicsBasin</li>
 						<li>VFEM2_Apiary</li>
@@ -1471,8 +1357,180 @@
 						<li>VFE_Sprinkler</li>
 						<li>SeedPackingBench</li>
 						<li>SeedPackingCraftingSpot</li>
-						<li>MSI_StonePlanter</li>
-						<li>SpaceBucket</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Orders</categoryId>
+					<replaceDefaultSpecials>True</replaceDefaultSpecials>
+					<specialClassNames>
+						<li>RimWorld.Designator_Cancel</li>
+						<li>RimWorld.Designator_Deconstruct</li>
+						<li>RimWorld.Designator_Mine</li>
+						<li>StripMine.Designator_StripMine</li>
+						<li>RimWorld.Designator_PlantsHarvestWood</li>
+						<li>RimWorld.Designator_PlantsCut</li>
+						<li>RimWorld.Designator_PlantsHarvest</li>
+						<li>RimWorld.Designator_Hunt</li>
+						<li>RimWorld.Designator_Slaughter</li>
+						<li>RimWorld.Designator_Tame</li>
+						<li>MultiFloors.Jobs.Designator_HaulToDestMap</li>
+						<li>RimWorld.Designator_Haul</li>
+						<li>RimWorld.Designator_Unforbid</li>
+						<li>RimWorld.Designator_Forbid</li>
+						<li>RimWorld.Designator_Claim</li>
+						<li>ZeroTech.Designator_GiveUpBuilding</li>
+						<li>RimWorld.Designator_SmoothSurface</li>
+						<li>LambdaTenEleven.UnsmoothSurface.Designator_Unsmooth</li>
+						<li>RimWorld.Designator_PaintBuilding</li>
+						<li>RimWorld.Designator_PaintFloor</li>
+						<li>RimWorld.Designator_RemovePaint</li>
+						<li>RimWorld.Designator_Plan_Add</li>
+						<li>RimWorld.Designator_Plan_Remove</li>
+						<li>KCSG.Designator_ExportToXml</li>
+						<li>KCSG.Designator_ExportToXmlFromArea</li>
+						<li>AncientMarket_Libraray.Designator_Open</li>
+						<li>VFESecurity.Designator_RearmTrap</li>
+						<li>AlteredCarbon.Designator_ExtractStack</li>
+						<li>Shoo.Designator_Shoo</li>
+						<li>MultiReinstall.Designator_SelectToMultiReinstall</li>
+						<li>RimWorld.Designator_ExtractTree</li>
+						<li>RimWorld.Designator_Strip</li>
+						<li>NanameWalls.Designator_ConvertToOriginal</li>
+						<li>NanameWalls.Designator_ConvertToNaname</li>
+						<li>DeathSentence.Designator_ExecuteDownedEnemy</li>
+						<li>DubRoss.Designator_PaintFixtures</li>
+					</specialClassNames>
+					<buildableDefNames />
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>MultiFloors</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>MF_HandrailStairsMUpAFlipped</li>
+						<li>MF_HandrailStairsMDownAFlipped</li>
+						<li>MF_BrickStairsMUpAFlipped</li>
+						<li>MF_BrickStairsMDownAFlipped</li>
+						<li>MF_HandrailStairsSUpAFlipped</li>
+						<li>MF_HandrailStairsSDownAFlipped</li>
+						<li>MF_LadderLUpA</li>
+						<li>MF_LadderLDownA</li>
+						<li>MF_LadderSUpA</li>
+						<li>MF_LadderSDownA</li>
+						<li>MF_ModernElevatorA</li>
+						<li>MF_WoodenElevatorA</li>
+						<li>MF_SubGravEngine</li>
+						<li>MF_GravshipStairsA</li>
+						<li>MF_VEFPipeConnector</li>
+						<li>MF_SurfaceWoodenRoofedFoundation</li>
+						<li>MF_SurfaceStonyRoofedFoundationVacstone</li>
+						<li>MF_TransparentFoundation</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_Summon</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>VFEC_Beacon</li>
+						<li>VFED_BurnoutIntelScraper</li>
+						<li>BurnoutMechlinkBooster</li>
+						<li>MechbandDish</li>
+						<li>AM_InfernusMechlinkBooster</li>
+						<li>AM_WarEmpressMechlinkBooster</li>
+						<li>AM_ApoptosisMechlinkBooster</li>
+						<li>VFEI2_Thumper_Empress</li>
+						<li>VFEI2_Thumper_Titantick</li>
+						<li>VFEI2_Thumper_Teramantis</li>
+						<li>VFEI2_Thumper_Gigamite</li>
+						<li>VFEI2_Thumper_Silverfish</li>
+						<li>VFEI2_Thumper_BlackEmpress</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Anomaly</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>PsychicRitualSpot</li>
+						<li>HoldingSpot</li>
+						<li>HoldingPlatform</li>
+						<li>ElectricInhibitor</li>
+						<li>ShardInhibitor</li>
+						<li>ProximityDetector</li>
+						<li>FrenzyInducer</li>
+						<li>SleepSuppressor</li>
+						<li>Electroharvester</li>
+						<li>BioferriteShaper</li>
+						<li>SerumCentrifuge</li>
+						<li>BioferriteHarvester</li>
+						<li>ShardBeacon</li>
+						<li>T_SealingPlatform</li>
+						<li>T_BuldingInhibitingIncense</li>
+						<li>T_Cauldron</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>Ferny_Mechanoids</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>MechGestator</li>
+						<li>LargeMechGestator</li>
+						<li>SubcoreEncoder</li>
+						<li>SubcoreSoftscanner</li>
+						<li>SubcoreRipscanner</li>
+						<li>BasicRecharger</li>
+						<li>StandardRecharger</li>
+						<li>MU_BasicUpgradesAssembler</li>
+						<li>MU_AdvancedUpgradesAssembler</li>
+						<li>MU_MechUpgrader</li>
+						<li>MU_UpgradesStorage</li>
+						<li>MU_LargeUpgradesStorage</li>
+						<li>MU_AssemblyCentrifuge</li>
+						<li>MU_UpgradesFabricator</li>
+						<li>BandNode</li>
+						<li>AM_BeamcasterBandNode</li>
+						<li>AM_GreaterBandNode</li>
+						<li>MechBooster</li>
+						<li>AM_MechEfficiencyBooster</li>
+						<li>AM_MechArmorBooster</li>
+						<li>AM_MechTargettingBooster</li>
+						<li>AM_GreaterMechBooster</li>
+						<li>AM_GreaterRecharger</li>
+					</buildableDefNames>
+					<removedBuildableDefNames />
+				</li>
+				<li>
+					<categoryId>VFEFactory_Factories</categoryId>
+					<specialClassNames />
+					<buildableDefNames>
+						<li>VFEFactory_Conveyor</li>
+						<li>VFEFactory_UndergroundConveyorEntrance</li>
+						<li>VFEFactory_UndergroundConveyorExit</li>
+						<li>VFEF_FactoryFloor</li>
+						<li>VFEFactory_Booster</li>
+						<li>VFEFactory_Heatsink</li>
+						<li>VFEFactory_FactoryHopper</li>
+						<li>VFEFactory_AutomatedFishfarm</li>
+						<li>VFEFactory_AutomatedCannery</li>
+						<li>VFEFactory_Autofarmer</li>
+						<li>VFEFactory_AutomatedDrillPlatform</li>
+						<li>VFEFactory_AutomatedSmelter</li>
+						<li>VFEFactory_AutomatedBiofuelRefinery</li>
+						<li>VFEFactory_AutomatedMasonrySaw</li>
+						<li>VFEFactory_AutomatedMincer</li>
+						<li>VFEFactory_ConveyorOven</li>
+						<li>VFEFactory_AutomatedAssembler</li>
+						<li>VFEFactory_NeutroamineSynthesizer</li>
+						<li>VFEFactory_AutomatedAmmunitionPress</li>
+						<li>VFEFactory_Autoloom</li>
+						<li>VFEFactory_AutomatedAlloyForge</li>
+						<li>VFEFactory_AutomatedDistillery</li>
+						<li>VFEFactory_MedicineGranulator</li>
+						<li>VFEFactory_AutomatedMachiningBay</li>
+						<li>VFEFactory_AutomatedCrematorium</li>
 					</buildableDefNames>
 					<removedBuildableDefNames />
 				</li>

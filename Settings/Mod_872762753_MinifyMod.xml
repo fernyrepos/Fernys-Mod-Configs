@@ -2,6 +2,15 @@
 <SettingsBlock>
 	<ModSettings Class="MinifyEverything.MinifySettings">
 		<disabledDefList>
+			<li>DankPyon_HideoutLargeShelf_FilledA_Amboise</li>
+			<li>DankPyon_HideoutLargeShelf_FilledB_Amboise</li>
+			<li>DankPyon_HideoutLargeShelf_FilledA_Hesse</li>
+			<li>DankPyon_HideoutLargeShelf_FilledB_Hesse</li>
+			<li>DankPyon_HideoutLargeShelf_FilledA_Oswin</li>
+			<li>DankPyon_HideoutLargeShelf_FilledB_Oswin</li>
+			<li>DankPyon_HideoutLargeShelf_FilledA_Soren</li>
+			<li>DankPyon_HideoutLargeShelf_FilledB_Soren</li>
+			<li>AM_Amublance</li>
 			<li>AM_ArmoredGate_invincible</li>
 			<li>AM_ArmoredGate</li>
 			<li>AM_ArmoredGateS</li>
@@ -9,16 +18,39 @@
 			<li>AM_ArmoredGateXS</li>
 			<li>AncientBlastDoor</li>
 			<li>AB_AncientBloodRainVent</li>
+			<li>AncientRustedCar</li>
+			<li>AM_AncientRustedCar</li>
+			<li>VME_AncientRustedCar</li>
+			<li>AncientRustedCarFrame</li>
+			<li>AM_AncientRustedCarFrame</li>
+			<li>VME_AncientRustedCarFrame</li>
+			<li>AncientChemtruck</li>
+			<li>VQE_AncientConstructionCrane</li>
+			<li>GR_RuinedArchotechPlatform</li>
 			<li>AM_DownwardStairs</li>
+			<li>VQE_AncientConstructionTruck</li>
 			<li>VQE_AncientCryptoforge</li>
 			<li>USH_AncientCyberdeck</li>
 			<li>AB_AncientDeathPallVent</li>
+			<li>AncientDrillPlatform</li>
+			<li>AncientRustedDropship</li>
+			<li>VME_AncientRustedDropship</li>
 			<li>VQEA_AncientEmergencyPurifier</li>
 			<li>VQEA_AncientEmergencyPurifier_Off</li>
+			<li>AM_Exit_L</li>
+			<li>AM_Exit_S</li>
+			<li>AM_Entrance_Subway</li>
+			<li>AM_Entrance_Mall_B</li>
+			<li>AM_Entrance_Mall_A</li>
+			<li>AM_Entrance_CommercialStreet</li>
+			<li>AM_Exit_DoubleElevator</li>
+			<li>AM_Exit_Elevator</li>
+			<li>AncientExcavator</li>
 			<li>AncientExostriderCannon</li>
 			<li>AncientExostriderHead</li>
 			<li>AncientExostriderLeg</li>
 			<li>MU_AncientFacilityEntrance</li>
+			<li>AM_FireTruck</li>
 			<li>AB_AncientFreezingVent</li>
 			<li>AB_AncientGreyPallVent</li>
 			<li>AncientHeatVent</li>
@@ -35,21 +67,44 @@
 			<li>AM_Entrance_ReserveBunker</li>
 			<li>AM_Entrance_Bunker</li>
 			<li>AncientHatch</li>
+			<li>AM_BTR82A</li>
+			<li>VQED_AncientTank</li>
+			<li>VQED_UnwrappedAncientTank</li>
+			<li>AncientRustedJeep</li>
+			<li>AM_AncientRustedJeep</li>
+			<li>VME_AncientRustedJeep</li>
+			<li>AncientRustedTruck</li>
+			<li>AM_AncientRustedTruck</li>
+			<li>VME_AncientRustedTruck</li>
+			<li>AM_AncientTruckCarriages</li>
 			<li>VQEA_AncientVaultDoor</li>
 			<li>VQEA_AncientVaultWall</li>
 			<li>VQEA_ArchiteCapsuleContainment_Empty</li>
 			<li>VQEA_ArchiteCapsuleContainment</li>
+			<li>ArchonexusCore</li>
 			<li>VVE_ArtilleryWreck</li>
+			<li>AM_AtriumA</li>
+			<li>AM_AtriumB</li>
+			<li>AM_AtriumC</li>
+			<li>AM_AtriumCorridorEast</li>
+			<li>AM_AtriumCorridorNorth</li>
 			<li>VVE_BattleTankWreck</li>
 			<li>DankPyon_BeeHive</li>
 			<li>VFEI2_AA_BlackHive</li>
 			<li>AA_HiveEntrance</li>
 			<li>ShipChunk_black</li>
+			<li>DankPyon_RuinedRusticDoor</li>
+			<li>AM_BlockedElevators</li>
+			<li>AM_BlockedElevatorsA</li>
+			<li>AM_BlockedElevatorsD</li>
+			<li>AM_BlockedElevatorsDA</li>
 			<li>AM_BlockedStairsX</li>
 			<li>AM_BlockedStairsD</li>
 			<li>AM_BlockedStairs</li>
 			<li>AM_BlockedUndergroundGarageEntrance</li>
 			<li>ShipChunk_blue</li>
+			<li>DankPyon_ShelfFilledBook</li>
+			<li>DankPyon_HideoutShelfFilledBook</li>
 			<li>AB_BumbledroneHive</li>
 			<li>VQED_BuriedDeathPit</li>
 			<li>DankPyon_BurnPit</li>
@@ -85,15 +140,17 @@
 			<li>VQE_CryptoshipHull3x1Left</li>
 			<li>VQE_CryptoshipHull3x1Right</li>
 			<li>VQE_CryptotechPrototypeBench</li>
-			<li>QE_CustomMapEntrance</li>
-			<li>QE_CustomMapEntrance_Chance</li>
 			<li>VEE_DeadlifeVent</li>
 			<li>VQED_ActiveDeadlifeVent</li>
 			<li>VQED_DeathHole</li>
 			<li>VQED_DeathPit</li>
-			<li>DragonNest</li>
+			<li>AB_DerelictArchonexusCore</li>
+			<li>VFES_Dugout_NAWDiagonal</li>
 			<li>VDE_DryadNest</li>
+			<li>VFES_Dugout</li>
 			<li>EggSac</li>
+			<li>DankPyon_ShelfFilledEmerald</li>
+			<li>DankPyon_HideoutShelfFilledEmerald</li>
 			<li>VQEA_PneumaticTubes_Terminus</li>
 			<li>USH_EncryptedCrate</li>
 			<li>EndlessPit2x2c</li>
@@ -102,10 +159,34 @@
 			<li>AG_EndlessPit2x2c</li>
 			<li>AG_EndlessPit3x2c</li>
 			<li>AG_EndlessPit3x3c</li>
+			<li>AP_FilledCupboard</li>
+			<li>AP_FilledCupboard_Alternate</li>
 			<li>ABooks_RuinedBookcase_Filled</li>
-			<li>FleshmassHiveSTNL</li>
+			<li>DankPyon_LootableShelf_ChaliceSilver</li>
+			<li>DankPyon_LootableShelf_Emerald</li>
+			<li>DankPyon_LootableShelf_Ruby</li>
+			<li>DankPyon_LootableShelf_Sapphire</li>
+			<li>DankPyon_LootableShelf_Rations</li>
+			<li>DankPyon_LootableShelf_IronIngot</li>
+			<li>DankPyon_LootableShelf_Bowl</li>
+			<li>DankPyon_LootableShelf_Book</li>
+			<li>DankPyon_ShelfFilled1c</li>
+			<li>DankPyon_ShelfFilled2c</li>
+			<li>DankPyon_LootableShelf_BattleElixir</li>
+			<li>DankPyon_LootableShelf_HappyPowder</li>
+			<li>DankPyon_LootableShelf_VigorPill</li>
+			<li>DankPyon_LootableShelf_AssortedDrugsA</li>
+			<li>DankPyon_LootableShelf_Stardust</li>
+			<li>DankPyon_LootableShelf_Luhix</li>
+			<li>DankPyon_LootableShelf_Paregoric</li>
+			<li>DankPyon_LootableShelf_AssortedDrugsB</li>
+			<li>DankPyon_LootableShelf_AssortedHerbs</li>
+			<li>DankPyon_LootableShelf_GreenHerbs</li>
+			<li>DankPyon_LootableShelf_RedHerbs</li>
+			<li>ABooks_RuinedBookcase_Small_Filled</li>
 			<li>FleshmassSpitter</li>
-			<li>FleshmassSuperHiveSTNL</li>
+			<li>DankPyon_ShelfFilledFood</li>
+			<li>DankPyon_HideoutShelfFilledFood</li>
 			<li>VQE_FrozenCryptoRailcannon</li>
 			<li>VQE_FrozenCryptogenerator_Off</li>
 			<li>VQE_FrozenCryptogenerator</li>
@@ -115,6 +196,10 @@
 			<li>Dryad_Thornlauncher</li>
 			<li>Dryad_Thorncaster</li>
 			<li>Dryad_GiantThorncaster</li>
+			<li>USH_Glittercrate</li>
+			<li>DankPyon_ShelfFilledChaliceGold</li>
+			<li>DankPyon_ShelfFilledGoldware</li>
+			<li>DankPyon_HideoutShelfFilledGoldware</li>
 			<li>DV_Golem_ClayBase</li>
 			<li>RG_BoulderRockMediumGranite</li>
 			<li>RG_BoulderRockLargeGranite</li>
@@ -132,6 +217,7 @@
 			<li>MA_HarpeagleNest</li>
 			<li>DV_Golem_HayBase</li>
 			<li>VVE_HelicopterWreck</li>
+			<li>AncientHermeticCrate</li>
 			<li>Hive</li>
 			<li>DankPyon_HornetNest</li>
 			<li>PE_HoloEducatorScreen</li>
@@ -145,6 +231,9 @@
 			<li>VFEI2_InfestedShipChunk</li>
 			<li>VFEI2_InfestedShipPart</li>
 			<li>VRE_InfestedShipPart_Spawned</li>
+			<li>DankPyon_ShelfFilledIngot</li>
+			<li>DankPyon_HideoutShelfFilledIngot</li>
+			<li>VFEI2_MediumBurrow</li>
 			<li>VME_InsectNest</li>
 			<li>VPER_Turret_Monolith_1Tier</li>
 			<li>VPER_Turret_Monolith_2Tier</li>
@@ -153,6 +242,7 @@
 			<li>VPER_Turret_Monolith_5Tier</li>
 			<li>DV_Golem_JadeBase</li>
 			<li>VFEI2_KemianHive</li>
+			<li>VFEI2_LargeBurrow</li>
 			<li>LifeSupportUnit</li>
 			<li>VVE_LightArmoredVehicleWreck</li>
 			<li>RG_BoulderRockMediumLimestone</li>
@@ -172,14 +262,13 @@
 			<li>MF_HandrailStairsMDownAFlipped</li>
 			<li>MF_HandrailStairsMUpAFlipped</li>
 			<li>VRE_Metapod</li>
+			<li>Noctolith</li>
 			<li>VFEI2_NuchadusHive</li>
 			<li>VVE_OffroadJeepWreck</li>
 			<li>VME_Obelisk</li>
-			<li>DG_TemporaryHive</li>
+			<li>AA_Overgrown_DropPod</li>
 			<li>PitBurrow</li>
 			<li>PitGate</li>
-			<li>UV_DreadmeldPitGate</li>
-			<li>UV_HeartPitGate</li>
 			<li>VEE_InertPitGate</li>
 			<li>PitGateExit</li>
 			<li>VQEA_PneumaticTubeLaunchPort</li>
@@ -199,12 +288,23 @@
 			<li>MechStabilizer</li>
 			<li>VGE_MechanoidResourceProcessor</li>
 			<li>VVE_RocketArtilleryWreck</li>
+			<li>AM_RollingShutter_III</li>
+			<li>AM_RollingShutter_NoHP</li>
+			<li>AM_RollingShutter_II</li>
+			<li>AM_RollingShutter_I</li>
+			<li>AM_RollingShutter</li>
 			<li>VEE_RotstinkVent</li>
 			<li>VQED_OpenRotstinkVent</li>
 			<li>TWRL_Building_PinkCrystalA</li>
 			<li>TWRL_Building_PinkCrystalB</li>
+			<li>RubblePile</li>
+			<li>DankPyon_ShelfFilledRuby</li>
+			<li>DankPyon_HideoutShelfFilledRuby</li>
+			<li>DankPyon_RuinedSlabDoor</li>
 			<li>RG_BoulderRockLargeSandstone</li>
 			<li>RG_BoulderRockMediumSandstone</li>
+			<li>DankPyon_ShelfFilledSapphire</li>
+			<li>DankPyon_HideoutShelfFilledSapphire</li>
 			<li>VQED_SealedDeathPit</li>
 			<li>VQEA_LockedVaultDoor</li>
 			<li>VEE_ShipChunkHuman</li>
@@ -214,6 +314,10 @@
 			<li>VVE_SiegePodWreck</li>
 			<li>VQED_SiloExitStaircase</li>
 			<li>VQED_SiloStaircase</li>
+			<li>DankPyon_ShelfFilledChaliceSilver</li>
+			<li>DankPyon_HideoutShelfFilledChaliceSilver</li>
+			<li>DankPyon_ShelfFilledSilverware</li>
+			<li>DankPyon_HideoutShelfFilledSilverware</li>
 			<li>VEE_Sinkhole</li>
 			<li>RG_BoulderRockLargeSlate</li>
 			<li>RG_BoulderRockMediumSlate</li>
@@ -228,6 +332,7 @@
 			<li>MF_HandrailStairsSExitA</li>
 			<li>MF_HandrailStairsSExitAFlipped</li>
 			<li>MF_HandrailStairsSUpAFlipped</li>
+			<li>VFEI2_SmallBurrow</li>
 			<li>ShipChunk_purple_small</li>
 			<li>ShipChunk_yellow_small</li>
 			<li>VEE_SmokeVent</li>
@@ -236,10 +341,12 @@
 			<li>Gomi_SimpleStair</li>
 			<li>VPER_Runecircle_Standard</li>
 			<li>DV_Golem_SteelBase</li>
+			<li>DankPyon_StoneDebris</li>
 			<li>ASF_StoragePit</li>
 			<li>DA_HibernatingRockTroll</li>
 			<li>VQED_StuckAncientSiloDoor</li>
 			<li>VEE_SulfurVent</li>
+			<li>SunBlocker</li>
 			<li>VVE_SupercarWreck</li>
 			<li>Pallet_SurvivalMeals</li>
 			<li>VAERoy_SwanNest</li>
@@ -259,14 +366,21 @@
 			<li>VQEA_PneumaticTubes_Underground</li>
 			<li>VQEA_VaultExitRamp</li>
 			<li>VQEA_VaultRamp</li>
+			<li>VoidStructure</li>
 			<li>WarpedObelisk_Abductor</li>
 			<li>WarpedObelisk_AbductorQuest</li>
 			<li>WarpedObeliskQuest_Labyrinth</li>
 			<li>WarpedObelisk_Labyrinth</li>
+			<li>DankPyon_BarrelWater</li>
 			<li>Reverse_Engineered_WeatherController</li>
 			<li>WeatherController</li>
+			<li>AM_RollingShutter_I_HP</li>
+			<li>AM_RollingShutter_II_HP</li>
+			<li>AM_RollingShutter_III_HP</li>
 			<li>PE_Whiteboard</li>
 			<li>PE_LargeWhiteboard</li>
+			<li>DankPyon_ShelfFilledWine</li>
+			<li>DankPyon_HideoutShelfFilledWine</li>
 			<li>VFEI2_XanidesHive</li>
 			<li>ShipChunk_yellow</li>
 			<li>MF_BrickStairsMDownA</li>

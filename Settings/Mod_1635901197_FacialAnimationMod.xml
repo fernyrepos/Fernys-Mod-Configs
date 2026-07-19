@@ -21,25 +21,7 @@
 			<li>CreepJoiner-VRE_Boarskin</li>
 			<li>CreepJoiner-VRE_Lycan</li>
 			<li>CreepJoiner-VRE_Fungoid</li>
-			<li>Human-Hussar</li>
-			<li>Human-Pigskin</li>
-			<li>Human-VRE_Fungoid</li>
-			<li>Human-VRE_Lycan</li>
-			<li>Human-VRE_Boarskin</li>
-			<li>Human-DV_Venator</li>
 			<li>Human-RBM_Minotaur</li>
-			<li>Human-VREH_Uhlan</li>
-			<li>Human-AG_Mycormorph</li>
-			<li>Human-AG_Malachai</li>
-			<li>Human-AG_Fleetkind</li>
-			<li>Human-AG_Helixien</li>
-			<li>Human-AG_Wretch</li>
-			<li>Human-AG_Taukai</li>
-			<li>Human-AG_Hiveling</li>
-			<li>Human-AG_Nereid</li>
-			<li>Human-AG_Forsaken</li>
-			<li>Human-VREA_AndroidBasic</li>
-			<li>Human-VRE_Insector</li>
 			<li>Human-HiverPrince</li>
 			<li>Human-HiverDrone</li>
 			<li>Human-HiverSoldier</li>
@@ -56,7 +38,6 @@
 			<li>CreepJoiner-HiverSoldier</li>
 			<li>CreepJoiner-HiverDrone</li>
 			<li>CreepJoiner-HiverPrince</li>
-			<li>Human-GS_Geist</li>
 			<li>CreepJoiner-GS_Geist</li>
 			<li>Human-Euglena</li>
 			<li>Human-Gorilla</li>
@@ -71,8 +52,15 @@
 			<li>CreepJoiner-RimworldMonkey</li>
 			<li>Human-Quartzian_Xeno</li>
 			<li>CreepJoiner-Quartzian_Xeno</li>
-			<li>Human-GS_Goliann</li>
-			<li>CreepJoiner-GS_Goliann</li>
+			<li>CreepJoiner-PMP_PersonaMech</li>
+			<li>Human-PMP_PersonaMech</li>
+			<li>Human-Metalocif_ChimeraAnomaloid</li>
+			<li>CreepJoiner-Metalocif_ChimeraAnomaloid</li>
+			<li>Human-VREA_AndroidBasic</li>
+			<li>Human-AG_Fleetkind</li>
+			<li>Human-AG_Hiveling</li>
+			<li>Human-AG_Nereid</li>
+			<li>Human-GS_Geist</li>
 		</IgnoreEnableAnimationForRaceXenoTypeListAA>
 	</ModSettings>
 </SettingsBlock>

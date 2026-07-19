@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="SleekResearchTab.SleekResearchTabSettings">
+		<completedMode>2</completedMode>
+		<allViewOnly>True</allViewOnly>
+		<allTabFullscreen>False</allTabFullscreen>
+		<alwaysShowLabels>True</alwaysShowLabels>
+	</ModSettings>
+</SettingsBlock>

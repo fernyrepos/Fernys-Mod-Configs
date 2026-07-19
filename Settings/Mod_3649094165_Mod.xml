@@ -10,14 +10,12 @@
 			<li>History</li>
 			<li>Ideos</li>
 			<li>Factions</li>
-			<li>Schedule</li>
-			<li>OmniTabButton</li>
 			<li>MintMenus</li>
 			<li>MintResearch</li>
 			<li>MintDesignators</li>
-			<li>Timers</li>
-			<li>AutoRituals</li>
+			<li>MedicalTab</li>
 			<li>kNumbersOverviewTab</li>
+			<li>AutoRituals</li>
 			<li>MF_FloorSettingButton</li>
 			<li>PE_Education</li>
 			<li>Asimov_Automatons</li>
@@ -26,27 +24,26 @@
 			<li>CorpseTab_Corpses</li>
 			<li>Guests</li>
 			<li>Patients</li>
-			<li>Bodlosh_WeaponStats</li>
 			<li>OutpostManager</li>
 			<li>SW_Warrants</li>
 			<li>ToDoListButton</li>
-			<li>DrawIt_Tab</li>
 			<li>WFS_TradeStock</li>
+			<li>GeneLedger</li>
+			<li>DrawIt_Tab</li>
 			<li>VFEE_Royalty</li>
 			<li>DubsOptimizer</li>
 			<li>PauseSettlementTab</li>
+			<li>PsycasterColonists</li>
+			<li>KeyzReferenceTools_MainButton</li>
+			<li>RimRimModelEditorOpenEditor</li>
 			<li>NLFaceSelectTab</li>
 			<li>MintBillMenu</li>
 			<li>MintGearMenu</li>
-			<li>ThingsExplorerButton</li>
 			<li>PaintShop</li>
-			<li>TD_CustomAlerts</li>
 			<li>XmlExtensions_MainButton_ModSettings</li>
-			<li>Achievements</li>
-			<li>Research</li>
-			<li>RocketWindow</li>
-			<li>GeneLedger</li>
+			<li>OmniTabButton</li>
 		</hiddenFromBarDefs>
+		<forceShowDefs />
 		<favoriteDefs />
 		<blacklistedFromMenuDefs>
 			<li>Architect</li>
@@ -57,22 +54,20 @@
 			<li>Menu</li>
 			<li>Research</li>
 			<li>DMMB_PlaySettingsMenu</li>
-			<li>CM_Semi_Random_Research_MainButton_Next_Research</li>
+			<li>Schedule</li>
 		</blacklistedFromMenuDefs>
 		<dropdownConfigs />
 		<customOrderDefs>
 			<li>Architect</li>
 			<li>Work</li>
+			<li>Schedule</li>
 			<li>Wildlife</li>
 			<li>Quests</li>
 			<li>World</li>
-			<li>MedicalTab</li>
-			<li>CM_Semi_Random_Research_MainButton_Next_Research</li>
+			<li>Research</li>
 			<li>DMMB_MainButtonsMenu</li>
 			<li>Menu</li>
-			<li>Research</li>
 			<li>Inspect</li>
-			<li>Schedule</li>
 			<li>Assign</li>
 			<li>Animals</li>
 			<li>Mechs</li>
@@ -80,13 +75,12 @@
 			<li>Factions</li>
 			<li>Ideos</li>
 			<li>DMMB_PlaySettingsMenu</li>
-			<li>OmniTabButton</li>
 			<li>MintMenus</li>
 			<li>MintResearch</li>
 			<li>MintDesignators</li>
-			<li>Timers</li>
-			<li>AutoRituals</li>
+			<li>MedicalTab</li>
 			<li>kNumbersOverviewTab</li>
+			<li>AutoRituals</li>
 			<li>MF_FloorSettingButton</li>
 			<li>PE_Education</li>
 			<li>Asimov_Automatons</li>
@@ -95,23 +89,24 @@
 			<li>CorpseTab_Corpses</li>
 			<li>Guests</li>
 			<li>Patients</li>
-			<li>Bodlosh_WeaponStats</li>
 			<li>OutpostManager</li>
 			<li>SW_Warrants</li>
 			<li>ToDoListButton</li>
-			<li>DrawIt_Tab</li>
 			<li>WFS_TradeStock</li>
+			<li>GeneLedger</li>
+			<li>DrawIt_Tab</li>
 			<li>VFEE_Royalty</li>
 			<li>DubsOptimizer</li>
 			<li>PauseSettlementTab</li>
+			<li>PsycasterColonists</li>
+			<li>KeyzReferenceTools_MainButton</li>
+			<li>RimRimModelEditorOpenEditor</li>
 			<li>NLFaceSelectTab</li>
 			<li>MintBillMenu</li>
 			<li>MintGearMenu</li>
 			<li>PaintShop</li>
-			<li>ThingsExplorerButton</li>
-			<li>TD_CustomAlerts</li>
 			<li>XmlExtensions_MainButton_ModSettings</li>
-			<li>Achievements</li>
+			<li>OmniTabButton</li>
 		</customOrderDefs>
 		<freeSizeWidths>
 			<keys>
@@ -123,20 +118,18 @@
 				<li>World</li>
 				<li>Menu</li>
 				<li>Research</li>
-				<li>MedicalTab</li>
-				<li>CM_Semi_Random_Research_MainButton_Next_Research</li>
+				<li>Schedule</li>
 			</keys>
 			<values>
-				<li>213.333328</li>
-				<li>213.333328</li>
-				<li>213.333328</li>
-				<li>213.333328</li>
-				<li>213.333328</li>
-				<li>213.333328</li>
-				<li>213.333328</li>
-				<li>256</li>
-				<li>213.333328</li>
-				<li>213.333328</li>
+				<li>200</li>
+				<li>200</li>
+				<li>200</li>
+				<li>200</li>
+				<li>200</li>
+				<li>200</li>
+				<li>200</li>
+				<li>200</li>
+				<li>200</li>
 			</values>
 		</freeSizeWidths>
 		<freeSizeXPositions>
@@ -149,41 +142,54 @@
 				<li>World</li>
 				<li>Menu</li>
 				<li>Research</li>
-				<li>MedicalTab</li>
-				<li>CM_Semi_Random_Research_MainButton_Next_Research</li>
+				<li>Schedule</li>
 			</keys>
 			<values>
-				<li>1493.33301</li>
+				<li>1400</li>
 				<li>0</li>
-				<li>213.333313</li>
-				<li>426.666626</li>
-				<li>639.999939</li>
-				<li>853.333252</li>
-				<li>1706.66626</li>
-				<li>1066.66663</li>
-				<li>1066.6665</li>
-				<li>1279.99976</li>
+				<li>200</li>
+				<li>600</li>
+				<li>800</li>
+				<li>1000</li>
+				<li>1600</li>
+				<li>1200</li>
+				<li>400</li>
 			</values>
 		</freeSizeXPositions>
 		<fixedButtonWidth>200</fixedButtonWidth>
+		<snapThreshold>4.93902445</snapThreshold>
 		<pinMenuButtonRight>True</pinMenuButtonRight>
 		<pinMainButtonsMenuWindowRight>True</pinMainButtonsMenuWindowRight>
 		<useSearchablePlaySettingsMenu>False</useSearchablePlaySettingsMenu>
 		<defaultNewButtonsToHidden>True</defaultNewButtonsToHidden>
+		<widgetWidths>
+			<keys>
+				<li>TimeSpeed</li>
+			</keys>
+			<values>
+				<li>148</li>
+			</values>
+		</widgetWidths>
+		<widgetXPositions>
+			<keys>
+				<li>TimeSpeed</li>
+			</keys>
+			<values>
+				<li>1364</li>
+			</values>
+		</widgetXPositions>
 		<knownMainButtonDefNames>
-			<li>OmniTabButton</li>
 			<li>Inspect</li>
 			<li>MintMenus</li>
 			<li>MintResearch</li>
 			<li>MintDesignators</li>
-			<li>Timers</li>
 			<li>DMMB_MainButtonsMenu</li>
 			<li>Architect</li>
 			<li>Work</li>
 			<li>MedicalTab</li>
 			<li>Schedule</li>
-			<li>AutoRituals</li>
 			<li>kNumbersOverviewTab</li>
+			<li>AutoRituals</li>
 			<li>MF_FloorSettingButton</li>
 			<li>Assign</li>
 			<li>PE_Education</li>
@@ -197,31 +203,31 @@
 			<li>Guests</li>
 			<li>Patients</li>
 			<li>Research</li>
-			<li>Bodlosh_WeaponStats</li>
 			<li>CM_Semi_Random_Research_MainButton_Next_Research</li>
 			<li>OutpostManager</li>
 			<li>Quests</li>
 			<li>SW_Warrants</li>
 			<li>World</li>
 			<li>ToDoListButton</li>
-			<li>DrawIt_Tab</li>
 			<li>WFS_TradeStock</li>
 			<li>GeneLedger</li>
+			<li>DrawIt_Tab</li>
 			<li>VFEE_Royalty</li>
 			<li>DubsOptimizer</li>
 			<li>RocketWindow</li>
 			<li>History</li>
 			<li>PauseSettlementTab</li>
+			<li>PsycasterColonists</li>
+			<li>KeyzReferenceTools_MainButton</li>
 			<li>Factions</li>
+			<li>RimRimModelEditorOpenEditor</li>
 			<li>Ideos</li>
 			<li>NLFaceSelectTab</li>
 			<li>MintBillMenu</li>
 			<li>MintGearMenu</li>
 			<li>PaintShop</li>
-			<li>ThingsExplorerButton</li>
-			<li>TD_CustomAlerts</li>
 			<li>XmlExtensions_MainButton_ModSettings</li>
-			<li>Achievements</li>
+			<li>OmniTabButton</li>
 			<li>DMMB_PlaySettingsMenu</li>
 			<li>Menu</li>
 		</knownMainButtonDefNames>

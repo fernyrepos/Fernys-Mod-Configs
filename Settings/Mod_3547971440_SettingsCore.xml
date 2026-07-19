@@ -2,6 +2,7 @@
 <SettingsBlock>
 	<ModSettings Class="RPGDialog.SettingsData">
 		<position>Bottom</position>
+		<openWindowOnEvent>False</openWindowOnEvent>
 		<typingSoundEnabled>False</typingSoundEnabled>
 		<customPortraitMappings>
 			<keys />
