@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="FirmamentFX.SkiesSettings">
+		<voidEnabled>False</voidEnabled>
+		<beltsEnabled>False</beltsEnabled>
+		<beltsOnWorldMap>False</beltsOnWorldMap>
+		<beltsBehindOrbitMaps>False</beltsBehindOrbitMaps>
+	</ModSettings>
+</SettingsBlock>

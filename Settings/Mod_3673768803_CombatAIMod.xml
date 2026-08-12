@@ -3682,6 +3682,297 @@
 				<li>Corpse_AM_Mech_Geneticor_</li>
 				<li>Corpse_AM_Mech_Angler_</li>
 				<li>dvd_Mech_Laminis_dvd_Mech_Laminis</li>
+				<li>MagellanicPenguin_MagellanicPenguin</li>
+				<li>Human_Teocuitlatl</li>
+				<li>Human_MiningOutpost_Miner</li>
+				<li>Human_MiningOutpost_Farmer</li>
+				<li>Human_MiningOutpost_Hauler</li>
+				<li>Human_MiningOutpost_Tailor</li>
+				<li>Human_MiningOutpost_BlackMarketSlave</li>
+				<li>Human_OutpostMedic</li>
+				<li>Human_OutpostMedicLeader</li>
+				<li>Human_HotSpringJoiner</li>
+				<li>Human_BTG_IndependentTrader</li>
+				<li>Human_Lich</li>
+				<li>Human_ShamblerLichCultist</li>
+				<li>Human_BGM_Mushkin_Villager</li>
+				<li>Human_BGM_Villager_Child_Mushkin</li>
+				<li>Human_BGM_Mushkin_Guard</li>
+				<li>Human_BGM_Mushkin_Trader</li>
+				<li>Human_BGM_Mushkin_Farmer</li>
+				<li>Human_BGM_Mushkin_Sovereign</li>
+				<li>Human_BGM_Mercenary_Slasher_Mushkin</li>
+				<li>Human_BGM_Mercenary_Elite_Mushkin</li>
+				<li>EmperorPenguin_</li>
+				<li>EmperorPenguin_EmperorPenguin</li>
+				<li>KingPenguin_</li>
+				<li>KingPenguin_KingPenguin</li>
+				<li>AdeliePenguin_</li>
+				<li>AdeliePenguin_AdeliePenguin</li>
+				<li>ChinstrapPenguin_</li>
+				<li>ChinstrapPenguin_ChinstrapPenguin</li>
+				<li>GentooPenguin_</li>
+				<li>GentooPenguin_GentooPenguin</li>
+				<li>AfricanPenguin_</li>
+				<li>AfricanPenguin_AfricanPenguin</li>
+				<li>MagellanicPenguin_</li>
+				<li>HumboldtPenguin_</li>
+				<li>HumboldtPenguin_HumboldtPenguin</li>
+				<li>GalapagosPenguin_</li>
+				<li>GalapagosPenguin_GalapagosPenguin</li>
+				<li>Romy_WrithingHound_</li>
+				<li>Romy_WrithingHound_Romy_WrithingHound</li>
+				<li>Romy_WrithingPuppet_</li>
+				<li>Romy_WrithingPuppet_Romy_WrithingPuppet</li>
+				<li>BfG_Mech_Fidget_</li>
+				<li>BfG_Mech_Fidget_BfG_Mech_Fidget</li>
+				<li>BfG_Mech_Shredder_</li>
+				<li>BfG_Mech_Shredder_BfG_Mech_Shredder</li>
+				<li>SD_Fey_</li>
+				<li>SD_Fey_SD_Fey</li>
+				<li>Corpse_EmperorPenguin_</li>
+				<li>Corpse_KingPenguin_</li>
+				<li>Corpse_AdeliePenguin_</li>
+				<li>Corpse_ChinstrapPenguin_</li>
+				<li>Corpse_GentooPenguin_</li>
+				<li>Corpse_AfricanPenguin_</li>
+				<li>Corpse_MagellanicPenguin_</li>
+				<li>Corpse_HumboldtPenguin_</li>
+				<li>Corpse_GalapagosPenguin_</li>
+				<li>Corpse_Romy_WrithingHound_</li>
+				<li>Corpse_Romy_WrithingPuppet_</li>
+				<li>Corpse_BfG_Mech_Fidget_</li>
+				<li>Corpse_BfG_Mech_Shredder_</li>
+				<li>Corpse_SD_Fey_</li>
+				<li>Nordberg_ROE_Yeti_Nordberg_ROE_Yeti</li>
+				<li>Sandpiper_Sandpiper</li>
+				<li>Skunk_Skunk</li>
+				<li>BMT_Bees_BMT_Bees</li>
+				<li>Wolf_ROE_NordbergAlpha_Wolf_ROE_NordbergAlpha</li>
+				<li>Human_Drifter_ElderScholar</li>
+				<li>Human_PS_AncientPsycaster_Basic</li>
+				<li>Human_PS_AncientPsycaster_Adept</li>
+				<li>Human_PS_AncientPsycaster_Master</li>
+				<li>Human_MiningOutpost_OrbitalLaborer_Stevedore</li>
+				<li>Human_MiningOutpost_OrbitalLaborer_Scrapper</li>
+				<li>Human_MiningOutpost_OrbitalLaborer_Vendor</li>
+				<li>Human_MiningOutpost_OrbitalLaborer_Resident</li>
+				<li>Human_MiningOutpost_OrbitalEngineer</li>
+				<li>Human_MiningOutpostCombat_OrbitalSecurity</li>
+				<li>Human_MiningOutpostCombat_StationSecurity</li>
+				<li>Human_MiningOutpostCombat_CriminalCombat_Enforcer</li>
+				<li>Human_MiningOutpostCombat_CriminalCombat_DebtCollector</li>
+				<li>Human_MiningOutpostCombat_CriminalCombat_Racketeer</li>
+				<li>Human_MiningOutpostCombat_CriminalCombat_Bouncer</li>
+				<li>Human_MiningOutpostCombat_CriminalCombat_Gambler</li>
+				<li>Human_MiningOutpostCombat_CriminalCombat_Hustler</li>
+				<li>Human_MiningOutpostCombat_CriminalCombat_Thug</li>
+				<li>Human_PMP_PersonaMechColonist</li>
+				<li>Human_PMP_PersonaMechColonist_LesserMechanitor</li>
+				<li>Human_PMP_PersonaMechPlayerMade</li>
+				<li>Human_PMP_CivilMechhive_Villager</li>
+				<li>Human_PMP_CivilMechhive_Guard</li>
+				<li>Human_PMP_CivilMechhive_Mechanitor</li>
+				<li>Human_PMP_CivilMechhive_Trader</li>
+				<li>Human_Siren_Caster_Frostshaper</li>
+				<li>Human_Siren_Caster_Staticlord</li>
+				<li>Human_Siren_Caster_Necropath</li>
+				<li>Human_Siren_Caster_Nightstalker</li>
+				<li>Human_Siren_Villager</li>
+				<li>Human_Siren_Guard</li>
+				<li>Human_Siren_Trader</li>
+				<li>Human_Siren_Gunner</li>
+				<li>Human_Siren_Sniper</li>
+				<li>Human_Siren_Charger</li>
+				<li>Human_Siren_Grenadier_Destructive</li>
+				<li>Human_Siren_Grenadier_EMP</li>
+				<li>Human_Siren_Heavy</li>
+				<li>Human_Siren_Raid_Leader</li>
+				<li>Human_Siren_Elite</li>
+				<li>Human_Siren_Slave</li>
+				<li>Human_Siren_Priest_Priestess</li>
+				<li>Human_SlaveToSiren</li>
+				<li>Human_agbs_EyeofDocePlayer</li>
+				<li>Human_Docean_Elder</li>
+				<li>Human_Docean_Thunderer</li>
+				<li>Mech_CentipedeGunner_PMP_Mech_CentipedeGunner</li>
+				<li>Mech_Lancer_PMP_Mech_Lancer</li>
+				<li>Mech_Scyther_PMP_Mech_Scyther</li>
+				<li>Mech_Pikeman_PMP_Mech_Pikeman</li>
+				<li>Mech_Militor_PMP_Mech_Militor</li>
+				<li>CreepJoiner_BuddingArtist</li>
+				<li>Drifter_AnimaDragon_</li>
+				<li>Drifter_AnimaDragon_Drifter_AnimaDragon</li>
+				<li>MA_Aminox_</li>
+				<li>MA_Aminox_MA_Aminox</li>
+				<li>MA_Capryak_</li>
+				<li>MA_Capryak_MA_Capryak</li>
+				<li>MA_Manehound_</li>
+				<li>MA_Manehound_MA_Manehound</li>
+				<li>MA_Narkospider_</li>
+				<li>MA_Narkospider_MA_Narkospider</li>
+				<li>VQE_AutobroadcasterDrone_</li>
+				<li>VQE_AutobroadcasterDrone_VQE_AutobroadcasterDrone</li>
+				<li>VQE_BattleDrone_</li>
+				<li>VQE_BattleDrone_VQE_BattleDrone</li>
+				<li>VQE_CleanerDrone_</li>
+				<li>VQE_CleanerDrone_VQE_CleanerDrone</li>
+				<li>VQE_CraftingDrone_</li>
+				<li>VQE_CraftingDrone_VQE_CraftingDroneKindDef</li>
+				<li>VQE_FarmingDrone_</li>
+				<li>VQE_FarmingDrone_VQE_FarmingDrone</li>
+				<li>VQE_FirefighterDrone_</li>
+				<li>VQE_FirefighterDrone_VQE_FirefighterDrone</li>
+				<li>VQE_HaulerDrone_</li>
+				<li>VQE_HaulerDrone_VQE_HaulerDrone</li>
+				<li>VQE_HornetDrone_</li>
+				<li>VQE_HornetDrone_VQE_HornetDrone</li>
+				<li>VQE_MinerDrone_</li>
+				<li>VQE_MinerDrone_VQE_MinerDrone</li>
+				<li>VQE_PackDrone_</li>
+				<li>VQE_PackDrone_VQE_PackDrone</li>
+				<li>VQE_Protolancer_</li>
+				<li>VQE_Protolancer_VQE_Protolancer</li>
+				<li>VQE_RaiderDrone_</li>
+				<li>VQE_RaiderDrone_VQE_RaiderDrone</li>
+				<li>VQE_ShufflerDrone_</li>
+				<li>VQE_ShufflerDrone_VQE_ShufflerDrone</li>
+				<li>VQE_DriverDrone_</li>
+				<li>VQE_DriverDrone_VQE_DriverDrone</li>
+				<li>VQE_CrawlerDrone_</li>
+				<li>VQE_CrawlerDrone_VQE_CrawlerDrone</li>
+				<li>VQE_StingrayDrone_</li>
+				<li>VQE_StingrayDrone_VQE_StingrayDrone</li>
+				<li>VQE_TurretDrone_</li>
+				<li>VQE_TurretDrone_VQE_TurretDrone</li>
+				<li>DFA_CommanderDrone_</li>
+				<li>DFA_CommanderDrone_DFA_CommanderDrone</li>
+				<li>VQE_BuilderDrone_</li>
+				<li>VQE_BuilderDrone_VQE_BuilderDrone</li>
+				<li>VQE_BumblebeeDrone_</li>
+				<li>VQE_BumblebeeDrone_VQE_BumblebeeDrone</li>
+				<li>VQE_CalculatorDrone_</li>
+				<li>VQE_CalculatorDrone_VQE_CalculatorDrone</li>
+				<li>VQE_BattleDroneMkII_</li>
+				<li>VQE_BattleDroneMkII_VQE_BattleDroneMkII</li>
+				<li>VQE_DrillDrone_</li>
+				<li>VQE_DrillDrone_VQE_DrillDrone</li>
+				<li>VQE_MedicDrone_</li>
+				<li>VQE_MedicDrone_VQE_MedicDrone</li>
+				<li>VQE_PyroDrone_</li>
+				<li>VQE_PyroDrone_VQE_PyroDrone</li>
+				<li>VQE_RocketDrone_</li>
+				<li>VQE_RocketDrone_VQE_RocketDrone</li>
+				<li>VQE_TrooperDrone_</li>
+				<li>VQE_TrooperDrone_VQE_TrooperDroneAR</li>
+				<li>VQE_TrooperDrone_VQE_TrooperDroneSG</li>
+				<li>Cormorant_</li>
+				<li>Cormorant_Cormorant</li>
+				<li>Egret_</li>
+				<li>Egret_Egret</li>
+				<li>Ibis_</li>
+				<li>Ibis_Ibis</li>
+				<li>Pelican_</li>
+				<li>Pelican_Pelican</li>
+				<li>Plover_</li>
+				<li>Plover_Plover</li>
+				<li>Sandpiper_</li>
+				<li>Seagull_</li>
+				<li>Seagull_Seagull</li>
+				<li>Spoonbill_</li>
+				<li>Spoonbill_Spoonbill</li>
+				<li>PMP_FactionLogisticMech_</li>
+				<li>PMP_FactionLogisticMech_PMP_FactionLogisticMech</li>
+				<li>PMP_PersonaMechanoid_</li>
+				<li>PMP_PersonaMechTemplate_</li>
+				<li>BMT_Bees_</li>
+				<li>BMT_Bees_BMT_ColonyBees</li>
+				<li>BMT_Bees_BMT_AngryBees</li>
+				<li>BMT_ColonyBees_</li>
+				<li>BMT_AngryBees_</li>
+				<li>LE_AwakenedTree_</li>
+				<li>LE_AwakenedTree_LE_AwakenedTree</li>
+				<li>LE_Mimic_</li>
+				<li>LE_Mimic_LE_Mimic</li>
+				<li>Wolf_ROE_Nordberg_</li>
+				<li>Wolf_ROE_Nordberg_Wolf_ROE_Nordberg</li>
+				<li>Wolf_ROE_NordbergAlpha_</li>
+				<li>Nordberg_ROE_Yeti_</li>
+				<li>Nordberg_ROE_Seal_</li>
+				<li>Nordberg_ROE_Seal_Nordberg_ROE_SealPup</li>
+				<li>Nordberg_ROE_Seal_Nordberg_ROE_Seal</li>
+				<li>Nordberg_ROE_Snowhare_</li>
+				<li>Nordberg_ROE_Snowhare_Nordberg_ROE_Snowhare</li>
+				<li>Mech_Crawler_</li>
+				<li>Mech_Crawler_Mech_Crawler</li>
+				<li>Mech_Skullywag_</li>
+				<li>Mech_Skullywag_Mech_Skullywag</li>
+				<li>Mech_Flamebot_</li>
+				<li>Mech_Flamebot_Mech_Flamebot</li>
+				<li>Mech_Mammoth_</li>
+				<li>Mech_Mammoth_Mech_Mammoth</li>
+				<li>Mech_Assaulter_</li>
+				<li>Mech_Assaulter_Mech_Assaulter</li>
+				<li>MP_Mech_Progenitor_</li>
+				<li>MP_Mech_Progenitor_MP_Mech_Progenitor_Kind</li>
+				<li>Skunk_</li>
+				<li>Corpse_Drifter_AnimaDragon_</li>
+				<li>Corpse_MA_Aminox_</li>
+				<li>Corpse_MA_Capryak_</li>
+				<li>Corpse_MA_Manehound_</li>
+				<li>Corpse_MA_Narkospider_</li>
+				<li>Corpse_VQE_AutobroadcasterDrone_</li>
+				<li>Corpse_VQE_BattleDrone_</li>
+				<li>Corpse_VQE_CleanerDrone_</li>
+				<li>Corpse_VQE_CraftingDrone_</li>
+				<li>Corpse_VQE_FarmingDrone_</li>
+				<li>Corpse_VQE_FirefighterDrone_</li>
+				<li>Corpse_VQE_HaulerDrone_</li>
+				<li>Corpse_VQE_HornetDrone_</li>
+				<li>Corpse_VQE_MinerDrone_</li>
+				<li>Corpse_VQE_PackDrone_</li>
+				<li>Corpse_VQE_Protolancer_</li>
+				<li>Corpse_VQE_RaiderDrone_</li>
+				<li>Corpse_VQE_ShufflerDrone_</li>
+				<li>Corpse_VQE_DriverDrone_</li>
+				<li>Corpse_VQE_CrawlerDrone_</li>
+				<li>Corpse_VQE_StingrayDrone_</li>
+				<li>Corpse_VQE_TurretDrone_</li>
+				<li>Corpse_DFA_CommanderDrone_</li>
+				<li>Corpse_VQE_BuilderDrone_</li>
+				<li>Corpse_VQE_BumblebeeDrone_</li>
+				<li>Corpse_VQE_CalculatorDrone_</li>
+				<li>Corpse_VQE_BattleDroneMkII_</li>
+				<li>Corpse_VQE_DrillDrone_</li>
+				<li>Corpse_VQE_MedicDrone_</li>
+				<li>Corpse_VQE_PyroDrone_</li>
+				<li>Corpse_VQE_RocketDrone_</li>
+				<li>Corpse_VQE_TrooperDrone_</li>
+				<li>Corpse_Cormorant_</li>
+				<li>Corpse_Egret_</li>
+				<li>Corpse_Ibis_</li>
+				<li>Corpse_Pelican_</li>
+				<li>Corpse_Plover_</li>
+				<li>Corpse_Sandpiper_</li>
+				<li>Corpse_Seagull_</li>
+				<li>Corpse_Spoonbill_</li>
+				<li>Corpse_PMP_FactionLogisticMech_</li>
+				<li>Corpse_PMP_PersonaMechanoid_</li>
+				<li>UnnaturalCorpse_PMP_PersonaMechanoid_</li>
+				<li>Corpse_PMP_PersonaMechTemplate_</li>
+				<li>Corpse_LE_Mimic_</li>
+				<li>Corpse_Wolf_ROE_Nordberg_</li>
+				<li>Corpse_Wolf_ROE_NordbergAlpha_</li>
+				<li>Corpse_Nordberg_ROE_Yeti_</li>
+				<li>Corpse_Nordberg_ROE_Seal_</li>
+				<li>Corpse_Nordberg_ROE_Snowhare_</li>
+				<li>Corpse_Mech_Crawler_</li>
+				<li>Corpse_Mech_Skullywag_</li>
+				<li>Corpse_Mech_Flamebot_</li>
+				<li>Corpse_Mech_Mammoth_</li>
+				<li>Corpse_Mech_Assaulter_</li>
+				<li>Corpse_MP_Mech_Progenitor_</li>
+				<li>Corpse_Skunk_</li>
 			</keys>
 			<values>
 				<li />
@@ -4219,13 +4510,6 @@
 				<li />
 				<li />
 				<li />
-				<li>
-					<Pather_Enabled>False</Pather_Enabled>
-					<Pather_KillboxKiller>False</Pather_KillboxKiller>
-					<Temperature_Enabled>False</Temperature_Enabled>
-					<React_Enabled>False</React_Enabled>
-					<Retreat_Enabled>False</Retreat_Enabled>
-				</li>
 				<li />
 				<li />
 				<li />
@@ -4482,20 +4766,6 @@
 				<li />
 				<li />
 				<li />
-				<li>
-					<Pather_Enabled>False</Pather_Enabled>
-					<Pather_KillboxKiller>False</Pather_KillboxKiller>
-					<Temperature_Enabled>False</Temperature_Enabled>
-					<React_Enabled>False</React_Enabled>
-					<Retreat_Enabled>False</Retreat_Enabled>
-				</li>
-				<li>
-					<Pather_Enabled>False</Pather_Enabled>
-					<Pather_KillboxKiller>False</Pather_KillboxKiller>
-					<Temperature_Enabled>False</Temperature_Enabled>
-					<React_Enabled>False</React_Enabled>
-					<Retreat_Enabled>False</Retreat_Enabled>
-				</li>
 				<li />
 				<li />
 				<li />
@@ -5771,18 +6041,11 @@
 				<li />
 				<li />
 				<li />
-				<li>
-					<Pather_Enabled>False</Pather_Enabled>
-					<React_Enabled>False</React_Enabled>
-					<Retreat_Enabled>False</Retreat_Enabled>
-				</li>
-				<li>
-					<Pather_Enabled>False</Pather_Enabled>
-					<Pather_KillboxKiller>False</Pather_KillboxKiller>
-					<Temperature_Enabled>False</Temperature_Enabled>
-					<React_Enabled>False</React_Enabled>
-					<Retreat_Enabled>False</Retreat_Enabled>
-				</li>
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
 				<li>
 					<Pather_Enabled>False</Pather_Enabled>
 					<Temperature_Enabled>False</Temperature_Enabled>
@@ -5796,6 +6059,297 @@
 					<React_Enabled>False</React_Enabled>
 					<Retreat_Enabled>False</Retreat_Enabled>
 				</li>
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
 				<li />
 				<li />
 				<li />
@@ -7383,9 +7937,13 @@
 			</values>
 		</raceSettings2>
 		<FinishedQuickSetup2.15>True</FinishedQuickSetup2.15>
+		<QuickSetupRevisionCompleted>1</QuickSetupRevisionCompleted>
 		<Pathfinding_DestWeight.15>0.625</Pathfinding_DestWeight.15>
-		<FogOfWar_FogColor.15>0.5</FogOfWar_FogColor.15>
+		<FogOfWar_FogColor.15>0.699999988</FogOfWar_FogColor.15>
+		<FogOfWar_RangeMultiplier.15>1.80000007</FogOfWar_RangeMultiplier.15>
+		<FogOfWar_IndoorVisible.15>False</FogOfWar_IndoorVisible.15>
 		<Enable_Sprinting.15>False</Enable_Sprinting.15>
+		<FogOfWar_Allies.15>False</FogOfWar_Allies.15>
 		<FactionSettings.15>
 			<li>
 				<retreat.15>1</retreat.15>

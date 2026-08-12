@@ -1,6 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
 	<ModSettings Class="Declutter_Main_Buttons_Bar.ModSettings">
+		<mainButtonSettingsSchemaVersion>3</mainButtonSettingsSchemaVersion>
 		<hiddenFromBarDefs>
 			<li>Inspect</li>
 			<li>DMMB_PlaySettingsMenu</li>
@@ -17,7 +18,6 @@
 			<li>kNumbersOverviewTab</li>
 			<li>AutoRituals</li>
 			<li>MF_FloorSettingButton</li>
-			<li>PE_Education</li>
 			<li>Asimov_Automatons</li>
 			<li>SM_MechWork</li>
 			<li>GuardingP_GuardTab</li>
@@ -35,13 +35,17 @@
 			<li>PauseSettlementTab</li>
 			<li>PsycasterColonists</li>
 			<li>KeyzReferenceTools_MainButton</li>
-			<li>RimRimModelEditorOpenEditor</li>
 			<li>NLFaceSelectTab</li>
 			<li>MintBillMenu</li>
 			<li>MintGearMenu</li>
 			<li>PaintShop</li>
 			<li>XmlExtensions_MainButton_ModSettings</li>
 			<li>OmniTabButton</li>
+			<li>VQE_Drones</li>
+			<li>FamilyTree</li>
+			<li>InMemoriam</li>
+			<li>HatHairControlSettings</li>
+			<li>PE_Education</li>
 		</hiddenFromBarDefs>
 		<forceShowDefs />
 		<favoriteDefs />
@@ -65,6 +69,8 @@
 			<li>Quests</li>
 			<li>World</li>
 			<li>Research</li>
+			<li>PE_Education</li>
+			<li>WQ_CharactersMenu</li>
 			<li>DMMB_MainButtonsMenu</li>
 			<li>Menu</li>
 			<li>Inspect</li>
@@ -82,7 +88,6 @@
 			<li>kNumbersOverviewTab</li>
 			<li>AutoRituals</li>
 			<li>MF_FloorSettingButton</li>
-			<li>PE_Education</li>
 			<li>Asimov_Automatons</li>
 			<li>SM_MechWork</li>
 			<li>GuardingP_GuardTab</li>
@@ -100,13 +105,16 @@
 			<li>PauseSettlementTab</li>
 			<li>PsycasterColonists</li>
 			<li>KeyzReferenceTools_MainButton</li>
-			<li>RimRimModelEditorOpenEditor</li>
 			<li>NLFaceSelectTab</li>
 			<li>MintBillMenu</li>
 			<li>MintGearMenu</li>
 			<li>PaintShop</li>
 			<li>XmlExtensions_MainButton_ModSettings</li>
 			<li>OmniTabButton</li>
+			<li>VQE_Drones</li>
+			<li>FamilyTree</li>
+			<li>InMemoriam</li>
+			<li>HatHairControlSettings</li>
 		</customOrderDefs>
 		<freeSizeWidths>
 			<keys>
@@ -156,12 +164,21 @@
 				<li>400</li>
 			</values>
 		</freeSizeXPositions>
+		<mainButtonAppearances>
+			<keys />
+			<values />
+		</mainButtonAppearances>
+		<minimizedOverrides>
+			<keys />
+			<values />
+		</minimizedOverrides>
 		<fixedButtonWidth>200</fixedButtonWidth>
 		<snapThreshold>4.93902445</snapThreshold>
 		<pinMenuButtonRight>True</pinMenuButtonRight>
 		<pinMainButtonsMenuWindowRight>True</pinMainButtonsMenuWindowRight>
 		<useSearchablePlaySettingsMenu>False</useSearchablePlaySettingsMenu>
 		<defaultNewButtonsToHidden>True</defaultNewButtonsToHidden>
+		<placeShownButtonsBeforeMenuButton>True</placeShownButtonsBeforeMenuButton>
 		<widgetWidths>
 			<keys>
 				<li>TimeSpeed</li>
@@ -192,18 +209,20 @@
 			<li>AutoRituals</li>
 			<li>MF_FloorSettingButton</li>
 			<li>Assign</li>
+			<li>VQE_Drones</li>
 			<li>PE_Education</li>
 			<li>Animals</li>
 			<li>Asimov_Automatons</li>
 			<li>Mechs</li>
+			<li>WQ_CharactersMenu</li>
 			<li>SM_MechWork</li>
 			<li>Wildlife</li>
+			<li>FamilyTree</li>
 			<li>GuardingP_GuardTab</li>
 			<li>CorpseTab_Corpses</li>
 			<li>Guests</li>
 			<li>Patients</li>
 			<li>Research</li>
-			<li>CM_Semi_Random_Research_MainButton_Next_Research</li>
 			<li>OutpostManager</li>
 			<li>Quests</li>
 			<li>SW_Warrants</li>
@@ -214,22 +233,25 @@
 			<li>DrawIt_Tab</li>
 			<li>VFEE_Royalty</li>
 			<li>DubsOptimizer</li>
-			<li>RocketWindow</li>
 			<li>History</li>
 			<li>PauseSettlementTab</li>
 			<li>PsycasterColonists</li>
 			<li>KeyzReferenceTools_MainButton</li>
 			<li>Factions</li>
-			<li>RimRimModelEditorOpenEditor</li>
+			<li>InMemoriam</li>
 			<li>Ideos</li>
 			<li>NLFaceSelectTab</li>
 			<li>MintBillMenu</li>
 			<li>MintGearMenu</li>
 			<li>PaintShop</li>
 			<li>XmlExtensions_MainButton_ModSettings</li>
+			<li>HatHairControlSettings</li>
 			<li>OmniTabButton</li>
 			<li>DMMB_PlaySettingsMenu</li>
 			<li>Menu</li>
 		</knownMainButtonDefNames>
+		<lastFernyPresetName>FernyConfigs3</lastFernyPresetName>
+		<lastFernyPresetVersion>3.4</lastFernyPresetVersion>
+		<lastFernyPresetAppliedUtc>2026-08-11T16:05:05.1269890Z</lastFernyPresetAppliedUtc>
 	</ModSettings>
 </SettingsBlock>

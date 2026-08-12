@@ -114,6 +114,8 @@
 			<li>VFEM2_3x1CastleDoor</li>
 			<li>VFEM2_2x1CastleDoor</li>
 			<li>InsectLairEntrance</li>
+			<li>LE_MineEntrance</li>
+			<li>CaveExit</li>
 			<li>VEE_Cenote</li>
 			<li>VFEI2_ChelisHive</li>
 			<li>DV_Golem_ChunkBase</li>
@@ -122,13 +124,21 @@
 			<li>ClimateAdjuster</li>
 			<li>VQEA_PneumaticTubes_Terminus_Closed</li>
 			<li>VQED_ClosedRotstinkVent</li>
+			<li>CollapsedRocks</li>
 			<li>DV_Golem_ComponentBase</li>
 			<li>WarpedObelisk_Duplicator</li>
+			<li>VFED_CrashedAerodrone</li>
+			<li>ShuttleCrashed_Exitable_Mechanitor</li>
 			<li>MechRelay_Crashed</li>
 			<li>VFEP_CrashedShip_Green</li>
 			<li>VFEP_CrashedShip_Orange</li>
 			<li>VFEP_CrashedShip_Red</li>
 			<li>VFEP_CrashedShip_Black</li>
+			<li>ShuttleCrashed</li>
+			<li>ShuttleCrashed_Exitable</li>
+			<li>VEE_Shuttle_Combat</li>
+			<li>VEE_Shuttle_Heavy</li>
+			<li>VEE_Shuttle</li>
 			<li>CraterSmall</li>
 			<li>CraterLarge</li>
 			<li>CraterMedium</li>
@@ -140,12 +150,15 @@
 			<li>VQE_CryptoshipHull3x1Left</li>
 			<li>VQE_CryptoshipHull3x1Right</li>
 			<li>VQE_CryptotechPrototypeBench</li>
+			<li>USH_DataCenter</li>
+			<li>USH_DataServer</li>
 			<li>VEE_DeadlifeVent</li>
 			<li>VQED_ActiveDeadlifeVent</li>
 			<li>VQED_DeathHole</li>
 			<li>VQED_DeathPit</li>
 			<li>AB_DerelictArchonexusCore</li>
-			<li>VFES_Dugout_NAWDiagonal</li>
+			<li>AB_DerelictArchotechTower</li>
+			<li>VEE_DryWheat</li>
 			<li>VDE_DryadNest</li>
 			<li>VFES_Dugout</li>
 			<li>EggSac</li>
@@ -184,7 +197,12 @@
 			<li>DankPyon_LootableShelf_GreenHerbs</li>
 			<li>DankPyon_LootableShelf_RedHerbs</li>
 			<li>ABooks_RuinedBookcase_Small_Filled</li>
+			<li>FleshSack</li>
+			<li>Fleshbulb</li>
+			<li>Fleshmass</li>
+			<li>Fleshmass_Active</li>
 			<li>FleshmassSpitter</li>
+			<li>VFET_FloorPainting</li>
 			<li>DankPyon_ShelfFilledFood</li>
 			<li>DankPyon_HideoutShelfFilledFood</li>
 			<li>VQE_FrozenCryptoRailcannon</li>
@@ -203,8 +221,7 @@
 			<li>DV_Golem_ClayBase</li>
 			<li>RG_BoulderRockMediumGranite</li>
 			<li>RG_BoulderRockLargeGranite</li>
-			<li>MF_GravshipStairsA</li>
-			<li>MF_GravshipStairsExitA</li>
+			<li>VGE_GravshipCapacitor</li>
 			<li>AG_GrayDoor</li>
 			<li>ShipChunk_gray</li>
 			<li>ShipChunk_grayI</li>
@@ -229,6 +246,7 @@
 			<li>VQED_InertDarkObelisk</li>
 			<li>VVE_InfantryFightingVehicleWreck</li>
 			<li>VFEI2_InfestedShipChunk</li>
+			<li>VFEI2_InfestedShipModule</li>
 			<li>VFEI2_InfestedShipPart</li>
 			<li>VRE_InfestedShipPart_Spawned</li>
 			<li>DankPyon_ShelfFilledIngot</li>
@@ -255,17 +273,12 @@
 			<li>RG_BoulderRockLargeMarble</li>
 			<li>MechRelay</li>
 			<li>ShipChunk_Mech</li>
-			<li>MF_BrickStairsMDownAFlipped</li>
-			<li>MF_BrickStairsMExitAFlipped</li>
-			<li>MF_BrickStairsMExitA</li>
-			<li>MF_BrickStairsMUpAFlipped</li>
-			<li>MF_HandrailStairsMDownAFlipped</li>
-			<li>MF_HandrailStairsMUpAFlipped</li>
 			<li>VRE_Metapod</li>
 			<li>Noctolith</li>
 			<li>VFEI2_NuchadusHive</li>
 			<li>VVE_OffroadJeepWreck</li>
 			<li>VME_Obelisk</li>
+			<li>VEE_ShipChunkHuman</li>
 			<li>AA_Overgrown_DropPod</li>
 			<li>PitBurrow</li>
 			<li>PitGate</li>
@@ -277,6 +290,9 @@
 			<li>VQEA_PneumaticTubes_Corner</li>
 			<li>VQEA_PneumaticTubes_Triple</li>
 			<li>VQEA_PneumaticTubes_Wall</li>
+			<li>VQE_AncientARCPrototype_One</li>
+			<li>VQE_AncientARCPrototype_Three</li>
+			<li>VQE_AncientARCPrototype_Two</li>
 			<li>GR_RandomBooster</li>
 			<li>GR_RandomExcavator</li>
 			<li>AG_RandomGeneTool</li>
@@ -307,7 +323,6 @@
 			<li>DankPyon_HideoutShelfFilledSapphire</li>
 			<li>VQED_SealedDeathPit</li>
 			<li>VQEA_LockedVaultDoor</li>
-			<li>VEE_ShipChunkHuman</li>
 			<li>DefoliatorShipPart</li>
 			<li>VRE_FungoidShipPart</li>
 			<li>PsychicDronerShipPart</li>
@@ -328,10 +343,6 @@
 			<li>ShipChunk_grayI_small</li>
 			<li>ShipChunk_green_small</li>
 			<li>ShipChunk_greenI_small</li>
-			<li>MF_HandrailStairsSDownAFlipped</li>
-			<li>MF_HandrailStairsSExitA</li>
-			<li>MF_HandrailStairsSExitAFlipped</li>
-			<li>MF_HandrailStairsSUpAFlipped</li>
 			<li>VFEI2_SmallBurrow</li>
 			<li>ShipChunk_purple_small</li>
 			<li>ShipChunk_yellow_small</li>
@@ -344,6 +355,8 @@
 			<li>DankPyon_StoneDebris</li>
 			<li>ASF_StoragePit</li>
 			<li>DA_HibernatingRockTroll</li>
+			<li>VQE_JammedAncientAirlock</li>
+			<li>VQE_JammedAncientAirlock_Large</li>
 			<li>VQED_StuckAncientSiloDoor</li>
 			<li>VEE_SulfurVent</li>
 			<li>SunBlocker</li>
@@ -383,12 +396,6 @@
 			<li>DankPyon_HideoutShelfFilledWine</li>
 			<li>VFEI2_XanidesHive</li>
 			<li>ShipChunk_yellow</li>
-			<li>MF_BrickStairsMDownA</li>
-			<li>MF_BrickStairsMUpA</li>
-			<li>MF_HandrailStairsMDownA</li>
-			<li>MF_HandrailStairsMUpA</li>
-			<li>MF_HandrailStairsSDownA</li>
-			<li>MF_HandrailStairsSUpA</li>
 		</disabledDefList>
 	</ModSettings>
 </SettingsBlock>
