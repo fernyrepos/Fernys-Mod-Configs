@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="SleekWorkPriorities.SleekWorkSettings">
+		<sleekGrid>False</sleekGrid>
+		<sleekCheckboxCellsDefaultVersion>2</sleekCheckboxCellsDefaultVersion>
+		<sleekCheckboxCells>True</sleekCheckboxCells>
+		<sleekCheckboxStyle>0</sleekCheckboxStyle>
+		<deepBlackBackground>True</deepBlackBackground>
+		<jobPresets />
+		<colorThemes />
+		<workTypeOrder />
+		<settingsWindowWidth>900</settingsWindowWidth>
+		<settingsWindowHeight>900</settingsWindowHeight>
+		<lastPlayReport>Sleek Work Priorities - last play report
+Report format: 1
+Privacy: no pawn names, colony/save names, file paths, or global RimWorld logs.
+Error messages and stack traces are intentionally not included.
+
+=== Session ===
+Started UTC: 2026-08-14 23:12:49Z
+Captured UTC: 2026-08-14 23:13:29Z
+Duration: 0:00:39
+Start type: New game
+Capture reason: Returned to main menu
+
+=== Sleek and Work snapshot ===
+Sleek Work Priorities - compatibility report
+Report format: 17 | Sleek release: 2.4.8
+Privacy: relevant Work/UI mods and aggregate counts only; no pawn names, save name, paths, or unrelated mods.
+
+=== Environment ===
+Game: 1.6.4871
+Package: squishyjellyfish.SleekWorkPriorities | Workshop: 3764537806
+Display: 3600x2260 | UI canvas: 1800x1130 | UI scale: 2
+Program state: Playing
+
+=== Work table ===
+Header style: Classic | Classic rows: Automatic (2 rows active) | custom widths: False | slanted angle configured/effective: 65/65° | rotated parent gap: 0 px | divider lines: False @ 16%
+Grid mode: Vanilla+ | simple cells: Sleek checks (filled) | base palette: deep black | skill cue: off (brightness clear) | custom work order: False (0 saved DefNames; reorder mode False) | custom board/accent/header/text: False/False/False/False | cell/name width: 24/222 px | hidden extra columns: False
+Configured header: vanilla renderer owns height and work-column widths
+Table size: 1275x188 | header: 98 px
+Columns: 30 total / 23 work | visible pawn rows: 3
+Work window: 1287x272 @ 0,823
+Focus Card: closed | side: right | width/gap: 1054/8 px | row/gap/job row: 44/4/26 px | keep docked: False
+Focus companion resize: height grip=True | outer width grip=True | Work-overlap inner grip=True | height=53.5% usable canvas (manual companion height) | main Work cap=off | grid viewport=1275 px | horizontal scroll=False @ 0 px | Name frozen=False
+Search: visible=True | active=False | selected job=False | job matches=0
+Header telemetry: Classic | age=236 frames / 1.98 s | complete=True
+Header samples: 23/23 work headers | table width=1275 px
+Label geometry: truncated=0 | overflow=0 (max 0 px) | max unexpected centre offset=0 px
+Cue geometry: sort collisions=0 | coverage collisions=0
+Column geometry: gaps=0 (max 0 px) | overlaps=0 (max 0 px)
+Telemetry heights: label requested/actual=80/98 px | total requested/actual=98/98 px
+
+=== Advanced customization ===
+UI: dedicated Advanced page | non-default advanced controls=0
+Palette board: default RGB 22/25/29
+Palette accent: default RGB 209/161/87
+Palette header text: default RGB 219/224/232 | semantic warning/focus/hover overrides preserved
+Palette normal text: default RGB 230/235/240 | dim derived=true | pawn names scoped=False | search contrast guard=true
+Grid geometry: cell configured/effective=24/24 px | Name minimum=222 px
+Work-column widths: custom=False | Classic/Slanted/Vertical=30/30/26 px | active style=Classic
+Header geometry: Classic rows=Automatic (2 rows active) | Slanted angle configured/effective=65/65° | rotated parent gap=0 px | dividers=forced off (Classic) | divider opacity=16%
+Grid effects: row stripe enabled/strength=True/5% | column stripe enabled/strength=True/4.5% | hover enabled/effective/strength=True/True/5%
+Group bands: grouping=False | Sleek owns=True | height/spine/wash=30/4/3.5%
+Focus geometry: side=right | custom width=True | configured/effective width=1054/1054 px | overlay inner anchor=enabled, 740 px overlap | constrained auto overlap=False | grid gap=8 px | card/gap/job row=44/4/26 px | companion height/outer width grips=True/True | Work-overlap inner grip=True | companion height fraction=0.535 | main Work automatic height cap=False/0.7
+Input behavior: drag enabled/axis=True/automatic | wheel enabled/invert/wrap=False/False/False | header buttons=left Focus / right sort | card cross-link=right | group double-click solo=True
+
+=== Ownership and settings ===
+Status: ACTIVE / OWNS PRIORITIES
+Owns priorities: True | child data/write authority: True/True | parent interaction: True | parent maximum: 5 | per-job maximum: 5
+Cell owner: Sleek
+Work-tab host API: none
+Per-job ordering: setting=True | active=True | inline setting/effective=True/True | inline expanded=none | inline compatibility lockouts=none
+Editing: drag=True | wheel=False | Sleek per-job max setting=5 | effective parent/per-job=5/5
+Advanced customization: see the complete snapshot in the Advanced customization section above
+Grouping: setting=False | lens=Pawn title | owner=Sleek / no GPL detected
+GPL: detected=False | takeover setting=False | hook=n/a
+MWP: detected=False | coexistence setting=False | Sleek cells setting=False | supported cell range=n/a
+BPC: detected=False | full Work-policy hook=n/a | footer reserve=32 px
+Work Manager: detected=False | hook=n/a | automation active=n/a | configured range max=n/a
+DragSelect: detected=False | Work-grid pair hook=n/a
+Bounded Rationality: detected=False | privacy bridge=inactive
+Oracle skill retexture: detected=False | source=n/a
+Accessibility: colourblind=False (type 0) | high contrast=False | calm=False | number style=6
+Insight: header coverage=True | toolbar pill=True | map alert=False | idle pill=always
+
+=== Saved Sleek data (aggregate only) ===
+Per-job profiles: 0 pawns | explicit overrides: 0
+Pins: 0 | custom groups: 0 | saved collapsed keys: 0
+Global presets: 0 | clipboard present: False | undo available: False
+Current group bands: n/a (grouping off) | staged pawns: 0
+
+=== Relevant Work/UI mods (active order; unrelated mods omitted) ===
+- None beyond Sleek/Harmony
+
+=== Warnings ===
+- None detected by Sleek</lastPlayReport>
+		<builtInPresetVersion>5</builtInPresetVersion>
+		<sleekCheckboxStyleDefaultVersion>1</sleekCheckboxStyleDefaultVersion>
+		<numberStyle>6</numberStyle>
+		<groupBy>12</groupBy>
+		<workTabHeightFraction>0.534703195</workTabHeightFraction>
+		<passionCellsDefaultVersion>1</passionCellsDefaultVersion>
+		<passionOnCells>False</passionOnCells>
+		<skillMeterDefaultVersion>1</skillMeterDefaultVersion>
+		<skillCueMode>0</skillCueMode>
+		<skillBrightnessStrength>1</skillBrightnessStrength>
+		<skillBrightnessStrengthDefaultVersion>1</skillBrightnessStrengthDefaultVersion>
+		<showUnassignedDots>False</showUnassignedDots>
+		<renameButtonDefaultVersion>1</renameButtonDefaultVersion>
+		<columnStripes>True</columnStripes>
+		<scrollEdit>False</scrollEdit>
+		<headerDividerLinesDefaultVersion>1</headerDividerLinesDefaultVersion>
+		<headerDividerLines>False</headerDividerLines>
+		<customFocusWidth>True</customFocusWidth>
+		<focusPanelWidth>1053.5</focusPanelWidth>
+		<focusPanelInnerOffset>739.5</focusPanelInnerOffset>
+		<interactionDefaultsVersion>2</interactionDefaultsVersion>
+	</ModSettings>
+</SettingsBlock>

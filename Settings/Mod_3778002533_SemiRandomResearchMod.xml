@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="CM_Semi_Random_Research.SemiRandomResearchSettings">
+		<featureEnabled>False</featureEnabled>
+		<availableProjectCount>5</availableProjectCount>
+		<maxProjectCount>6</maxProjectCount>
+		<restrictToFactionTechLevel>True</restrictToFactionTechLevel>
+	</ModSettings>
+</SettingsBlock>

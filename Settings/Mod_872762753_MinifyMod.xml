@@ -4,6 +4,22 @@
 		<disabledDefList>
 			<li>DankPyon_HideoutLargeShelf_FilledA_Amboise</li>
 			<li>DankPyon_HideoutLargeShelf_FilledB_Amboise</li>
+			<li>SW_BlueRoundedAlertGlitterGlassWall</li>
+			<li>SW_GreenRoundedAlertGlitterGlassWall</li>
+			<li>SW_BlueAlertGlitterGlassWall</li>
+			<li>SW_NormalAlertGlitterGlassWall</li>
+			<li>SW_GreenAlertGlitterGlassWall</li>
+			<li>SW_OrangeAlertGlitterGlassWall</li>
+			<li>SW_PinkAlertGlitterGlassWall</li>
+			<li>SW_PurpleAlertGlitterGlassWall</li>
+			<li>SW_RedAlertGlitterGlassWall</li>
+			<li>SW_YellowAlertGlitterGlassWall</li>
+			<li>SW_OrangeRoundedAlertGlitterGlassWall</li>
+			<li>SW_PinkRoundedAlertGlitterGlassWall</li>
+			<li>SW_PurpleRoundedAlertGlitterGlassWall</li>
+			<li>SW_RedRoundedAlertGlitterGlassWall</li>
+			<li>SW_RoundedAlertGlitterGlassWall</li>
+			<li>SW_YellowRoundedAlertGlitterGlassWall</li>
 			<li>DankPyon_HideoutLargeShelf_FilledA_Hesse</li>
 			<li>DankPyon_HideoutLargeShelf_FilledB_Hesse</li>
 			<li>DankPyon_HideoutLargeShelf_FilledA_Oswin</li>
@@ -25,6 +41,8 @@
 			<li>AM_AncientRustedCarFrame</li>
 			<li>VME_AncientRustedCarFrame</li>
 			<li>AncientChemtruck</li>
+			<li>AM_Wall_Atlas_Concrete</li>
+			<li>AM_Wall_Atlas_Concrete_HP</li>
 			<li>VQE_AncientConstructionCrane</li>
 			<li>GR_RuinedArchotechPlatform</li>
 			<li>AM_DownwardStairs</li>
@@ -50,11 +68,15 @@
 			<li>AncientExostriderHead</li>
 			<li>AncientExostriderLeg</li>
 			<li>MU_AncientFacilityEntrance</li>
+			<li>AM_Wall_Atlas_AcientConcrete</li>
+			<li>AM_Wall_Atlas_AcientConcrete_HP</li>
 			<li>AM_FireTruck</li>
 			<li>AB_AncientFreezingVent</li>
+			<li>AM_Wall_Atlas_Glass</li>
 			<li>AB_AncientGreyPallVent</li>
 			<li>AncientHeatVent</li>
 			<li>VQEA_AncientVaultDoor_Large</li>
+			<li>AM_Wall_Atlas_LoadBearing</li>
 			<li>AncientMechGestatorTank</li>
 			<li>VQEA_AncientPipelineJunction_Off</li>
 			<li>VQEA_AncientPipelineJunction_On</li>
@@ -82,16 +104,19 @@
 			<li>VQEA_ArchiteCapsuleContainment_Empty</li>
 			<li>VQEA_ArchiteCapsuleContainment</li>
 			<li>ArchonexusCore</li>
+			<li>VFEArch_ArmoredWall</li>
 			<li>VVE_ArtilleryWreck</li>
 			<li>AM_AtriumA</li>
 			<li>AM_AtriumB</li>
 			<li>AM_AtriumC</li>
 			<li>AM_AtriumCorridorEast</li>
 			<li>AM_AtriumCorridorNorth</li>
+			<li>RB_BarriersWall</li>
 			<li>VVE_BattleTankWreck</li>
 			<li>DankPyon_BeeHive</li>
 			<li>VFEI2_AA_BlackHive</li>
 			<li>AA_HiveEntrance</li>
+			<li>AA_BlackJellyWall</li>
 			<li>ShipChunk_black</li>
 			<li>DankPyon_RuinedRusticDoor</li>
 			<li>AM_BlockedElevators</li>
@@ -102,30 +127,62 @@
 			<li>AM_BlockedStairsD</li>
 			<li>AM_BlockedStairs</li>
 			<li>AM_BlockedUndergroundGarageEntrance</li>
+			<li>AG_BlueCoralWall</li>
+			<li>SW_BlueRoundedGlitterGlassWall</li>
 			<li>ShipChunk_blue</li>
+			<li>GM_ThinWall</li>
 			<li>DankPyon_ShelfFilledBook</li>
 			<li>DankPyon_HideoutShelfFilledBook</li>
+			<li>YellowRooms_CeilingLampBroken</li>
+			<li>YellowRooms_WallOutletBroken</li>
 			<li>AB_BumbledroneHive</li>
 			<li>VQED_BuriedDeathPit</li>
 			<li>DankPyon_BurnPit</li>
 			<li>BroadshieldProjector</li>
+			<li>BurrowWall</li>
+			<li>VFEI_BurrowWall</li>
 			<li>VVE_CargoHelicopterWreck</li>
 			<li>VFEM2_4x1CastleDoor</li>
 			<li>VFEM2_3x1CastleDoor</li>
 			<li>VFEM2_2x1CastleDoor</li>
+			<li>DankPyon_CastleWall</li>
+			<li>DankPyon_CastleWallEmbrasures</li>
 			<li>InsectLairEntrance</li>
 			<li>LE_MineEntrance</li>
 			<li>CaveExit</li>
+			<li>YellowRooms_CeilingLamp</li>
+			<li>RB_CellWall</li>
 			<li>VEE_Cenote</li>
 			<li>VFEI2_ChelisHive</li>
 			<li>DV_Golem_ChunkBase</li>
 			<li>VVE_ClassicCarWreck</li>
+			<li>RB_ClerestoryWall</li>
 			<li>Reverse_Engineered_ClimateAdjuster</li>
 			<li>ClimateAdjuster</li>
 			<li>VQEA_PneumaticTubes_Terminus_Closed</li>
 			<li>VQED_ClosedRotstinkVent</li>
+			<li>VFEM2_ClothWall</li>
+			<li>VFEM2_CobblestoneWall_DankPyon_ChunkClay</li>
+			<li>VFEM2_CobblestoneWall_AB_ChunkCragstone</li>
+			<li>VFEM2_CobblestoneWall_ChunkGlimmer</li>
+			<li>VFEM2_CobblestoneWall_ChunkGranite</li>
+			<li>VFEM2_CobblestoneWall_AB_ChunkSlimeStone</li>
+			<li>VFEM2_CobblestoneWall_ChunkLimestone</li>
+			<li>VFEM2_CobblestoneWall_ChunkMarble</li>
+			<li>VFEM2_CobblestoneWall_AB_ChunkMudstone</li>
+			<li>VFEM2_CobblestoneWall_AB_ChunkObsidian</li>
+			<li>VFEM2_CobblestoneWall_GU_ChunkRoseQuartz</li>
+			<li>VFEM2_CobblestoneWall_ChunkSandstone</li>
+			<li>VFEM2_CobblestoneWall_ChunkSlate</li>
+			<li>VFEM2_CobblestoneWall_ChunkVacstone</li>
 			<li>CollapsedRocks</li>
 			<li>DV_Golem_ComponentBase</li>
+			<li>YellowRooms_ConcreteWall</li>
+			<li>VQE_ConstructionPallet_Boxes</li>
+			<li>VQE_ConstructionPallet_Components</li>
+			<li>VQE_ConstructionPallet_Chemfuel</li>
+			<li>VQE_ConstructionPallet_Scrap</li>
+			<li>VQE_ConstructionPallet_Wood</li>
 			<li>WarpedObelisk_Duplicator</li>
 			<li>VFED_CrashedAerodrone</li>
 			<li>ShuttleCrashed_Exitable_Mechanitor</li>
@@ -150,6 +207,8 @@
 			<li>VQE_CryptoshipHull3x1Left</li>
 			<li>VQE_CryptoshipHull3x1Right</li>
 			<li>VQE_CryptotechPrototypeBench</li>
+			<li>VFEM2_DamagedCastleWall</li>
+			<li>VFEM2_DamagedLowCastleWall</li>
 			<li>USH_DataCenter</li>
 			<li>USH_DataServer</li>
 			<li>VEE_DeadlifeVent</li>
@@ -158,12 +217,95 @@
 			<li>VQED_DeathPit</li>
 			<li>AB_DerelictArchonexusCore</li>
 			<li>AB_DerelictArchotechTower</li>
+			<li>SW_BlueRoundedAlertGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_GreenRoundedAlertGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_BlueAlertGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_NormalAlertGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_GreenAlertGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_OrangeAlertGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_PinkAlertGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_PurpleAlertGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_RedAlertGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_YellowAlertGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_OrangeRoundedAlertGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_PinkRoundedAlertGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_PurpleRoundedAlertGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_RedRoundedAlertGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_RoundedAlertGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_YellowRoundedAlertGlitterGlassWall_NAWDiagonal</li>
+			<li>VFEArch_ArmoredWall_NAWDiagonal</li>
+			<li>RB_BarriersWall_NAWDiagonal</li>
+			<li>AA_BlackJellyWall_NAWDiagonal</li>
+			<li>SW_BlueRoundedGlitterGlassWall_NAWDiagonal</li>
+			<li>GM_ThinWall_NAWDiagonal</li>
+			<li>VFEI_BurrowWall_NAWDiagonal</li>
+			<li>DankPyon_CastleWall_NAWDiagonal</li>
+			<li>DankPyon_CastleWallEmbrasures_NAWDiagonal</li>
+			<li>RB_CellWall_NAWDiagonal</li>
+			<li>RB_ClerestoryWall_NAWDiagonal</li>
+			<li>VFEM2_ClothWall_NAWDiagonal</li>
+			<li>VFEM2_CobblestoneWall_DankPyon_ChunkClay_NAWDiagonal</li>
+			<li>VFEM2_CobblestoneWall_AB_ChunkCragstone_NAWDiagonal</li>
+			<li>VFEM2_CobblestoneWall_ChunkGlimmer_NAWDiagonal</li>
+			<li>VFEM2_CobblestoneWall_ChunkGranite_NAWDiagonal</li>
+			<li>VFEM2_CobblestoneWall_AB_ChunkSlimeStone_NAWDiagonal</li>
+			<li>VFEM2_CobblestoneWall_ChunkLimestone_NAWDiagonal</li>
+			<li>VFEM2_CobblestoneWall_ChunkMarble_NAWDiagonal</li>
+			<li>VFEM2_CobblestoneWall_AB_ChunkMudstone_NAWDiagonal</li>
+			<li>VFEM2_CobblestoneWall_AB_ChunkObsidian_NAWDiagonal</li>
+			<li>VFEM2_CobblestoneWall_GU_ChunkRoseQuartz_NAWDiagonal</li>
+			<li>VFEM2_CobblestoneWall_ChunkSandstone_NAWDiagonal</li>
+			<li>VFEM2_CobblestoneWall_ChunkSlate_NAWDiagonal</li>
+			<li>VFEM2_CobblestoneWall_ChunkVacstone_NAWDiagonal</li>
+			<li>AB_ExoticWall_NAWDiagonal</li>
+			<li>RB_GlassWall_NAWDiagonal</li>
+			<li>SW_GreenRoundedGlitterGlassWall_NAWDiagonal</li>
+			<li>VFEI_HiveWall_NAWDiagonal</li>
+			<li>SW_BlueGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_NormalGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_GreenGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_OrangeGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_PinkGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_PurpleGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_RedGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_YellowGlitterGlassWall_NAWDiagonal</li>
+			<li>VFEI2_InsectJellyWall_NAWDiagonal</li>
+			<li>DankPyon_LogWall_NAWDiagonal</li>
+			<li>VFEM2_LowCastleWall_NAWDiagonal</li>
+			<li>SW_OrangeRoundedGlitterGlassWall_NAWDiagonal</li>
+			<li>RB_OrnateWall_NAWDiagonal</li>
+			<li>DA_OssuaryWall_NAWDiagonal</li>
+			<li>SW_PinkRoundedGlitterGlassWall_NAWDiagonal</li>
+			<li>DankPyon_TentWall_NAWDiagonal</li>
+			<li>VFEArch_FineWall_NAWDiagonal</li>
+			<li>SW_PurpleRoundedGlitterGlassWall_NAWDiagonal</li>
+			<li>SW_RedRoundedGlitterGlassWall_NAWDiagonal</li>
+			<li>RB_ReinforcedClerestoryWall_NAWDiagonal</li>
+			<li>RB_ReinforcedGlassWall_NAWDiagonal</li>
+			<li>SW_RoundedGlitterGlassWall_NAWDiagonal</li>
+			<li>VFEI2_RoyalJellyWall_NAWDiagonal</li>
+			<li>VFEP_ShortWalls_NAWDiagonal</li>
+			<li>MUS_SpaceBase_WallV_NAWDiagonal</li>
+			<li>MUS_SpaceBase_Wall_NAWDiagonal</li>
+			<li>VFEM_Wall_Sterile_NAWDiagonal</li>
+			<li>VFEM2_TimberedWall_NAWDiagonal</li>
+			<li>oracle_TireWall_NAWDiagonal</li>
+			<li>DankPyon_TudorWall_NAWDiagonal</li>
+			<li>Wall_NAWDiagonal</li>
+			<li>Gomi_HighWall_NAWDiagonal</li>
+			<li>VFE_Wallpaper_NAWDiagonal</li>
+			<li>RB_RusticWall_NAWDiagonal</li>
+			<li>SW_YellowRoundedGlitterGlassWall_NAWDiagonal</li>
+			<li>oracle_DiagBrick</li>
+			<li>oracle_ClutterDiag</li>
+			<li>oracle_Diag</li>
 			<li>VEE_DryWheat</li>
 			<li>VDE_DryadNest</li>
 			<li>VFES_Dugout</li>
 			<li>EggSac</li>
 			<li>DankPyon_ShelfFilledEmerald</li>
 			<li>DankPyon_HideoutShelfFilledEmerald</li>
+			<li>VQED_EmptyMilitaryPallet</li>
 			<li>VQEA_PneumaticTubes_Terminus</li>
 			<li>USH_EncryptedCrate</li>
 			<li>EndlessPit2x2c</li>
@@ -172,6 +314,7 @@
 			<li>AG_EndlessPit2x2c</li>
 			<li>AG_EndlessPit3x2c</li>
 			<li>AG_EndlessPit3x3c</li>
+			<li>AB_ExoticWall</li>
 			<li>AP_FilledCupboard</li>
 			<li>AP_FilledCupboard_Alternate</li>
 			<li>ABooks_RuinedBookcase_Filled</li>
@@ -205,6 +348,8 @@
 			<li>VFET_FloorPainting</li>
 			<li>DankPyon_ShelfFilledFood</li>
 			<li>DankPyon_HideoutShelfFilledFood</li>
+			<li>AncientFortifiedWall</li>
+			<li>OrbitalAncientFortifiedWall</li>
 			<li>VQE_FrozenCryptoRailcannon</li>
 			<li>VQE_FrozenCryptogenerator_Off</li>
 			<li>VQE_FrozenCryptogenerator</li>
@@ -214,11 +359,16 @@
 			<li>Dryad_Thornlauncher</li>
 			<li>Dryad_Thorncaster</li>
 			<li>Dryad_GiantThorncaster</li>
+			<li>RB_GlassWall</li>
 			<li>USH_Glittercrate</li>
+			<li>USH_GlittershipChunk</li>
 			<li>DankPyon_ShelfFilledChaliceGold</li>
 			<li>DankPyon_ShelfFilledGoldware</li>
 			<li>DankPyon_HideoutShelfFilledGoldware</li>
 			<li>DV_Golem_ClayBase</li>
+			<li>MUS_Gothicstyle_Wall</li>
+			<li>MUS_Gothicstyle_WallColumn</li>
+			<li>MUS_Gothicstyle_WallColumnFront</li>
 			<li>RG_BoulderRockMediumGranite</li>
 			<li>RG_BoulderRockLargeGranite</li>
 			<li>VGE_GravshipCapacitor</li>
@@ -228,7 +378,9 @@
 			<li>GrayStatueDeadlifeDust</li>
 			<li>GrayStatueTeleporter</li>
 			<li>AG_GrayStatue</li>
+			<li>AG_GrayWall</li>
 			<li>VPER_Runecircle_Greater</li>
+			<li>SW_GreenRoundedGlitterGlassWall</li>
 			<li>ShipChunk_green</li>
 			<li>ShipChunk_greenI</li>
 			<li>MA_HarpeagleNest</li>
@@ -237,9 +389,20 @@
 			<li>AncientHermeticCrate</li>
 			<li>Hive</li>
 			<li>DankPyon_HornetNest</li>
+			<li>VFEI_HiveWall</li>
+			<li>VFEI_HivestoneWall</li>
 			<li>PE_HoloEducatorScreen</li>
 			<li>PE_LargeHoloEducatorScreen</li>
 			<li>VPE_IceCrystal</li>
+			<li>VPE_IceWall</li>
+			<li>SW_BlueGlitterGlassWall</li>
+			<li>SW_NormalGlitterGlassWall</li>
+			<li>SW_GreenGlitterGlassWall</li>
+			<li>SW_OrangeGlitterGlassWall</li>
+			<li>SW_PinkGlitterGlassWall</li>
+			<li>SW_PurpleGlitterGlassWall</li>
+			<li>SW_RedGlitterGlassWall</li>
+			<li>SW_YellowGlitterGlassWall</li>
 			<li>Shuttle</li>
 			<li>VQED_InactiveDeadlifeVent</li>
 			<li>VQED_IndustrialBurnoutGenerator</li>
@@ -252,7 +415,9 @@
 			<li>DankPyon_ShelfFilledIngot</li>
 			<li>DankPyon_HideoutShelfFilledIngot</li>
 			<li>VFEI2_MediumBurrow</li>
+			<li>VFEI2_InsectJellyWall</li>
 			<li>VME_InsectNest</li>
+			<li>oracle_voidWall</li>
 			<li>VPER_Turret_Monolith_1Tier</li>
 			<li>VPER_Turret_Monolith_2Tier</li>
 			<li>VPER_Turret_Monolith_3Tier</li>
@@ -267,19 +432,43 @@
 			<li>RG_BoulderRockLargeLimestone</li>
 			<li>VQEA_LockedAncientVaultDoor_Large</li>
 			<li>VQEA_LockedAncientVaultDoor</li>
+			<li>DankPyon_LogWall</li>
 			<li>AB_AbandonedShipPart</li>
+			<li>VFEM2_LowCastleWall</li>
 			<li>AB_MagmaVent</li>
 			<li>RG_BoulderRockMediumMarble</li>
 			<li>RG_BoulderRockLargeMarble</li>
+			<li>GR_MechLabWall</li>
 			<li>MechRelay</li>
 			<li>ShipChunk_Mech</li>
+			<li>Pallet_Medicine</li>
 			<li>VRE_Metapod</li>
+			<li>VQED_MilitaryPalletOfAdvancedCarParts</li>
+			<li>VQED_MilitaryPalletOfAdvancedComponents</li>
+			<li>VQED_MilitaryPalletOfApparel</li>
+			<li>VQED_MilitaryPalletOfBasicCarParts</li>
+			<li>VQED_MilitaryPalletOfBooks</li>
+			<li>VQED_MilitaryPalletOfChemfuel</li>
+			<li>VQED_MilitaryPalletOfHEShells</li>
+			<li>VQED_MilitaryPalletOfHyperweave</li>
+			<li>VQED_MilitaryPalletOfIncendiaryShells</li>
+			<li>VQED_MilitaryPalletOfComponents</li>
+			<li>VQED_MilitaryPalletOfMedicine</li>
+			<li>VQED_MilitaryPalletOfPlasteel</li>
+			<li>VQED_MilitaryPalletOfRations</li>
+			<li>VQED_MilitaryPalletOfSteel</li>
+			<li>VQED_MilitaryPalletOfSynthread</li>
 			<li>Noctolith</li>
 			<li>VFEI2_NuchadusHive</li>
+			<li>Museums_GlassWall</li>
 			<li>VVE_OffroadJeepWreck</li>
 			<li>VME_Obelisk</li>
+			<li>SW_OrangeRoundedGlitterGlassWall</li>
 			<li>VEE_ShipChunkHuman</li>
+			<li>RB_OrnateWall</li>
+			<li>DA_OssuaryWall</li>
 			<li>AA_Overgrown_DropPod</li>
+			<li>SW_PinkRoundedGlitterGlassWall</li>
 			<li>PitBurrow</li>
 			<li>PitGate</li>
 			<li>VEE_InertPitGate</li>
@@ -290,16 +479,23 @@
 			<li>VQEA_PneumaticTubes_Corner</li>
 			<li>VQEA_PneumaticTubes_Triple</li>
 			<li>VQEA_PneumaticTubes_Wall</li>
+			<li>DankPyon_TentWall</li>
+			<li>VFEArch_FineWall</li>
 			<li>VQE_AncientARCPrototype_One</li>
 			<li>VQE_AncientARCPrototype_Three</li>
 			<li>VQE_AncientARCPrototype_Two</li>
+			<li>SW_PurpleRoundedGlitterGlassWall</li>
 			<li>GR_RandomBooster</li>
 			<li>GR_RandomExcavator</li>
 			<li>AG_RandomGeneTool</li>
 			<li>AG_RandomGenepack</li>
 			<li>GR_RandomGenoframe</li>
 			<li>GR_RandomGenome</li>
+			<li>SW_RedRoundedGlitterGlassWall</li>
 			<li>VVE_RefrigeratedTruckWreck</li>
+			<li>RB_ReinforcedClerestoryWall</li>
+			<li>RB_ReinforcedGlassWall</li>
+			<li>Museums_ReinforcedGlassWall</li>
 			<li>DankPyon_RTrench</li>
 			<li>MechStabilizer</li>
 			<li>VGE_MechanoidResourceProcessor</li>
@@ -313,10 +509,17 @@
 			<li>VQED_OpenRotstinkVent</li>
 			<li>TWRL_Building_PinkCrystalA</li>
 			<li>TWRL_Building_PinkCrystalB</li>
+			<li>SW_RoundedGlitterGlassWall</li>
+			<li>VFEI2_RoyalJellyWall</li>
 			<li>RubblePile</li>
 			<li>DankPyon_ShelfFilledRuby</li>
 			<li>DankPyon_HideoutShelfFilledRuby</li>
 			<li>DankPyon_RuinedSlabDoor</li>
+			<li>ABooks_RuinedWall</li>
+			<li>AG_RustedWall</li>
+			<li>GR_RustedWallA</li>
+			<li>GR_RustedWallB</li>
+			<li>AB_RustedWall</li>
 			<li>RG_BoulderRockLargeSandstone</li>
 			<li>RG_BoulderRockMediumSandstone</li>
 			<li>DankPyon_ShelfFilledSapphire</li>
@@ -326,6 +529,7 @@
 			<li>DefoliatorShipPart</li>
 			<li>VRE_FungoidShipPart</li>
 			<li>PsychicDronerShipPart</li>
+			<li>VFEP_ShortWalls</li>
 			<li>VVE_SiegePodWreck</li>
 			<li>VQED_SiloExitStaircase</li>
 			<li>VQED_SiloStaircase</li>
@@ -347,11 +551,14 @@
 			<li>ShipChunk_purple_small</li>
 			<li>ShipChunk_yellow_small</li>
 			<li>VEE_SmokeVent</li>
+			<li>MUS_SpaceBase_WallV</li>
+			<li>MUS_SpaceBase_Wall</li>
 			<li>MA_SporemoleBurrow</li>
 			<li>YS_StabilizerTotemJin</li>
 			<li>Gomi_SimpleStair</li>
 			<li>VPER_Runecircle_Standard</li>
 			<li>DV_Golem_SteelBase</li>
+			<li>VFEM_Wall_Sterile</li>
 			<li>DankPyon_StoneDebris</li>
 			<li>ASF_StoragePit</li>
 			<li>DA_HibernatingRockTroll</li>
@@ -365,12 +572,16 @@
 			<li>VAERoy_SwanNest</li>
 			<li>AB_TarHole</li>
 			<li>DankPyon_TarPit</li>
+			<li>VFEM2_TimberedWall</li>
+			<li>oracle_TireWall</li>
 			<li>VEE_ToxicVent</li>
 			<li>DankPyon_Trench</li>
 			<li>VFES_Trench</li>
 			<li>DA_TrollBurrow</li>
 			<li>DA_FreshTrollBurrow</li>
+			<li>MUS_Fishingstyle_wall</li>
 			<li>VVE_TruckWreck</li>
+			<li>DankPyon_TudorWall</li>
 			<li>TwistedArchotechSupport_Small</li>
 			<li>TwistedArchotechSupport_Large</li>
 			<li>TwistedArchotechSupport_Vertical</li>
@@ -379,12 +590,17 @@
 			<li>VQEA_PneumaticTubes_Underground</li>
 			<li>VQEA_VaultExitRamp</li>
 			<li>VQEA_VaultRamp</li>
+			<li>VoidmetalWall</li>
 			<li>VoidStructure</li>
+			<li>Wall</li>
+			<li>GrayWall</li>
+			<li>VFE_Wallpaper</li>
 			<li>WarpedObelisk_Abductor</li>
 			<li>WarpedObelisk_AbductorQuest</li>
 			<li>WarpedObeliskQuest_Labyrinth</li>
 			<li>WarpedObelisk_Labyrinth</li>
 			<li>DankPyon_BarrelWater</li>
+			<li>RB_RusticWall</li>
 			<li>Reverse_Engineered_WeatherController</li>
 			<li>WeatherController</li>
 			<li>AM_RollingShutter_I_HP</li>
@@ -395,7 +611,9 @@
 			<li>DankPyon_ShelfFilledWine</li>
 			<li>DankPyon_HideoutShelfFilledWine</li>
 			<li>VFEI2_XanidesHive</li>
+			<li>SW_YellowRoundedGlitterGlassWall</li>
 			<li>ShipChunk_yellow</li>
+			<li>YellowRooms_Wall</li>
 		</disabledDefList>
 	</ModSettings>
 </SettingsBlock>
