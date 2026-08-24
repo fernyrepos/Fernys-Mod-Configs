@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="AirTerritories.Settings.AirTerritoriesSettings">
+		<transitQuestRewardFactor>0.49563396</transitQuestRewardFactor>
+	</ModSettings>
+</SettingsBlock>

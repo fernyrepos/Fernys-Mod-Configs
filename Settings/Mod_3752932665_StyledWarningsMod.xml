@@ -2,8 +2,13 @@
 <SettingsBlock>
 	<ModSettings Class="ModernNotifications.StyledWarningsSettings">
 		<truncateDockedMessages>False</truncateDockedMessages>
+		<hiddenAlerts>
+			<keys />
+			<values />
+		</hiddenAlerts>
 		<showPerfMeter>True</showPerfMeter>
 		<sizePerf>0.859848499</sizePerf>
+		<classicLayout>True</classicLayout>
 		<hamburgerOpen>False</hamburgerOpen>
 		<deferToDeclutter>False</deferToDeclutter>
 		<opacityMigrated>True</opacityMigrated>

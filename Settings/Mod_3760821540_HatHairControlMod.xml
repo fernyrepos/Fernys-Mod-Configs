@@ -1,6 +1,9 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
 	<ModSettings Class="HatHairControl.HatHairControlSettings">
+		<hideHatsIndoors>False</hideHatsIndoors>
+		<showQuickAccessButton>False</showQuickAccessButton>
+		<lastSeenUpdateNoticeVersion>7</lastSeenUpdateNoticeVersion>
 		<showHairDefs>
 			<li>Apparel_HatTop</li>
 			<li>Gunmar_Apparel_TopHat</li>
@@ -117,6 +120,11 @@
 		<hideHairDefs />
 		<showBeardDefs />
 		<hideBeardDefs />
+		<showEarDefs />
+		<hideEarDefs />
+		<alwaysShowDefs />
 		<alwaysHideDefs />
+		<renderBehindHairDefs />
+		<previewHatDefs />
 	</ModSettings>
 </SettingsBlock>

@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="ASQBetterInspectPane.MyModTemplateSettings">
+		<showSeparators>False</showSeparators>
+		<easeSpeed>0.099999994</easeSpeed>
+		<enablePipeNetBar>False</enablePipeNetBar>
+		<mainBarOrder>
+			<li>Health</li>
+			<li>Shield</li>
+			<li>Ammo</li>
+			<li>Freshness</li>
+			<li>Work</li>
+			<li>Growth</li>
+			<li>Storage</li>
+			<li>Battery</li>
+			<li>PowerGrid</li>
+			<li>Research</li>
+			<li>Maintenance</li>
+			<li>PipeNet</li>
+		</mainBarOrder>
+		<worldObjectBarOrder>
+			<li>TimeRemaining</li>
+			<li>FactionRelation</li>
+		</worldObjectBarOrder>
+		<zoneBarOrder>
+			<li>Growing</li>
+			<li>ZoneGrowth</li>
+			<li>Storage</li>
+			<li>Fishing</li>
+		</zoneBarOrder>
+	</ModSettings>
+</SettingsBlock>

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="VPE_Pyromancer_STNL.VPE_Pyromancer_Settings_ExposeData">
+		<VPE_Pyromancer_ThermalAscension_TakeOffExploDamage_STNL>75</VPE_Pyromancer_ThermalAscension_TakeOffExploDamage_STNL>
+		<VPE_Pyromancer_ThermalAscension_TakeOffExploRadius_STNL>50</VPE_Pyromancer_ThermalAscension_TakeOffExploRadius_STNL>
+		<VPE_Pyromancer_ThermalAscension_LandingExploBool_STNL>True</VPE_Pyromancer_ThermalAscension_LandingExploBool_STNL>
+		<VPE_Pyromancer_ThermalAscension_LandingExploDamage_STNL>75</VPE_Pyromancer_ThermalAscension_LandingExploDamage_STNL>
+		<VPE_Pyromancer_ThermalAscension_LandingExploRadius_STNL>50</VPE_Pyromancer_ThermalAscension_LandingExploRadius_STNL>
+	</ModSettings>
+</SettingsBlock>
