@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="Raiders_Inherit.ModSettings">
+		<inheritEntireRaid>True</inheritEntireRaid>
+		<inheritanceChance>0.149999991</inheritanceChance>
+		<finishDownedColonistsBeforeTakeover>True</finishDownedColonistsBeforeTakeover>
+	</ModSettings>
+</SettingsBlock>

@@ -73,10 +73,12 @@
 			<li>AM_FireTruck</li>
 			<li>AB_AncientFreezingVent</li>
 			<li>AM_Wall_Atlas_Glass</li>
+			<li>AncientGravEngine</li>
 			<li>AB_AncientGreyPallVent</li>
 			<li>AncientHeatVent</li>
 			<li>VQEA_AncientVaultDoor_Large</li>
 			<li>AM_Wall_Atlas_LoadBearing</li>
+			<li>AM_Trader</li>
 			<li>AncientMechGestatorTank</li>
 			<li>VQEA_AncientPipelineJunction_Off</li>
 			<li>VQEA_AncientPipelineJunction_On</li>
@@ -353,6 +355,8 @@
 			<li>RG_BoulderRockLargeLimestone</li>
 			<li>VQEA_LockedAncientVaultDoor_Large</li>
 			<li>VQEA_LockedAncientVaultDoor</li>
+			<li>DankPyon_RuinedGate</li>
+			<li>VQED_LockedICBMSilo</li>
 			<li>VQED_LockedSiloHatch</li>
 			<li>DankPyon_LogWall</li>
 			<li>AB_AbandonedShipPart</li>
@@ -362,6 +366,8 @@
 			<li>RG_BoulderRockMediumMarble</li>
 			<li>RG_BoulderRockLargeMarble</li>
 			<li>GR_MechLabWall</li>
+			<li>MechPylon</li>
+			<li>MechanoidProcessor</li>
 			<li>MechRelay</li>
 			<li>ShipChunk_Mech</li>
 			<li>Pallet_Medicine</li>

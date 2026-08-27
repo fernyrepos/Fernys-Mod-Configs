@@ -403,6 +403,48 @@
 				<li>TI_TraitorEvent</li>
 				<li>RimSiege_MedievalSiege</li>
 				<li>PnP_NpcSettlementPlunder</li>
+				<li>VPEF_Weeds</li>
+				<li>SporeBlowout</li>
+				<li>TraderShipsArrival</li>
+				<li>TraderShipsCrash</li>
+				<li>YellowRooms_StillLife_Edge</li>
+				<li>YellowRooms_StillLife_Pit</li>
+				<li>YellowRooms_StillLife_Ceiling</li>
+				<li>YellowRooms_Fog</li>
+				<li>YellowRooms_ColdSnap</li>
+				<li>YellowRooms_HeatWave</li>
+				<li>YellowRooms_RandomPawnStranded</li>
+				<li>YellowRooms_HostileClone</li>
+				<li>YellowRooms_PassiveClone</li>
+				<li>YellowRooms_SurvivorCampNearby</li>
+				<li>YellowRooms_Stash_Food</li>
+				<li>YellowRooms_Stash_Materials</li>
+				<li>YellowRooms_Stash_Chemfuel</li>
+				<li>YellowRooms_Stash_Weapons</li>
+				<li>YellowRooms_ResearcherRaid</li>
+				<li>YellowRooms_SurvivorRaid</li>
+				<li>YellowRooms_HiveFromCeiling</li>
+				<li>YellowRooms_OreFromCeiling</li>
+				<li>YellowRooms_BirdFromCeiling</li>
+				<li>YellowRooms_WorldSite_AbandonedBase</li>
+				<li>YellowRooms_WorldSite_ResearcherBase</li>
+				<li>YellowRooms_WorldSite_SurfaceBase</li>
+				<li>YellowRooms_RefugeeQuest</li>
+				<li>YellowRooms_SurvivorTradeSettlement</li>
+				<li>YellowRooms_StrangePassage</li>
+				<li>YellowRooms_StrangePassageYellow</li>
+				<li>YellowRooms_Caravan_StillLife</li>
+				<li>YellowRooms_Caravan_Researchers</li>
+				<li>YellowRooms_Caravan_FoundBuilding</li>
+				<li>YellowRooms_Caravan_Trader</li>
+				<li>RimToll_MarchingArmy</li>
+				<li>RimToll_PunitiveRaid</li>
+				<li>RimToll_FalseConvoy</li>
+				<li>WhackAFireMole</li>
+				<li>WhackAMole</li>
+				<li>GE_HominusSighted</li>
+				<li>RimCourt_Petitioner</li>
+				<li>RimCourt_Arbitration</li>
 			</keys>
 			<values>
 				<li>0</li>
@@ -463,7 +505,7 @@
 				<li>0</li>
 				<li>0</li>
 				<li>0</li>
-				<li>0</li>
+				<li>2</li>
 				<li>0</li>
 				<li>3</li>
 				<li>3</li>
@@ -683,7 +725,7 @@
 				<li>0</li>
 				<li>0</li>
 				<li>0</li>
-				<li>0</li>
+				<li>2</li>
 				<li>3</li>
 				<li>0</li>
 				<li>0</li>
@@ -696,7 +738,7 @@
 				<li>0</li>
 				<li>0</li>
 				<li>0</li>
-				<li>0</li>
+				<li>3</li>
 				<li>0</li>
 				<li>3</li>
 				<li>2</li>
@@ -762,7 +804,7 @@
 				<li>0</li>
 				<li>0</li>
 				<li>0</li>
-				<li>2</li>
+				<li>4</li>
 				<li>4</li>
 				<li>0</li>
 				<li>0</li>
@@ -797,6 +839,48 @@
 				<li>0</li>
 				<li>4</li>
 				<li>4</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
 				<li>0</li>
 				<li>0</li>
 				<li>0</li>
@@ -806,6 +890,6 @@
 				<li>0</li>
 			</values>
 		</incidentMinTech>
-		<searchText>bombardment</searchText>
+		<searchText>ship crash</searchText>
 	</ModSettings>
 </SettingsBlock>
