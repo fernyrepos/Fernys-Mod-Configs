@@ -1,10 +1,61 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
 	<ModSettings Class="RealRuins.RealRuins_ModSettings">
-		<ruinsCostCap>1.000001E+09</ruinsCostCap>
+		<ruinsCostCap>1.00000102E+09</ruinsCostCap>
+		<useRuinsForcesGenerationV2>True</useRuinsForcesGenerationV2>
+		<debugExtras>
+			<li>BlueprintPawnDecoder</li>
+		</debugExtras>
+		<techLimitEnabled>True</techLimitEnabled>
+		<techLimitMaxLevel>Neolithic</techLimitMaxLevel>
+		<techLimitStrict>False</techLimitStrict>
+		<techLimitPOIs>False</techLimitPOIs>
+		<techLimitEvents>False</techLimitEvents>
 		<defaultScatterOptions>
-			<densityMultiplier>0.4359673</densityMultiplier>
+			<densityMultiplier>0.423602283</densityMultiplier>
 		</defaultScatterOptions>
 		<planetaryRuinsOptions />
+		<customPlayStyle>caravanReformType=0
+caravanRuinsCostCap=25000
+disableFriendlyRaids=False
+enableAbandonedRuinsFoundEvent=True
+enableCaravanFoundRuinsEvent=True
+forceMultiplier=1
+po.abandonedLocations=20
+po.allowOnStart=True
+po.disableSpawnFriendlyLocations=False
+po.downloadLimit=0
+po.excludePlainRuins=False
+po.transferLimit=0
+poiRuinsCostCap=15000
+preserveStandardRuins=False
+ruinsCostCap=1.000001E+09
+ruinsReferenceColonyWealth=100000
+ruinsScaleWithColonyWealth=False
+ruinsWealthCountDamage=False
+ruinsWealthIgnoreStructure=True
+ruinsWealthPerMap=5000
+ruinsWealthScaleWithProximity=False
+so.decorationChance=0.0001
+so.densityMultiplier=0.42360228
+so.deteriorationMultiplier=0
+so.disableSpawnItems=False
+so.enableProximity=True
+so.hostileChance=0.1
+so.itemCostLimit=1000
+so.maxRadius=16
+so.minRadius=8
+so.scavengingMultiplier=1
+so.trapChance=0.001
+so.wallsDoorsOnly=False
+spawnRoofs=True
+startWithoutRuins=False
+useRuinsForcesGenerationV2=True</customPlayStyle>
+		<customTechLevel>techLimitEnabled=True
+techLimitEvents=False
+techLimitMaxLevel=Neolithic
+techLimitPOIs=False
+techLimitRuins=True
+techLimitStrict=False</customTechLevel>
 	</ModSettings>
 </SettingsBlock>

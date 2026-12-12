@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="EraLooks.EraLooksSettings">
+		<medievalPalette>UIRethemedCore_Ember</medievalPalette>
+		<spacerPalette>UIRethemedCore_Mint</spacerPalette>
+		<ultraPalette>UIRethemedCore_Lavender</ultraPalette>
+	</ModSettings>
+</SettingsBlock>

@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="Weathering.Host.WeatheringSettings">
+		<excludedDefs />
+		<daysToFull>600</daysToFull>
+		<updateDays>60</updateDays>
+	</ModSettings>
+</SettingsBlock>

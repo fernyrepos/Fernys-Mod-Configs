@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="UIRethemed.ColonistPortrait.UIRethemedColonistPortraitSettings">
+		<groupHeaders>None</groupHeaders>
+		<frameBackgroundStyle>Gradient</frameBackgroundStyle>
+		<frameOpacity>0.300000012</frameOpacity>
+		<frameOutlineOpacity>0.699999988</frameOutlineOpacity>
+		<groupSelect>BesideLeft</groupSelect>
+		<frameClick>Click</frameClick>
+		<squareNames>True</squareNames>
+		<foldedNameUnder>True</foldedNameUnder>
+		<squareAlign>Left</squareAlign>
+		<fillFolded>False</fillFolded>
+		<fillSquares>False</fillSquares>
+		<edgeFolded>False</edgeFolded>
+		<edgeSquares>False</edgeSquares>
+		<titles>True</titles>
+		<squareNamesAlign>Left</squareNamesAlign>
+		<weapons>Always</weapons>
+		<weaponsPicked>True</weaponsPicked>
+		<healthCard>False</healthCard>
+		<deadBreakOutBottom>False</deadBreakOutBottom>
+		<deadBreakOut>True</deadBreakOut>
+		<modPortraits>
+			<keys />
+			<values />
+		</modPortraits>
+		<openSettings>
+			<li>Bar</li>
+			<li>Layout</li>
+			<li>Frames</li>
+		</openSettings>
+	</ModSettings>
+</SettingsBlock>

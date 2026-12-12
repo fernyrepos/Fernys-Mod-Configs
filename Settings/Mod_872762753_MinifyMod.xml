@@ -68,6 +68,7 @@
 			<li>AncientExostriderHead</li>
 			<li>AncientExostriderLeg</li>
 			<li>MU_AncientFacilityEntrance</li>
+			<li>MU_AncientFacilityExit</li>
 			<li>AM_Wall_Atlas_AcientConcrete</li>
 			<li>AM_Wall_Atlas_AcientConcrete_HP</li>
 			<li>AM_FireTruck</li>
@@ -85,12 +86,17 @@
 			<li>AncientPipelineSection</li>
 			<li>VME_AncientPipelineSection</li>
 			<li>AM_AncientPipelineSection</li>
+			<li>AncientPodCar</li>
+			<li>AM_AncientPodCar</li>
+			<li>VME_AncientPodCar</li>
+			<li>DankPyon_RuinedSiegeTower</li>
 			<li>VQED_AncientSiloDoor</li>
 			<li>AM_Exit_Staircase</li>
 			<li>AM_Entrance_Shelter</li>
 			<li>AM_Entrance_ReserveBunker</li>
 			<li>AM_Entrance_Bunker</li>
 			<li>AncientHatch</li>
+			<li>AncientHatchExit</li>
 			<li>AM_BTR82A</li>
 			<li>VQED_AncientTank</li>
 			<li>VQED_UnwrappedAncientTank</li>
@@ -103,19 +109,23 @@
 			<li>AM_AncientTruckCarriages</li>
 			<li>VQEA_AncientVaultDoor</li>
 			<li>VQEA_AncientVaultWall</li>
+			<li>AncientWarspiderRemains</li>
+			<li>VME_AncientWarspiderRemains</li>
 			<li>VQEA_ArchiteCapsuleContainment_Empty</li>
 			<li>VQEA_ArchiteCapsuleContainment</li>
 			<li>ArchonexusCore</li>
+			<li>ArchotechTower</li>
+			<li>VVE_LightArmoredVehicleWreck</li>
 			<li>VFEArch_ArmoredWall</li>
-			<li>VVE_ArtilleryWreck</li>
+			<li>VVE_InfantryFightingVehicleWreck</li>
 			<li>AM_AtriumA</li>
 			<li>AM_AtriumB</li>
 			<li>AM_AtriumC</li>
 			<li>AM_AtriumCorridorEast</li>
 			<li>AM_AtriumCorridorNorth</li>
 			<li>RB_BarriersWall</li>
-			<li>VVE_BattleTankWreck</li>
 			<li>DankPyon_BeeHive</li>
+			<li>Wanzi_BigGrave</li>
 			<li>VFEI2_AA_BlackHive</li>
 			<li>AA_HiveEntrance</li>
 			<li>AA_BlackJellyWall</li>
@@ -132,11 +142,8 @@
 			<li>AG_BlueCoralWall</li>
 			<li>SW_BlueRoundedGlitterGlassWall</li>
 			<li>ShipChunk_blue</li>
-			<li>GM_ThinWall</li>
 			<li>DankPyon_ShelfFilledBook</li>
 			<li>DankPyon_HideoutShelfFilledBook</li>
-			<li>YellowRooms_CeilingLampBroken</li>
-			<li>YellowRooms_WallOutletBroken</li>
 			<li>AB_BumbledroneHive</li>
 			<li>VQED_BuriedDeathPit</li>
 			<li>DankPyon_BurnPit</li>
@@ -144,6 +151,7 @@
 			<li>BurrowWall</li>
 			<li>VFEI_BurrowWall</li>
 			<li>VVE_CargoHelicopterWreck</li>
+			<li>BTG_CargoVaultExit</li>
 			<li>VFEM2_4x1CastleDoor</li>
 			<li>VFEM2_3x1CastleDoor</li>
 			<li>VFEM2_2x1CastleDoor</li>
@@ -152,12 +160,10 @@
 			<li>InsectLairEntrance</li>
 			<li>LE_MineEntrance</li>
 			<li>CaveExit</li>
-			<li>YellowRooms_CeilingLamp</li>
 			<li>RB_CellWall</li>
 			<li>VEE_Cenote</li>
 			<li>VFEI2_ChelisHive</li>
 			<li>DV_Golem_ChunkBase</li>
-			<li>VVE_ClassicCarWreck</li>
 			<li>RB_ClerestoryWall</li>
 			<li>Reverse_Engineered_ClimateAdjuster</li>
 			<li>ClimateAdjuster</li>
@@ -179,7 +185,6 @@
 			<li>VFEM2_CobblestoneWall_ChunkVacstone</li>
 			<li>CollapsedRocks</li>
 			<li>DV_Golem_ComponentBase</li>
-			<li>YellowRooms_ConcreteWall</li>
 			<li>VQE_ConstructionPallet_Boxes</li>
 			<li>VQE_ConstructionPallet_Components</li>
 			<li>VQE_ConstructionPallet_Chemfuel</li>
@@ -219,6 +224,7 @@
 			<li>VQED_DeathPit</li>
 			<li>AB_DerelictArchonexusCore</li>
 			<li>AB_DerelictArchotechTower</li>
+			<li>AB_DerelictMajorArchotechStructure</li>
 			<li>oracle_DiagBrick</li>
 			<li>oracle_ClutterDiag</li>
 			<li>oracle_Diag</li>
@@ -274,11 +280,14 @@
 			<li>DankPyon_HideoutShelfFilledFood</li>
 			<li>AncientFortifiedWall</li>
 			<li>OrbitalAncientFortifiedWall</li>
+			<li>VGE_OrbitalPirateFortifiedWall</li>
+			<li>VVE_TruckWreck</li>
 			<li>VQE_FrozenCryptoRailcannon</li>
 			<li>VQE_FrozenCryptogenerator_Off</li>
 			<li>VQE_FrozenCryptogenerator</li>
 			<li>AM_FuturisticObelisk</li>
 			<li>VHGE_GasGeyser</li>
+			<li>Dryad_SuperThornlauncher</li>
 			<li>Dryad_Bulb</li>
 			<li>Dryad_Thornlauncher</li>
 			<li>Dryad_Thorncaster</li>
@@ -292,9 +301,14 @@
 			<li>MUS_Gothicstyle_Wall</li>
 			<li>MUS_Gothicstyle_WallColumn</li>
 			<li>MUS_Gothicstyle_WallColumnFront</li>
+			<li>AB2_GrandStairsDown</li>
+			<li>AB2_GrandStairsUp</li>
 			<li>RG_BoulderRockMediumGranite</li>
 			<li>RG_BoulderRockLargeGranite</li>
+			<li>Grave</li>
 			<li>VGE_GravshipCapacitor</li>
+			<li>GravshipHull</li>
+			<li>RB_SmoothGravshipHull</li>
 			<li>AG_GrayDoor</li>
 			<li>ShipChunk_gray</li>
 			<li>ShipChunk_grayI</li>
@@ -303,15 +317,19 @@
 			<li>AG_GrayStatue</li>
 			<li>AG_GrayWall</li>
 			<li>VPER_Runecircle_Greater</li>
+			<li>VPE_GreaterSolarPinholeSTNL</li>
 			<li>SW_GreenRoundedGlitterGlassWall</li>
 			<li>ShipChunk_green</li>
 			<li>ShipChunk_greenI</li>
 			<li>MA_HarpeagleNest</li>
 			<li>DV_Golem_HayBase</li>
-			<li>VVE_HelicopterWreck</li>
+			<li>VVE_SiegePodWreck</li>
+			<li>VVE_BattleTankWreck</li>
 			<li>AncientHermeticCrate</li>
 			<li>Hive</li>
 			<li>DankPyon_HornetNest</li>
+			<li>HiveLord_Projection</li>
+			<li>HiveLord_HitProxy</li>
 			<li>VFEI_HiveWall</li>
 			<li>VFEI_HivestoneWall</li>
 			<li>PE_HoloEducatorScreen</li>
@@ -330,7 +348,6 @@
 			<li>VQED_InactiveDeadlifeVent</li>
 			<li>VQED_IndustrialBurnoutGenerator</li>
 			<li>VQED_InertDarkObelisk</li>
-			<li>VVE_InfantryFightingVehicleWreck</li>
 			<li>VFEI2_InfestedShipChunk</li>
 			<li>VFEI2_InfestedShipModule</li>
 			<li>VFEI2_InfestedShipPart</li>
@@ -348,9 +365,10 @@
 			<li>VPER_Turret_Monolith_5Tier</li>
 			<li>DV_Golem_JadeBase</li>
 			<li>VFEI2_KemianHive</li>
+			<li>AB2_LadderDown</li>
+			<li>AB2_LadderUp</li>
 			<li>VFEI2_LargeBurrow</li>
 			<li>LifeSupportUnit</li>
-			<li>VVE_LightArmoredVehicleWreck</li>
 			<li>RG_BoulderRockMediumLimestone</li>
 			<li>RG_BoulderRockLargeLimestone</li>
 			<li>VQEA_LockedAncientVaultDoor_Large</li>
@@ -365,6 +383,8 @@
 			<li>AM_MallColumn</li>
 			<li>RG_BoulderRockMediumMarble</li>
 			<li>RG_BoulderRockLargeMarble</li>
+			<li>MassGrave</li>
+			<li>MassGraveAlt</li>
 			<li>GR_MechLabWall</li>
 			<li>MechPylon</li>
 			<li>MechanoidProcessor</li>
@@ -372,6 +392,7 @@
 			<li>ShipChunk_Mech</li>
 			<li>Pallet_Medicine</li>
 			<li>VRE_Metapod</li>
+			<li>VVE_HelicopterWreck</li>
 			<li>VQED_MilitaryPalletOfAdvancedCarParts</li>
 			<li>VQED_MilitaryPalletOfAdvancedComponents</li>
 			<li>VQED_MilitaryPalletOfApparel</li>
@@ -387,6 +408,8 @@
 			<li>VQED_MilitaryPalletOfRations</li>
 			<li>VQED_MilitaryPalletOfSteel</li>
 			<li>VQED_MilitaryPalletOfSynthread</li>
+			<li>VVE_RocketArtilleryWreck</li>
+			<li>NerveBundle</li>
 			<li>Noctolith</li>
 			<li>VFEI2_NuchadusHive</li>
 			<li>Museums_GlassWall</li>
@@ -394,6 +417,9 @@
 			<li>VME_Obelisk</li>
 			<li>SW_OrangeRoundedGlitterGlassWall</li>
 			<li>VEE_ShipChunkHuman</li>
+			<li>VEE_ShipChunkHuman_Volatile_Spawner</li>
+			<li>VEE_ShipChunkHuman_Cargo</li>
+			<li>VEE_ShipChunkHuman_DropPod_Spawner</li>
 			<li>RB_OrnateWall</li>
 			<li>DA_OssuaryWall</li>
 			<li>AA_Overgrown_DropPod</li>
@@ -413,6 +439,8 @@
 			<li>VQE_AncientARCPrototype_One</li>
 			<li>VQE_AncientARCPrototype_Three</li>
 			<li>VQE_AncientARCPrototype_Two</li>
+			<li>PsychicDroner</li>
+			<li>VEE_LotusEffecter</li>
 			<li>SW_PurpleRoundedGlitterGlassWall</li>
 			<li>GR_RandomBooster</li>
 			<li>GR_RandomExcavator</li>
@@ -428,7 +456,6 @@
 			<li>RB_ReinforcedGlassWall</li>
 			<li>MechStabilizer</li>
 			<li>VGE_MechanoidResourceProcessor</li>
-			<li>VVE_RocketArtilleryWreck</li>
 			<li>AM_RollingShutter_III</li>
 			<li>AM_RollingShutter_NoHP</li>
 			<li>AM_RollingShutter_II</li>
@@ -449,8 +476,11 @@
 			<li>GR_RustedWallA</li>
 			<li>GR_RustedWallB</li>
 			<li>AB_RustedWall</li>
+			<li>Sandbags</li>
 			<li>RG_BoulderRockLargeSandstone</li>
 			<li>RG_BoulderRockMediumSandstone</li>
+			<li>SandWorm_Thing</li>
+			<li>SandWorm_HitProxy</li>
 			<li>DankPyon_ShelfFilledSapphire</li>
 			<li>DankPyon_HideoutShelfFilledSapphire</li>
 			<li>VQED_SealedDeathPit</li>
@@ -459,7 +489,6 @@
 			<li>VRE_FungoidShipPart</li>
 			<li>PsychicDronerShipPart</li>
 			<li>VFEP_ShortWalls</li>
-			<li>VVE_SiegePodWreck</li>
 			<li>VQED_SiloExitStaircase</li>
 			<li>VQED_SiloStaircase</li>
 			<li>DankPyon_ShelfFilledChaliceSilver</li>
@@ -482,19 +511,28 @@
 			<li>VEE_SmokeVent</li>
 			<li>MUS_SpaceBase_WallV</li>
 			<li>MUS_SpaceBase_Wall</li>
+			<li>Spacedrone</li>
+			<li>VVE_ArtilleryWreck</li>
 			<li>MA_SporemoleBurrow</li>
 			<li>YS_StabilizerTotemJin</li>
 			<li>Gomi_SimpleStair</li>
+			<li>KK_StairsDouble</li>
+			<li>AB2_StairsDown</li>
+			<li>KK_StairsSingle</li>
+			<li>AB2_StairsUp</li>
 			<li>VPER_Runecircle_Standard</li>
 			<li>DV_Golem_SteelBase</li>
 			<li>VFEM_Wall_Sterile</li>
 			<li>DankPyon_StoneDebris</li>
+			<li>DankPyon_StoneDebrisSmall</li>
 			<li>ASF_StoragePit</li>
 			<li>DA_HibernatingRockTroll</li>
 			<li>VQE_JammedAncientAirlock</li>
 			<li>VQE_JammedAncientAirlock_Large</li>
 			<li>VQED_StuckAncientSiloDoor</li>
 			<li>VEE_SulfurVent</li>
+			<li>HiveLord_Summoned</li>
+			<li>HiveLord_SummonedHitProxy</li>
 			<li>SunBlocker</li>
 			<li>VVE_SupercarWreck</li>
 			<li>Pallet_SurvivalMeals</li>
@@ -507,24 +545,30 @@
 			<li>TraderShipsShip</li>
 			<li>DankPyon_Trench</li>
 			<li>VFES_Trench</li>
-			<li>DA_TrollBurrow</li>
 			<li>DA_FreshTrollBurrow</li>
 			<li>MUS_Fishingstyle_wall</li>
-			<li>VVE_TruckWreck</li>
 			<li>DankPyon_TudorWall</li>
 			<li>TwistedArchotechSupport_Small</li>
 			<li>TwistedArchotechSupport_Large</li>
 			<li>TwistedArchotechSupport_Vertical</li>
 			<li>WarpedObelisk_Mutator</li>
 			<li>AM_Entrance_UndergroundGarage</li>
+			<li>AM_Exit_Staircase_UndergroundGarage</li>
 			<li>VQEA_PneumaticTubes_Underground</li>
 			<li>VQEA_VaultExitRamp</li>
 			<li>VQEA_VaultRamp</li>
+			<li>VVE_ClassicCarWreck</li>
 			<li>VoidmetalWall</li>
+			<li>VoidMonolithAttachmentLeft</li>
+			<li>VoidMonolithAttachmentRight</li>
+			<li>VoidMonolithAttachmentBottomLeft</li>
+			<li>VoidMonolithAttachmentTop</li>
+			<li>VoidMonolithAttachmentBottomRight</li>
 			<li>VoidStructure</li>
 			<li>Wall</li>
 			<li>GrayWall</li>
 			<li>VFE_Wallpaper</li>
+			<li>VPE_Pyromancer_WarmthEmitter_STNL</li>
 			<li>WarpedObelisk_Abductor</li>
 			<li>WarpedObelisk_AbductorQuest</li>
 			<li>WarpedObeliskQuest_Labyrinth</li>
@@ -544,7 +588,6 @@
 			<li>VFEI2_XanidesHive</li>
 			<li>SW_YellowRoundedGlitterGlassWall</li>
 			<li>ShipChunk_yellow</li>
-			<li>YellowRooms_Wall</li>
 			<li>MUS_Gothicstyle_CoffinBed_Third</li>
 			<li>MUS_Gothicstyle_CoffinBed_Double</li>
 			<li>SmallPitLight_Sun</li>

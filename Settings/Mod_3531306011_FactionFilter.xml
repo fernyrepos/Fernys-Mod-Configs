@@ -58,9 +58,14 @@
 			<li>OutlanderRoughStoneborn</li>
 			<li>AG_XenohumanPirates</li>
 			<li>AG_OutlanderCivilUnion</li>
+			<li>BS_LittlePeople</li>
+			<li>BS_Dvergr_Medieval_Union</li>
+			<li>BS_Muspelheim</li>
+			<li>BS_OgreFaction</li>
+			<li>RM_Remnants</li>
+			<li>BS_Niflheim</li>
 		</allowedFactionDefNames>
 		<factionBiomeWeights />
 		<selectedFactionDefName>CannibalPirate</selectedFactionDefName>
-		<selectedSettingsPage>1</selectedSettingsPage>
 	</ModSettings>
 </SettingsBlock>

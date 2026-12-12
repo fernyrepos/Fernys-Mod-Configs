@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="UIRethemed.Work.UIRethemedWorkSettings">
+		<filters>False</filters>
+		<templates>False</templates>
+		<fitToColonists>True</fitToColonists>
+		<sortBy>skill:Warden</sortBy>
+		<collapsed />
+		<templateList />
+		<columns />
+		<openSettings>
+			<li>Priorities</li>
+			<li>Panels</li>
+			<li>Colours</li>
+			<li>Window</li>
+			<li>Table</li>
+		</openSettings>
+		<openJobs />
+	</ModSettings>
+</SettingsBlock>

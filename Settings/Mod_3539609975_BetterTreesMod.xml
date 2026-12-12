@@ -2,6 +2,8 @@
 <SettingsBlock>
 	<ModSettings Class="BetterTrees.BetterTreesSettings">
 		<hasAppliedFirstTimeDefaults>True</hasAppliedFirstTimeDefaults>
+		<ghostMode>2</ghostMode>
+		<pawnGhostOpacity>0.25</pawnGhostOpacity>
 		<treeSettings>
 			<keys>
 				<li>Plant_TreeBamboo</li>

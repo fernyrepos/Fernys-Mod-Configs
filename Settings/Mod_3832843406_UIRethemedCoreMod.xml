@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="UIRethemed.Core.UIRethemedCoreSettings">
+		<effectsOff />
+		<pattern>Dots</pattern>
+		<patternDef>UIRethemedCore_Dots</patternDef>
+		<openSettings>
+			<li>Pattern</li>
+		</openSettings>
+		<colors>
+			<keys>
+				<li>TitleAccent</li>
+				<li>Green</li>
+			</keys>
+			<values>
+				<li>CDA200</li>
+				<li>AC7700</li>
+			</values>
+		</colors>
+		<modColors />
+	</ModSettings>
+</SettingsBlock>

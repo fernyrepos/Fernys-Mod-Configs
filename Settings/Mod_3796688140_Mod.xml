@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="Rim_is_Ready.ModSettings">
+		<PlayDing>False</PlayDing>
+	</ModSettings>
+</SettingsBlock>

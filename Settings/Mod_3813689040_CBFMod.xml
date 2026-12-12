@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="CustomBaseFramework.CBFSettings">
+		<fraktionenAus>
+			<li>TSF_SamuraiBase</li>
+			<li>TSF_SamuraiClan</li>
+			<li>TSF_SamuraiClanShinobi</li>
+			<li>TSF_SamuraiClanSavage</li>
+			<li>VFEC_CentralRepublic</li>
+			<li>VFEC_EasternRepublic</li>
+			<li>VFEC_WesternRepublic</li>
+		</fraktionenAus>
+	</ModSettings>
+</SettingsBlock>

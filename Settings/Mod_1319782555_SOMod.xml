@@ -1,6 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
 	<ModSettings Class="SnapOut.SOSettings">
-		<StunWeight>0.55</StunWeight>
+		<MessagesEnabled>False</MessagesEnabled>
+		<StunWeight>0.550000012</StunWeight>
 	</ModSettings>
 </SettingsBlock>

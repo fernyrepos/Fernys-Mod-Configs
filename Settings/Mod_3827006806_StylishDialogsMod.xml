@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="StylishDialogs.CollageSettings">
+		<openCaution>False</openCaution>
+		<openGoodNews>False</openGoodNews>
+		<openWorldEvent>False</openWorldEvent>
+		<openQuest>False</openQuest>
+		<openNotice>False</openNotice>
+	</ModSettings>
+</SettingsBlock>

@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="UIRethemed.InfoCard.UIRethemedInfoCardSettings">
+		<sectionsBox>False</sectionsBox>
+		<recentBox>False</recentBox>
+		<filtersFolded>True</filtersFolded>
+		<recentFolded>True</recentFolded>
+		<openSettings>
+			<li>Window</li>
+		</openSettings>
+		<foldedGroups>
+			<li>Animal</li>
+			<li>Health</li>
+		</foldedGroups>
+		<pinnedStats />
+		<hiddenSections>
+			<li>#pinned</li>
+		</hiddenSections>
+		<foldedRecordGroups />
+	</ModSettings>
+</SettingsBlock>

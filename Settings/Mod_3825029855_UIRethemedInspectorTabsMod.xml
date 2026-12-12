@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="UIRethemed.InspectorTabs.UIRethemedInspectorTabsSettings">
+		<health>False</health>
+		<foldedHealthParts />
+		<interactiveInventory>True</interactiveInventory>
+		<hiddenNameplateTags />
+		<tabWidths>
+			<keys />
+			<values />
+		</tabWidths>
+		<tabHeights>
+			<keys />
+			<values />
+		</tabHeights>
+		<hiddenColumns />
+		<columnsUnder>
+			<keys />
+			<values />
+		</columnsUnder>
+		<columnWidths>
+			<keys />
+			<values />
+		</columnWidths>
+		<hiddenLayers>
+			<li>SecurityClearanceKeycardLayer</li>
+			<li>SecurityClearanceKeycardLayerTheta</li>
+			<li>SecurityClearanceKeycardLayerLambda</li>
+			<li>SecurityClearanceKeycardLayerTau</li>
+			<li>SecurityClearanceKeycardLayerPhi</li>
+		</hiddenLayers>
+		<openSettings>
+			<li>Size</li>
+			<li>Tabs</li>
+			<li>Bio</li>
+			<li>Columns</li>
+		</openSettings>
+	</ModSettings>
+</SettingsBlock>

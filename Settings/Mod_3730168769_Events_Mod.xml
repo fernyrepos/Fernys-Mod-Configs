@@ -445,6 +445,21 @@
 				<li>GE_HominusSighted</li>
 				<li>RimCourt_Petitioner</li>
 				<li>RimCourt_Arbitration</li>
+				<li>APM_IncidentDef_TrioBoss</li>
+				<li>RM_VultureFlock</li>
+				<li>RM_WanderingMechanoids</li>
+				<li>InsectLairEmergence</li>
+				<li>GorillaPasses</li>
+				<li>RenataJoin</li>
+				<li>VGE_SpaceInfestation</li>
+				<li>VESWW_ToxicFallout</li>
+				<li>AV_HijackedMechTransportPodCrash</li>
+				<li>SS_FriendlyScouts</li>
+				<li>SS_EnemyScouts</li>
+				<li>MVO_GiveQuest_TheIsland</li>
+				<li>MVO_SeaAmbush</li>
+				<li>MVO_ManhunterSeaAmbush</li>
+				<li>MVO_SeaAmbushAroundTheIsland</li>
 			</keys>
 			<values>
 				<li>0</li>
@@ -607,7 +622,7 @@
 				<li>0</li>
 				<li>0</li>
 				<li>0</li>
-				<li>0</li>
+				<li>3</li>
 				<li>0</li>
 				<li>0</li>
 				<li>0</li>
@@ -678,7 +693,7 @@
 				<li>0</li>
 				<li>0</li>
 				<li>0</li>
-				<li>0</li>
+				<li>4</li>
 				<li>0</li>
 				<li>0</li>
 				<li>0</li>
@@ -839,6 +854,21 @@
 				<li>0</li>
 				<li>4</li>
 				<li>4</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>-1</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
 				<li>0</li>
 				<li>0</li>
 				<li>0</li>
@@ -890,6 +920,6 @@
 				<li>0</li>
 			</values>
 		</incidentMinTech>
-		<searchText>ship crash</searchText>
+		<searchText>deserter</searchText>
 	</ModSettings>
 </SettingsBlock>

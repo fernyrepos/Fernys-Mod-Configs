@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="NanameFloors.Settings">
+		<exceptMaskList />
+		<showExtraGui>False</showExtraGui>
+	</ModSettings>
+</SettingsBlock>
